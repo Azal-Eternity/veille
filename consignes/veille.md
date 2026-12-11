@@ -1,6 +1,6 @@
 # Consignes de la tâche planifiée
 
-Lues par la tâche à chaque édition (7 h 31, 14 h et 19 h). Modifier ce fichier suffit pour changer sa façon de travailler.
+Lues par la tâche à chaque édition (7 h, 14 h et 20 h). Modifier ce fichier suffit pour changer sa façon de travailler.
 
 ## 1. Réglages et édition précédente
 
