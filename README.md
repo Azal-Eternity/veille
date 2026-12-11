@@ -132,9 +132,13 @@ scripts/    icônes, captures, et publier.mjs (vérifie et publie la veille du j
 tests/      tests Playwright et données figées
 ```
 
-## Notifications push (plus tard)
+## Notifications
 
-Volontairement absentes : sans serveur, il faudrait un service tiers pour envoyer les messages. Pour les ajouter un jour :
+Après chaque veille publiée, la tâche planifiée envoie une notification par l'app Claude du téléphone (voir `consignes/veille.md`). Rien n’est à héberger ni à payer. Elle vient de Claude, pas de Veille.
+
+### Notifications de l'app elle-même (plus tard)
+
+Pour qu'elles viennent de Veille, il faudrait un expéditeur, par exemple le workflow GitHub :
 
 1. Écrire `public/push.js` (écouteurs `push` et `notificationclick`).
 2. Le déclarer dans `vite.config.ts`, à l'endroit indiqué par le commentaire « Notifications push ».
