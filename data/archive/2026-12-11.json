@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-11",
   "titre": "Veille du vendredi 11 décembre 2026",
-  "generated_at": "2026-12-11T14:23:54.721Z",
+  "generated_at": "2026-12-11T19:03:35.862Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -57,6 +57,36 @@
           "source_nom": "Maddyness",
           "source_url": "https://www.maddyness.com/2026/12/10/ia-emmanuel-macron-appelle-leurope-a-faire-bloc-derriere-mistral/",
           "date_info": "2026-12-10"
+        },
+        {
+          "titre": "Google ouvre son agent Gemini aux modèles Claude et OpenAI",
+          "resume": "L'agent Gemini pour Workspace passe en mondial, avec Claude activable par les administrateurs et OpenAI en préversion la semaine suivante.",
+          "pourquoi": "Google accepte des modèles concurrents dans son offre entreprise, ce qui change le choix des clients Workspace.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "9to5Google",
+          "source_url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+          "date_info": "2026-12-09"
+        },
+        {
+          "titre": "Anthropic sort Claude Duet de la préversion",
+          "resume": "L'agent de travail proactif devient disponible pour les abonnés dans plus de 150 pays, hors Espace économique européen, Royaume-Uni et Suisse.",
+          "pourquoi": "Les utilisateurs européens ne peuvent pas encore y accéder.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Heise",
+          "source_url": "https://www.heise.de/news/Claude-Duet-startet-in-153-Laendern-Europa-muss-noch-warten-11557094.html",
+          "date_info": "2026-12-10"
+        },
+        {
+          "titre": "Anthropic bloque Claude pour la recherche de failles en cryptographie",
+          "resume": "Anthropic étend ses garde-fous cyber pour empêcher Claude de faire progresser les attaques contre le chiffrement largement utilisé.",
+          "pourquoi": "Les limites s'appliquent aussi aux membres de son programme de vérification cyber.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "CNBC",
+          "source_url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+          "date_info": "2026-12-08"
         }
       ]
     },
@@ -74,6 +104,26 @@
           "rumeur": false,
           "source_nom": "EBNewsDaily",
           "source_url": "https://www.ebnewsdaily.co.za/2026/12/11/huawei-unveils-dual-wide-foldable-smartphone-and-watch-air-for-global-launch/",
+          "date_info": "2026-12-11"
+        },
+        {
+          "titre": "Les lunettes connectées Samsung en vente aux États-Unis dès 395 dollars",
+          "resume": "Les lunettes Gemini de Samsung, conçues avec Warby Parker et Gentle Monster, sont vendues depuis le 10 décembre aux États-Unis.",
+          "pourquoi": "Samsung et Google s'attaquent au marché des lunettes IA, dominé par Meta ; la demande dépasse déjà le stock.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "Android Authority",
+          "source_url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/",
+          "date_info": "2026-12-10"
+        },
+        {
+          "titre": "Xiaomi lance le Xiaomi 18 en Chine à 5 499 yuans",
+          "resume": "Le dernier flagship 2026 de Xiaomi embarque Snapdragon 8 Elite Gen 6, deux capteurs 200 Mpx et une batterie de 7 250 mAh.",
+          "pourquoi": "Aucun lancement mondial n'est annoncé : le modèle reste réservé à la Chine pour l'instant.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Nokiamob",
+          "source_url": "https://nokiamob.net/2026/12/11/xiaomi-18-official-launched-here-are-full-specs-features-and-prices/",
           "date_info": "2026-12-11"
         }
       ]
