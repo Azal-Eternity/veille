@@ -127,7 +127,7 @@ src/        l'app : screens/ (écrans), components/, lib/ (données), styles/, f
 public/     icônes, écrans de démarrage, thème
 data/       veilles, écrites par la tâche
 config/     préférences, écrites par l'app
-scripts/    icônes et captures
+scripts/    icônes, captures, et publier.mjs (vérifie et publie la veille du jour)
 tests/      tests Playwright et données figées
 ```
 
