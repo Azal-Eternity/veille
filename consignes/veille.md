@@ -75,4 +75,15 @@ Le `pourquoi` découle des faits trouvés : une conséquence concrète, pas une 
 
 Si l'envoi est refusé, ne pas contourner : donner le message d'erreur exact.
 
-Réponse finale : une ligne avec l'info clé, puis « Publiée » et l'identifiant du commit, ou « Rien de neuf », ou « ÉCHEC » et l'erreur.
+## 6. Notification
+
+Seulement si une veille vient d'être publiée :
+
+1. attendre 90 secondes (`sleep 90`), le temps que l'app se mette à jour ;
+2. envoyer **une seule** notification avec l'outil PushNotification (le charger avec ToolSearch si besoin) : « Veille prête : » suivi de l'info la plus importante parmi les nouveautés, 150 caractères max, sans mise en forme.
+
+Rien de publié : pas de notification, sauf en cas d'échec technique (« Veille : échec de la publication »). Si l'outil est absent ou refuse l'envoi, ne pas chercher d'autre moyen : le signaler dans la réponse finale.
+
+## 7. Réponse finale
+
+Une ligne avec l'info clé, puis « Publiée » et l'identifiant du commit, ou « Rien de neuf », ou « ÉCHEC » et l'erreur ; puis le résultat de la notification. Terminer par le lien de l'app : https://azal-eternity.github.io/veille/
