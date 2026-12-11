@@ -6,4 +6,5 @@ import './styles/app.css';
 const racine = document.getElementById('app');
 if (racine) render(<App />, racine);
 
-registerSW({ immediate: true });
+// Après le chargement de la page, pour ne pas retarder le premier affichage.
+registerSW();

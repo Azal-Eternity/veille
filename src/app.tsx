@@ -18,7 +18,7 @@ export function App(): JSX.Element {
   const { onglet, detail } = useRoute();
   const jour = useVeille();
   const favoris = useFavoris();
-  const archives = useArchives(jour.veille);
+  const archives = useArchives(jour.veille, jour.statut !== 'chargement');
   const reglages = useConfig();
   const { toast, notifier, fermer } = useToast();
   const [requete, setRequete] = useState('');

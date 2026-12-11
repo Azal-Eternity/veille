@@ -16,7 +16,8 @@ export interface Archives {
   ouvrir: (date: string) => Promise<boolean>;
 }
 
-export function useArchives(derniere: Veille | null): Archives {
+/** @param demarrer faux tant que l'accueil charge : les archives ne doivent pas le ralentir. */
+export function useArchives(derniere: Veille | null, demarrer: boolean): Archives {
   const [index, setIndex] = useState<string[]>([]);
   const [veilles, setVeilles] = useState<ReadonlyMap<string, Veille>>(new Map());
   const [pret, setPret] = useState(false);
@@ -44,6 +45,7 @@ export function useArchives(derniere: Veille | null): Archives {
   );
 
   useEffect(() => {
+    if (!demarrer) return undefined;
     let actif = true;
     void (async () => {
       const gardees = (await toutLire<unknown>('veilles').catch(() => []))
@@ -73,7 +75,7 @@ export function useArchives(derniere: Veille | null): Archives {
       actif = false;
     };
     // Une nouvelle veille reçue signifie que l'index a changé.
-  }, [ajouter, ouvrir, derniere?.date]);
+  }, [ajouter, ouvrir, demarrer, derniere?.date]);
 
   useEffect(() => {
     if (derniere?.date) ajouter([derniere]);
