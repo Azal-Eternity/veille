@@ -43,6 +43,16 @@ for (const [nom, taille, echelle] of [
   await rendre(`public/icones/${nom}.png`, taille, taille, svg(NOIR, OR, echelle).replace('<svg', `<svg width="${taille}" height="${taille}"`));
 }
 
+// Badge de la barre d'état Android : seule la transparence compte.
+{
+  const page = await navigateur.newPage({ viewport: { width: 96, height: 96 }, deviceScaleFactor: 1 });
+  await page.setContent(
+    `<style>*{margin:0}svg{display:block}</style><svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="90 95 332 332"><path fill="#fff" d="${V}"/></svg>`,
+  );
+  await page.screenshot({ path: 'public/icones/badge-96.png', omitBackground: true });
+  await page.close();
+}
+
 for (const { l, h, r } of JSON.parse(readFileSync('scripts/ecrans-demarrage.json', 'utf8'))) {
   for (const [theme, fond, encre] of [
     ['clair', IVOIRE, OR_FONCE],

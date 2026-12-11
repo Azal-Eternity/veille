@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
+import { ouvrir } from '../scripts/notifications.mjs';
 
 const fichier = (nom: string): unknown => JSON.parse(readFileSync(`tests/donnees/${nom}`, 'utf8'));
 const JETON = 'github_pat_jeton_de_test';
@@ -16,6 +17,14 @@ async function donnees(page: Page): Promise<void> {
   await page.route(/\/config\/config\.json/, (r) =>
     r.fulfill({ json: { rubriques_actives: ['epr2', 'ia', 'tech'], mots_cles_prioritaires: ['Penly'], sources_exclues: [], max_items_par_rubrique: 5, updated_at: '2026-12-11T05:00:00Z' } }),
   );
+}
+
+async function connecter(page: Page): Promise<void> {
+  await page.goto('#/reglages');
+  await page.getByLabel('Dépôt').fill('moi/veille');
+  await page.getByLabel('Jeton GitHub').fill(JETON);
+  await page.getByRole('button', { name: 'Enregistrer' }).click();
+  await expect(page.getByText('Jeton enregistré', { exact: false }).first()).toBeVisible();
 }
 
 test.describe('avec données', () => {
@@ -117,13 +126,6 @@ test.describe('avec données', () => {
     expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(247, 245, 240)');
   });
 
-  async function connecter(page: Page): Promise<void> {
-    await page.goto('#/reglages');
-    await page.getByLabel('Dépôt').fill('moi/veille');
-    await page.getByLabel('Jeton GitHub').fill(JETON);
-    await page.getByRole('button', { name: 'Enregistrer' }).click();
-    await expect(page.getByText('Jeton enregistré', { exact: false }).first()).toBeVisible();
-  }
 
   test('synchronisation : écrit config.json avec le bon sha, sans perdre les champs inconnus', async ({ page }) => {
     const existant = { schema_version: 1, champ_de_la_tache: 'à garder', max_items_par_rubrique: 5 };
@@ -259,4 +261,108 @@ test('plusieurs éditions par jour : la journée passée est complétée', async
   await page.reload();
   await expect(page.getByText('Édition du soir')).toBeVisible();
   await expect(page.getByText('Édition du matin')).toHaveCount(0);
+});
+
+test.describe('notifications', () => {
+  const ADRESSE = 'https://push.exemple/abc';
+
+  /** Faux service de push : le vrai demande un service worker, bloqué dans ces tests. */
+  async function simuler(page: Page, reponse: NotificationPermission): Promise<void> {
+    await donnees(page);
+    await page.route(/\/veille\/config\/appareils\.json/, (r) => r.fulfill({ status: 404 }));
+    await page.addInitScript(
+      ({ reponse, adresse }) => {
+        localStorage.setItem('installation-proposee', 'oui');
+        const abonnement = {
+          endpoint: adresse,
+          toJSON: () => ({ endpoint: adresse, keys: { p256dh: 'p', auth: 'a' } }),
+          unsubscribe: () => {
+            sessionStorage.removeItem('abonne');
+            return Promise.resolve(true);
+          },
+        };
+        const sw = {
+          pushManager: {
+            getSubscription: () => Promise.resolve(sessionStorage.getItem('abonne') ? abonnement : null),
+            subscribe: () => {
+              sessionStorage.setItem('abonne', 'oui');
+              return Promise.resolve(abonnement);
+            },
+          },
+        };
+        Object.defineProperty(navigator, 'serviceWorker', {
+          value: { ready: Promise.resolve(sw), getRegistration: () => Promise.resolve(sw), register: () => Promise.reject(new Error('test')), addEventListener: () => undefined },
+        });
+        Object.defineProperty(window, 'PushManager', { value: {}, configurable: true });
+        Object.defineProperty(window, 'Notification', {
+          value: { permission: 'default', requestPermission: () => Promise.resolve(reponse) },
+          configurable: true,
+        });
+        Object.defineProperty(navigator, 'clipboard', {
+          value: {
+            writeText: (t: string) => {
+              sessionStorage.setItem('copie', t);
+              return Promise.resolve();
+            },
+          },
+        });
+      },
+      { reponse, adresse: ADRESSE },
+    );
+    await page.goto('#/reglages');
+  }
+  const bascule = (page: Page) => page.getByRole('switch', { name: 'Me prévenir' });
+  const { privee } = JSON.parse(process.env.CLES_DE_TEST ?? '{}') as { privee: string };
+
+  test('sans jeton : un code chiffré à copier, puis désactivation', async ({ page }, info) => {
+    await simuler(page, 'granted');
+    await expect(bascule(page)).toBeEnabled();
+    await bascule(page).click();
+    await expect(bascule(page)).toHaveAttribute('aria-checked', 'true');
+    await page.getByRole('button', { name: 'Copier le code' }).click();
+    const copie = (await page.evaluate(() => sessionStorage.getItem('copie'))) ?? '';
+    expect(copie).not.toContain('push.exemple');
+    const code = copie.split(':').at(-1) ?? '';
+    expect(JSON.parse(await ouvrir(code, privee))).toEqual({ endpoint: ADRESSE, keys: { p256dh: 'p', auth: 'a' } });
+    await page.locator('#s-notifications').scrollIntoViewIfNeeded();
+    await page.waitForTimeout(400);
+    const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+    expect(axe.violations.map((v) => v.id)).toEqual([]);
+    await page.screenshot({ path: `captures/${info.project.name}-notifications.png` });
+
+    await page.reload();
+    await expect(bascule(page)).toHaveAttribute('aria-checked', 'true');
+    await bascule(page).click();
+    await expect(bascule(page)).toHaveAttribute('aria-checked', 'false');
+    await page.reload();
+    await expect(bascule(page)).toHaveAttribute('aria-checked', 'false');
+  });
+
+  test('avec jeton : l’appareil s’inscrit seul, sans effacer les autres', async ({ page }) => {
+    let ecrit: { appareils?: Record<string, string> } = {};
+    await page.route(API, (r) => {
+      expect(r.request().url()).toBe('https://api.github.com/repos/moi/veille/contents/config/appareils.json');
+      if (r.request().method() === 'OPTIONS') return r.continue();
+      if (r.request().method() === 'GET') {
+        const content = Buffer.from(JSON.stringify({ schema_version: 1, appareils: { autre: 'x' } })).toString('base64');
+        return r.fulfill({ json: { sha: 's', content } });
+      }
+      const envoi = r.request().postDataJSON() as { content: string };
+      ecrit = JSON.parse(Buffer.from(envoi.content, 'base64').toString('utf8')) as typeof ecrit;
+      return r.fulfill({ json: {} });
+    });
+    await simuler(page, 'granted');
+    await connecter(page);
+    await bascule(page).click();
+    await expect(bascule(page)).toHaveAttribute('aria-checked', 'true');
+    await expect.poll(() => Object.keys(ecrit.appareils ?? {}).length).toBe(2);
+    expect(ecrit.appareils?.autre).toBe('x');
+    await expect(page.getByText('Dernière étape')).toBeHidden();
+  });
+
+  test('refus : l’app l’explique', async ({ page }) => {
+    await simuler(page, 'denied');
+    await bascule(page).click();
+    await expect(page.getByText('Les notifications de Veille sont bloquées')).toBeVisible();
+  });
 });

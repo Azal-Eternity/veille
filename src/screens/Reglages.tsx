@@ -4,6 +4,7 @@ import { Choix } from '../components/Choix';
 import { Connexion } from '../components/Connexion';
 import { IconeRubrique, Moins, Plus } from '../components/Icones';
 import { ListeEditable } from '../components/ListeEditable';
+import { Notifications } from '../components/Notifications';
 import { TitreRepliable } from '../components/TitreRepliable';
 import { choisir, tailleActuelle, themeActuel, type Taille, type Theme } from '../lib/apparence';
 import { domaine, MAX_ITEMS, RUBRIQUES } from '../lib/config';
@@ -140,6 +141,8 @@ export function Reglages({ reglages, notifier }: Props): JSX.Element {
           </p>
         )}
       </section>
+
+      <Notifications reglages={reglages} notifier={notifier} />
 
       <section class="section" aria-labelledby="s-github">
         <h2 id="s-github">Connexion GitHub</h2>

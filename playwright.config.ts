@@ -1,4 +1,9 @@
 import { defineConfig, devices } from '@playwright/test';
+import { genererCles } from './scripts/notifications.mjs';
+
+// Clés jetables, transmises aux tests par l'environnement.
+process.env.CLES_DE_TEST ??= JSON.stringify(genererCles());
+const { publique } = JSON.parse(process.env.CLES_DE_TEST) as { publique: string };
 
 // Par défaut : Chrome installé. MOTEUR=webkit npm test : le moteur de Safari (npx playwright install webkit).
 const webkit = process.env.MOTEUR === 'webkit';
@@ -34,5 +39,5 @@ export default defineConfig({
     serviceWorkers: 'block',
   },
   projects: webkit ? surIphone : [...surIphone, ...surPixel],
-  webServer: { command: 'npm run build && npm run preview', url, reuseExistingServer: false, timeout: 60_000 },
+  webServer: { command: 'npm run build && npm run preview', url, reuseExistingServer: false, timeout: 60_000, env: { VITE_NOTIFICATIONS: publique } },
 });

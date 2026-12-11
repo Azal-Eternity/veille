@@ -6,6 +6,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      essai:
+        description: Envoyer une notification d'essai
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -24,6 +29,8 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.essai2.outputs.page_url || steps.essai1.outputs.page_url }}
+    outputs:
+      avant: ${{ steps.avant.outputs.veille }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -36,9 +43,17 @@ jobs:
       - run: npm run build
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+          # Clé publique : le réglage « Notifications » n'apparaît que si elle existe.
+          VITE_NOTIFICATIONS: ${{ vars.NOTIFICATIONS_PUBLIQUE }}
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+      # La veille en ligne avant ce déploiement : on ne notifie que si elle change.
+      - id: avant
+        continue-on-error: true
+        env:
+          SITE: ${{ steps.pages.outputs.base_url }}
+        run: echo "veille=$(curl -fsS --max-time 20 "$SITE/data/latest.json?$GITHUB_RUN_ID" | jq -r '.generated_at')" >> "$GITHUB_OUTPUT"
       # GitHub met parfois quelques secondes à rendre l'artefact visible : une seconde tentative suffit.
       - id: essai1
         uses: actions/deploy-pages@v5
@@ -48,3 +63,22 @@ jobs:
       - id: essai2
         if: steps.essai1.outcome == 'failure'
         uses: actions/deploy-pages@v5
+
+  # À part : la clé privée n'est jamais exposée aux dépendances du build.
+  notifier:
+    needs: deployer
+    if: vars.NOTIFICATIONS_PUBLIQUE != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node scripts/notifications.mjs envoyer
+        env:
+          NOTIFICATIONS_CLES: ${{ secrets.NOTIFICATIONS_CLES }}
+          AVANT: ${{ needs.deployer.outputs.avant }}
+          ESSAI: ${{ inputs.essai }}

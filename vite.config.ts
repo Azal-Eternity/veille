@@ -162,7 +162,7 @@ export default defineConfig({
             options: { cacheName: 'veille-donnees', expiration: { maxEntries: 120 }, cacheableResponse: { statuses: [200] } },
           },
         ],
-        // Notifications push (plus tard) : ajouter ici importScripts: ['push.js']. Voir README.
+        importScripts: ['push.js'],
       },
     }),
   ],

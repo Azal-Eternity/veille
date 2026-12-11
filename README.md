@@ -128,22 +128,20 @@ public/     icônes, écrans de démarrage, thème
 data/       veilles, écrites par la tâche
 config/     préférences, écrites par l'app
 consignes/  consignes de la tâche planifiée
-scripts/    icônes, captures, et publier.mjs (vérifie et publie la veille du jour)
+scripts/    icônes, captures, publier.mjs (publie la veille), notifications.mjs (prévient les appareils)
 tests/      tests Playwright et données figées
 ```
 
 ## Notifications
 
-Après chaque veille publiée, la tâche planifiée envoie une notification par l'app Claude du téléphone (voir `consignes/veille.md`). Rien n’est à héberger ni à payer. Elle vient de Claude, pas de Veille.
+Quand une nouvelle veille est mise en ligne, le workflow *Déployer* prévient les appareils inscrits, par les serveurs de notification d'Apple ou de Google. C'est gratuit, sans service à ouvrir.
 
-### Notifications de l'app elle-même (plus tard)
+1. Sur le PC, une seule fois : `node scripts/notifications.mjs cles`. La commande crée les clés et les confie à GitHub (secret `NOTIFICATIONS_CLES`, variable `NOTIFICATIONS_PUBLIQUE`).
+2. Sur le téléphone, dans l'app **installée** : *Réglages → Notifications → Me prévenir*.
+3. Avec un jeton GitHub, l'appareil s'inscrit seul. Sans jeton, l'app donne un code `<id>:<code>` à ajouter dans `config/appareils.json` : `{ "schema_version": 1, "appareils": { "<id>": "<code>" } }`.
 
-Pour qu'elles viennent de Veille, il faudrait un expéditeur, par exemple le workflow GitHub :
-
-1. Écrire `public/push.js` (écouteurs `push` et `notificationclick`).
-2. Le déclarer dans `vite.config.ts`, à l'endroit indiqué par le commentaire « Notifications push ».
-3. Demander l'autorisation depuis *Réglages*. Sur iPhone, seule l'app installée peut la demander.
-4. Ajouter le service d'envoi à `connect-src`, dans la politique de sécurité de `vite.config.ts`.
+Les inscriptions sont chiffrées, car le dépôt est public : seul le workflow peut les lire.
+Pour un essai : *Actions → Déployer → Run workflow*, en cochant *Envoyer une notification d'essai*.
 
 ## Licences
 

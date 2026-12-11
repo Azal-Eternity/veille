@@ -21,10 +21,10 @@ addEventListener('appinstalled', () => {
   prevenir();
 });
 
-const estInstallee = (): boolean =>
+export const estInstallee = (): boolean =>
   matchMedia('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true;
 
-const estIOS = (): boolean =>
+export const estIOS = (): boolean =>
   /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
 
 export type ModeInstallation = 'ios' | 'invite' | 'aucun';
