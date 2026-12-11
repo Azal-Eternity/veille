@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "rubriques_actives": ["epr2", "ia", "tech"],
+  "mots_cles_prioritaires": ["Penly", "Mistral"],
+  "sources_exclues": [],
+  "max_items_par_rubrique": 5,
+  "updated_at": "2026-12-11T05:00:00Z"
+}

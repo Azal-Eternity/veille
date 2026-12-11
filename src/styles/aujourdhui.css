@@ -1,0 +1,327 @@
+/* En-tête éditorial */
+.grand-titre {
+  text-wrap: wrap;
+  font-size: var(--t-date);
+  font-weight: 300;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+}
+.grand-titre > span {
+  display: block;
+}
+.entete__salut {
+  margin-top: 18px;
+  font-size: var(--t-l);
+  line-height: 1.4;
+}
+.entete__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 14px;
+  color: var(--second);
+  font-size: var(--t-xs);
+  font-variant-numeric: tabular-nums;
+}
+.entete__meta button {
+  min-height: 44px;
+  transition: color 200ms var(--courbe);
+}
+.entete__meta button:active {
+  color: var(--or-texte);
+}
+
+/* À retenir : un carton bordé d'un filet doré */
+.retenir {
+  margin-top: 16px;
+  padding: 21px 21px 24px;
+  border: 1px solid var(--or);
+  border-radius: 20px;
+}
+.retenir h2 {
+  color: var(--or-texte);
+  font-size: var(--t-m);
+  font-weight: 500;
+}
+.retenir p {
+  margin-top: 8px;
+  font: 350 var(--t-xl) / 1.32 var(--serif);
+  letter-spacing: -0.014em;
+  text-wrap: balance;
+}
+
+/* Rubriques */
+.rubrique {
+  margin-top: 52px;
+}
+.rubrique__titre {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: var(--t-2xl);
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.rubrique__titre svg {
+  color: var(--second);
+}
+.rubrique__vide {
+  padding: 4px 0 2px;
+  color: var(--second);
+}
+
+/* Cartes */
+.carte {
+  container-type: inline-size;
+  padding: 22px 22px 8px;
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: 0 1px 2px var(--ombre), 0 10px 30px -12px var(--ombre);
+  transition: transform 250ms var(--courbe);
+  animation: apparait 300ms var(--courbe) both;
+  animation-delay: calc(var(--rang, 0) * 45ms);
+}
+.carte + .carte {
+  margin-top: 12px;
+}
+.carte:active {
+  transform: scale(0.98);
+}
+@keyframes apparait {
+  from {
+    opacity: 0;
+    translate: 0 10px;
+  }
+}
+
+.carte__titre {
+  font-size: var(--t-l);
+  font-weight: 600;
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+}
+.carte--une .carte__titre {
+  font-size: var(--t-xl);
+  line-height: 1.22;
+  letter-spacing: -0.016em;
+}
+.carte__resume {
+  margin-top: 10px;
+}
+/* Carte large (tablette, ordinateur) : le titre reprend de l’ampleur. */
+@container (min-width: 520px) {
+  .carte--une .carte__titre {
+    font-size: var(--t-2xl);
+  }
+}
+.rumeur {
+  display: inline-block;
+  margin-left: 3px;
+  padding: 2px 9px;
+  border: 1px solid var(--or);
+  border-radius: 999px;
+  color: var(--or-texte);
+  font: 500 var(--t-xs) / 1.45 var(--sans);
+  letter-spacing: 0;
+  vertical-align: 0.16em;
+  white-space: nowrap;
+}
+
+.pourquoi__bouton {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  margin-top: 4px;
+  color: var(--second);
+  font-size: calc(0.894rem * var(--echelle));
+  font-weight: 500;
+}
+.pourquoi__bouton svg {
+  color: var(--or-texte);
+  transition: rotate 250ms var(--courbe);
+}
+.pourquoi__bouton[aria-expanded='true'] svg {
+  rotate: 180deg;
+}
+.pourquoi__volet {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 280ms var(--courbe),
+    opacity 200ms var(--courbe);
+}
+.pourquoi__volet[data-ouvert='true'] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.pourquoi__volet p {
+  overflow: hidden;
+}
+.pourquoi__volet[data-ouvert='true'] p {
+  padding-bottom: 14px;
+}
+
+.carte__pied {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 52px;
+  margin-top: 4px;
+  border-top: 1px solid var(--trait);
+  color: var(--second);
+  font-size: var(--t-xs);
+}
+.source {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 12px;
+  min-width: 0;
+}
+.source a {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  min-height: 44px;
+  color: var(--texte);
+  font-weight: 500;
+}
+.source a svg {
+  color: var(--second);
+}
+.carte__actions {
+  display: flex;
+  flex: none;
+  margin-right: -12px;
+}
+.action {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  transition:
+    transform 200ms var(--courbe),
+    color 200ms var(--courbe);
+}
+.action:active {
+  transform: scale(0.88);
+}
+.action--favori[aria-pressed='true'] {
+  color: var(--or);
+}
+
+@media (hover: hover) {
+  .source a:hover span:first-child {
+    text-decoration: underline;
+    text-decoration-color: var(--or);
+    text-underline-offset: 3px;
+  }
+  .action:hover {
+    color: var(--texte);
+  }
+  .action--favori[aria-pressed='true']:hover {
+    color: var(--or);
+  }
+}
+
+.note {
+  margin-top: 44px;
+  color: var(--second);
+  font-size: var(--t-xs);
+  text-align: center;
+}
+.vide {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  padding-top: 22vh;
+}
+.vide h1 {
+  font-size: var(--t-2xl);
+  line-height: 1.2;
+}
+.vide p {
+  margin-bottom: 12px;
+  color: var(--second);
+}
+
+/* Tirer pour rafraîchir */
+.tirage {
+  position: fixed;
+  top: calc(var(--haut) + 6px);
+  left: 50%;
+  z-index: 10;
+  color: var(--or);
+  opacity: var(--progres);
+  translate: -50% calc(var(--distance) / 2 - 12px);
+  pointer-events: none;
+}
+.tirage[data-phase='repos'] {
+  transition:
+    opacity 200ms var(--courbe),
+    translate 300ms var(--courbe);
+}
+.tirage circle {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-dasharray: calc(var(--progres) * 82) 100;
+}
+.tirage svg {
+  rotate: calc(var(--progres) * 200deg - 90deg);
+}
+.tirage[data-phase='actualise'] svg {
+  animation: tourne 900ms linear infinite;
+}
+@keyframes tourne {
+  to {
+    rotate: 470deg;
+  }
+}
+
+/* Squelettes */
+.sq {
+  border-radius: 8px;
+  background: linear-gradient(100deg, var(--trait) 35%, var(--lueur) 50%, var(--trait) 65%) 100% 0 / 260% 100%;
+  animation: chatoie 1.9s ease-in-out infinite;
+  opacity: 0.75;
+}
+@keyframes chatoie {
+  to {
+    background-position: -60% 0;
+  }
+}
+.sq--date {
+  width: 58%;
+  height: 40px;
+  margin-top: 6px;
+}
+.sq--date2 {
+  width: 82%;
+  margin-top: 12px;
+}
+.sq--ligne {
+  height: 15px;
+  margin-top: 14px;
+}
+.sq--date2 + .sq--ligne {
+  margin-top: 26px;
+}
+.sq--retenir {
+  height: 150px;
+  margin: 46px 0 60px;
+  border-radius: 20px;
+}
+.sq--titre {
+  height: 22px;
+  margin-bottom: 10px;
+}
+.squelette .carte {
+  padding-bottom: 30px;
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "exemple": true,
+  "date": "2026-12-10",
+  "titre": "Veille du jeudi 10 décembre 2026",
+  "generated_at": "2026-12-10T06:00:00Z",
+  "rubriques": [
+    {
+      "id": "epr2",
+      "emoji": "⚛️",
+      "nom": "EPR2",
+      "vide": true,
+      "items": []
+    },
+    {
+      "id": "ia",
+      "emoji": "🤖",
+      "nom": "IA",
+      "vide": false,
+      "items": [
+        {
+          "titre": "Les modèles ouverts rattrapent leur retard en raisonnement",
+          "resume": "Les derniers classements communautaires montrent un écart réduit à quelques mois avec les modèles fermés.",
+          "pourquoi": "Le choix d’un fournisseur devient réversible pour les entreprises.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "Hugging Face",
+          "source_url": "https://huggingface.co/#exemple-2",
+          "date_info": "2026-12-09"
+        },
+        {
+          "titre": "Les agents s’invitent dans les suites bureautiques",
+          "resume": "Rédaction, tri et planification passent par un même assistant intégré aux outils de travail.",
+          "pourquoi": "La question de l’accès aux données devient centrale.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "The Verge",
+          "source_url": "https://www.theverge.com/#exemple-2",
+          "date_info": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "emoji": "📱",
+      "nom": "Tech",
+      "vide": false,
+      "items": [
+        {
+          "titre": "La maison connectée converge autour de Matter",
+          "resume": "La nouvelle version du standard ajoute la gestion de l’énergie et des caméras.",
+          "pourquoi": "Moins d’applications différentes pour piloter un même logement.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "Numerama",
+          "source_url": "https://www.numerama.com/#exemple-2",
+          "date_info": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "a_retenir": "Les modèles ouverts réduisent encore l’écart avec les meilleurs modèles propriétaires."
+}

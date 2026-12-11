@@ -1,0 +1,77 @@
+import type { Item, Rubrique, Veille } from './types';
+
+type Objet = Record<string, unknown>;
+
+const estObjet = (v: unknown): v is Objet => typeof v === 'object' && v !== null && !Array.isArray(v);
+/** Espaces insécables du français : jamais de « : » ou de « ! » en début de ligne. */
+const typographier = (s: string): string =>
+  s.replace(/ (?=[:»€%])/g, '\u00a0').replace(/ (?=[;!?])/g, '\u202f').replace(/« /g, '«\u00a0');
+
+const texte = (v: unknown): string => (typeof v === 'string' ? typographier(v.trim()) : '');
+const liste = (v: unknown): unknown[] => (Array.isArray(v) ? v : []);
+
+/** N'accepte que http(s) : un lien « javascript: » ne doit jamais devenir cliquable. */
+export function urlSure(v: unknown): string {
+  try {
+    const u = new URL(texte(v));
+    return u.protocol === 'https:' || u.protocol === 'http:' ? u.href : '';
+  } catch {
+    return '';
+  }
+}
+
+export const estDate = (v: unknown): v is string => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v);
+
+const NOMS: Record<string, string> = { epr2: 'EPR2', ia: 'IA', tech: 'Tech' };
+
+function normaliserItem(brut: unknown): Item | null {
+  if (!estObjet(brut)) return null;
+  const titre = texte(brut.titre);
+  const resume = texte(brut.resume);
+  if (!titre && !resume) return null;
+  return {
+    titre: titre || resume,
+    resume: titre ? resume : '',
+    pourquoi: texte(brut.pourquoi),
+    importance: typeof brut.importance === 'number' ? brut.importance : 99,
+    rumeur: brut.rumeur === true,
+    source_nom: texte(brut.source_nom),
+    source_url: urlSure(brut.source_url),
+    date_info: estDate(brut.date_info) ? brut.date_info : '',
+  };
+}
+
+function normaliserRubrique(brut: unknown): Rubrique | null {
+  if (!estObjet(brut)) return null;
+  const id = texte(brut.id);
+  const nom = texte(brut.nom) || NOMS[id] || id;
+  if (!nom) return null;
+  const items = liste(brut.items)
+    .map(normaliserItem)
+    .filter((i): i is Item => i !== null)
+    .sort((a, b) => a.importance - b.importance);
+  return { id, nom, items, vide: items.length === 0 };
+}
+
+/**
+ * Lit une veille quelle que soit sa schema_version : tout ce qui est lisible est
+ * gardé, le reste est ignoré. Ne renvoie null que s'il n'y a rien à afficher.
+ */
+export function normaliserVeille(brut: unknown): Veille | null {
+  if (!estObjet(brut)) return null;
+  const rubriques = liste(brut.rubriques)
+    .map(normaliserRubrique)
+    .filter((r): r is Rubrique => r !== null);
+  const a_retenir = texte(brut.a_retenir);
+  if (rubriques.length === 0 && !a_retenir) return null;
+  const generated_at = texte(brut.generated_at);
+  const jourGenere = generated_at.slice(0, 10);
+  return {
+    date: estDate(brut.date) ? brut.date : estDate(jourGenere) ? jourGenere : '',
+    titre: texte(brut.titre),
+    generated_at: Number.isNaN(Date.parse(generated_at)) ? '' : generated_at,
+    rubriques,
+    a_retenir,
+    exemple: brut.exemple === true,
+  };
+}

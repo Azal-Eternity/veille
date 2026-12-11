@@ -1,0 +1,290 @@
+@font-face {
+  font-family: 'Fraunces';
+  src: url('../fonts/fraunces.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+
+  --fond: light-dark(#f7f5f0, #0e0e0e);
+  --surface: light-dark(#fffefb, #171717);
+  --texte: light-dark(#111111, #f2f0eb);
+  --second: light-dark(#6b6b6b, #a39f97);
+  --trait: light-dark(#e6e2d9, #2a2825);
+  --or: light-dark(#b08d57, #c9a66b);
+  /* L'or du brief n'atteint que 2,9:1 sur ivoire : le texte prend sa nuance foncée (5,3:1). */
+  --or-texte: light-dark(#7f6130, #c9a66b);
+  --verre: light-dark(rgb(247 245 240 / 0.88), rgb(14 14 14 / 0.85));
+  --ombre: light-dark(rgb(60 46 20 / 0.05), transparent);
+  --lueur: light-dark(#f1ede4, #232323);
+
+  --serif: 'Fraunces', 'Iowan Old Style', Georgia, serif;
+  --sans: 'Inter', system-ui, sans-serif;
+
+  /* Échelle modulaire 1,25 ; --echelle est le réglage « taille du texte ». */
+  --echelle: 1;
+  --t-xs: calc(0.8rem * var(--echelle));
+  --t-m: calc(1rem * var(--echelle));
+  --t-l: calc(1.25rem * var(--echelle));
+  --t-xl: calc(1.5625rem * var(--echelle));
+  --t-2xl: calc(1.953rem * var(--echelle));
+  --t-date: min(calc(3.052rem * var(--echelle)), 12vw);
+
+  --courbe: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --marge: 20px;
+  --haut: env(safe-area-inset-top, 0px);
+  --bas: env(safe-area-inset-bottom, 0px);
+  --h-onglets: 56px;
+}
+:root[data-theme='clair'] {
+  color-scheme: light;
+}
+:root[data-theme='sombre'] {
+  color-scheme: dark;
+}
+:root[data-taille='petite'] {
+  --echelle: 0.9;
+}
+:root[data-taille='grande'] {
+  --echelle: 1.15;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+}
+
+html {
+  background: var(--fond);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+  scrollbar-color: var(--trait) transparent;
+}
+/* Sur iPhone et iPad, 1rem suit la taille de texte choisie dans les réglages iOS. */
+@supports (font: -apple-system-body) {
+  @media (pointer: coarse) {
+    html {
+      font: -apple-system-body;
+    }
+  }
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--fond);
+  color: var(--texte);
+  font: 400 var(--t-m) / 1.5 var(--sans);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+  /* Coupe le zoom au double tap, garde le zoom à deux doigts. */
+  touch-action: manipulation;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  cursor: pointer;
+}
+a,
+button {
+  -webkit-touch-callout: none;
+}
+svg {
+  display: block;
+  flex: none;
+}
+::selection {
+  background: color-mix(in srgb, var(--or) 32%, transparent);
+}
+:focus-visible {
+  outline: 2px solid var(--or-texte);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.invisible {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.ecran {
+  max-width: 680px;
+  margin-inline: auto;
+  padding: calc(var(--haut) + 28px) max(var(--marge), env(safe-area-inset-right, 0px))
+    calc(var(--bas) + var(--h-onglets) + 40px) max(var(--marge), env(safe-area-inset-left, 0px));
+}
+.ecran[data-phase] {
+  transform: translateY(var(--tirage));
+  transition: transform 300ms var(--courbe);
+}
+.ecran[data-phase='tire'] {
+  transition: none;
+}
+.ecran[data-phase='repos'] {
+  transform: none;
+}
+
+/* black-translucent impose une heure blanche en haut de l'iPhone : elle reste lisible en clair. */
+.bandeau-statut {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 30;
+  height: var(--haut);
+  background: #0e0e0e;
+}
+
+.barre {
+  position: fixed;
+  inset: var(--haut) 0 auto;
+  z-index: 20;
+  display: grid;
+  place-items: end center;
+  height: 48px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--trait);
+  background: var(--verre);
+  -webkit-backdrop-filter: blur(20px) saturate(1.6);
+  backdrop-filter: blur(20px) saturate(1.6);
+  font: 500 var(--t-m) / 1.5 var(--serif);
+  translate: 0 -101%;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    translate 260ms var(--courbe),
+    visibility 260ms;
+}
+.barre[data-visible='true'] {
+  translate: none;
+  visibility: visible;
+}
+
+.onglets {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  padding: 0 max(8px, env(safe-area-inset-right, 0px)) var(--bas) max(8px, env(safe-area-inset-left, 0px));
+  border-top: 1px solid var(--trait);
+  background: var(--verre);
+  -webkit-backdrop-filter: blur(20px) saturate(1.6);
+  backdrop-filter: blur(20px) saturate(1.6);
+}
+.onglet {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  max-width: 150px;
+  min-height: var(--h-onglets);
+  color: var(--second);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1.2;
+  transition:
+    color 200ms var(--courbe),
+    transform 200ms var(--courbe);
+}
+.onglet[aria-current] {
+  color: var(--or-texte);
+}
+.onglet:active {
+  transform: scale(0.94);
+}
+.onglet:focus-visible {
+  outline-offset: -4px;
+  border-radius: 14px;
+}
+
+.bouton {
+  min-height: 48px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: var(--texte);
+  color: var(--fond);
+  font-weight: 500;
+  transition: transform 200ms var(--courbe);
+}
+.bouton:active {
+  transform: scale(0.98);
+}
+.bouton:disabled {
+  background: var(--trait);
+  color: var(--second);
+  cursor: default;
+  transform: none;
+}
+.bouton--large {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 24px;
+  text-align: center;
+}
+
+@media (hover: hover) {
+  .onglet:hover {
+    color: var(--texte);
+  }
+  .onglet[aria-current]:hover {
+    color: var(--or-texte);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .barre,
+  .onglets {
+    background: var(--fond);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

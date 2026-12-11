@@ -1,0 +1,245 @@
+import { readFileSync } from 'node:fs';
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test, type Page } from '@playwright/test';
+
+const fichier = (nom: string): unknown => JSON.parse(readFileSync(`tests/donnees/${nom}`, 'utf8'));
+const JETON = 'github_pat_jeton_de_test';
+const API = 'https://api.github.com/**';
+
+/** Données figées : les tests restent valables quand la tâche remplace /data. */
+async function donnees(page: Page): Promise<void> {
+  await page.route(/\/data\/latest\.json/, (r) => r.fulfill({ json: fichier('2026-12-11.json') }));
+  await page.route(/\/data\/index\.json/, (r) => r.fulfill({ json: fichier('index.json') }));
+  await page.route(/\/data\/archive\/(.+\.json)/, (r) =>
+    r.fulfill({ json: fichier(r.request().url().split('/').at(-1) ?? '') }),
+  );
+  await page.route(/\/config\/config\.json/, (r) =>
+    r.fulfill({ json: { rubriques_actives: ['epr2', 'ia', 'tech'], mots_cles_prioritaires: ['Penly'], sources_exclues: [], max_items_par_rubrique: 5, updated_at: '2026-12-11T05:00:00Z' } }),
+  );
+}
+
+test.describe('avec données', () => {
+  test.beforeEach(async ({ page }) => {
+    const erreurs: string[] = [];
+    page.on('pageerror', (e) => erreurs.push(e.message));
+    page.on('console', (m) => {
+      if (/Content Security Policy/.test(m.text())) erreurs.push(m.text());
+    });
+
+    await donnees(page);
+    await page.addInitScript(() => localStorage.setItem('installation-proposee', 'oui'));
+    (page as Page & { erreurs?: string[] }).erreurs = erreurs;
+  });
+  test.afterEach(({ page }) => {
+    expect((page as Page & { erreurs?: string[] }).erreurs).toEqual([]);
+  });
+
+  test('chaque écran : lisible, accessible, sans débordement', async ({ page }, info) => {
+    const ecrans: [string, string][] = [
+      ['aujourdhui', 'Vendredi 11 décembre'],
+      ['archives', 'Archives'],
+      ['archives/2026-12-10', 'Jeudi 10 décembre'],
+      ['favoris', 'Favoris'],
+      ['reglages', 'Réglages'],
+    ];
+    for (const [route, titre] of ecrans) {
+      await page.goto(`#/${route}`);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(titre);
+      await page.evaluate(() => document.fonts.ready);
+      await page.waitForTimeout(800);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBe(0);
+      const petites = await page.evaluate(() =>
+        [...document.querySelectorAll('a, button')]
+          .map((e) => ({ t: e.textContent, h: e.getBoundingClientRect().height }))
+          .filter((e) => e.h < 44),
+      );
+      expect(petites, `cibles trop petites sur ${route}`).toEqual([]);
+      const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+      expect(axe.violations.map((v) => [v.id, v.nodes.map((n) => n.target.join(' '))])).toEqual([]);
+      const { erreurs = [] } = page as Page & { erreurs?: string[] };
+      expect(erreurs).toEqual([]);
+      const nom = `${info.project.name}-${route.replace('/', '-')}${process.env.MOTEUR ? '-webkit' : ''}`;
+      await page.screenshot({ path: `captures/${nom}.png`, fullPage: route === 'reglages' });
+      // Sous WebKit, la capture elle-même injecte un style que la politique de sécurité refuse.
+      erreurs.length = 0;
+    }
+  });
+
+  test('recherche sans accents, puis retour à la liste', async ({ page }) => {
+    await page.goto('#/archives');
+    await expect(page.getByText('3 veilles lisibles hors ligne')).toBeVisible();
+    await page.getByRole('searchbox').fill('SURETE dossier');
+    await expect(page.getByText('1 résultat')).toBeVisible();
+    await expect(page.locator('mark').first()).toHaveText('dossier');
+    await page.getByRole('searchbox').fill('zzz');
+    await expect(page.getByText('Aucune actu pour « zzz »')).toBeVisible();
+    await page.getByRole('searchbox').fill('matter');
+    await page.locator('.resultat').click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Jeudi 10 décembre');
+    await expect(page.getByText('Rien de majeur ce jour-là.')).toBeVisible();
+    await page.locator('.retour').click();
+    await expect(page.getByRole('searchbox')).toHaveValue('matter');
+  });
+
+  test('une date inconnue ne casse rien', async ({ page }) => {
+    await page.route(/archive\/2020/, (r) => r.fulfill({ status: 404 }));
+    await page.goto('#/archives/2020-01-01');
+    await expect(page.getByText('Cette veille n’est pas disponible')).toBeVisible();
+    await page.goto('#/archives/<img src=x>');
+    await expect(page.getByText('Cette veille n’est pas disponible')).toBeVisible();
+  });
+
+  test('favoris : ajout, persistance, retrait annulable', async ({ page }) => {
+    await page.goto('');
+    await page.locator('.action--favori').nth(1).click();
+    await page.locator('.action--favori').nth(0).click();
+    await page.goto('#/favoris');
+    await page.reload();
+    await expect(page.locator('.carte__titre')).toHaveCount(2);
+    await expect(page.locator('.carte__titre').first()).toContainText('Penly');
+    await page.locator('.action--favori').first().click();
+    await expect(page.locator('.carte__titre')).toHaveCount(1);
+    await page.getByRole('button', { name: 'Annuler' }).click();
+    await expect(page.locator('.carte__titre').first()).toContainText('Penly');
+    await page.reload();
+    await expect(page.locator('.carte__titre')).toHaveCount(2);
+  });
+
+  test('thème et taille du texte, retenus au rechargement', async ({ page }) => {
+    await page.goto('#/reglages');
+    await page.getByRole('radio', { name: 'Sombre' }).check({ force: true });
+    await page.getByRole('radio', { name: 'Grande' }).check({ force: true });
+    await page.reload();
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'sombre');
+    await expect(page.locator('html')).toHaveAttribute('data-taille', 'grande');
+    expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(14, 14, 14)');
+    await page.getByRole('radio', { name: 'Clair' }).check({ force: true });
+    expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(247, 245, 240)');
+  });
+
+  async function connecter(page: Page): Promise<void> {
+    await page.goto('#/reglages');
+    await page.getByLabel('Dépôt').fill('moi/veille');
+    await page.getByLabel('Jeton GitHub').fill(JETON);
+    await page.getByRole('button', { name: 'Enregistrer' }).click();
+    await expect(page.getByText('Jeton enregistré', { exact: false }).first()).toBeVisible();
+  }
+
+  test('synchronisation : écrit config.json avec le bon sha, sans perdre les champs inconnus', async ({ page }) => {
+    const existant = { schema_version: 1, champ_de_la_tache: 'à garder', max_items_par_rubrique: 5 };
+    let lectures = 0;
+    const envois: { sha?: string; content: string }[] = [];
+    await page.route(API, async (r) => {
+      expect(r.request().url()).toBe('https://api.github.com/repos/moi/veille/contents/config/config.json');
+      if (r.request().method() === 'OPTIONS') return r.continue();
+      expect(await r.request().headerValue('authorization')).toBe(`Bearer ${JETON}`);
+      if (r.request().method() === 'GET') {
+        lectures++;
+        const content = Buffer.from(JSON.stringify(existant)).toString('base64');
+        return r.fulfill({ json: { sha: `sha${lectures}`, content } });
+      }
+      envois.push(r.request().postDataJSON() as { sha?: string; content: string });
+      // Le premier envoi tombe sur un conflit : l'app doit relire puis réessayer.
+      return envois.length === 1 ? r.fulfill({ status: 409, json: {} }) : r.fulfill({ json: {} });
+    });
+    await connecter(page);
+    await page.getByRole('switch', { name: 'Tech' }).click();
+    await page.getByRole('button', { name: 'Plus d’actus' }).click();
+    await page.getByLabel('Mots-clés prioritaires').fill('Réacteur');
+    await page.getByRole('button', { name: 'Ajouter' }).first().click();
+    await page.getByLabel('Sources exclues').fill('pas un site');
+    await page.getByRole('button', { name: 'Ajouter' }).nth(1).click();
+    await expect(page.getByText('Écris un nom de site')).toBeVisible();
+    await page.getByLabel('Sources exclues').fill('https://www.Exemple.com/page');
+    await page.getByRole('button', { name: 'Ajouter' }).nth(1).click();
+    await expect(page.getByText('Des changements n’ont pas encore été envoyés.')).toBeVisible();
+    await page.getByRole('button', { name: 'Synchroniser avec la veille' }).click();
+    await expect(page.getByText('À jour. Appliqué à la prochaine veille.')).toBeVisible();
+    expect(envois.map((e) => e.sha)).toEqual(['sha1', 'sha2']);
+    const ecrit = JSON.parse(Buffer.from(envois[1]?.content ?? '', 'base64').toString('utf8')) as Record<string, unknown>;
+    expect(ecrit).toMatchObject({
+      schema_version: 1,
+      champ_de_la_tache: 'à garder',
+      rubriques_actives: ['epr2', 'ia'],
+      mots_cles_prioritaires: ['Penly', 'Réacteur'],
+      sources_exclues: ['exemple.com'],
+      max_items_par_rubrique: 6,
+    });
+    expect(Number.isNaN(Date.parse(String(ecrit.updated_at)))).toBe(false);
+  });
+
+  test('jeton : refus d’un jeton classique, erreur claire, jamais affiché, oubli', async ({ page }) => {
+    await page.route(API, (r) =>
+      r.request().method() === 'PUT' ? r.fulfill({ status: 403, json: {} }) : r.fulfill({ status: 404, json: {} }),
+    );
+    await page.goto('#/reglages');
+    await expect(page.getByRole('button', { name: 'Synchroniser avec la veille' })).toBeDisabled();
+    await page.getByLabel('Dépôt').fill('moi/veille');
+    await page.getByLabel('Jeton GitHub').fill('ghp_jeton_classique');
+    await page.getByRole('button', { name: 'Enregistrer' }).click();
+    await expect(page.getByText('Il faut un jeton « fine-grained »')).toBeVisible();
+    await connecter(page);
+    expect(await page.content()).not.toContain(JETON);
+    await page.getByRole('button', { name: 'Synchroniser avec la veille' }).click();
+    await expect(page.getByText('Ce jeton ne peut pas écrire ici')).toBeVisible();
+    await page.getByRole('button', { name: 'Oublier le jeton' }).click();
+    await expect(page.getByLabel('Jeton GitHub')).toBeVisible();
+    const restes = await page.evaluate(async () => {
+      const db = await new Promise<IDBDatabase>((ok) => {
+        const r = indexedDB.open('veille');
+        r.onsuccess = () => ok(r.result);
+      });
+      return new Promise((ok) => {
+        const r = db.transaction('reglages').objectStore('reglages').get('jeton');
+        r.onsuccess = () => ok(r.result ?? null);
+      });
+    });
+    expect(restes).toBeNull();
+  });
+});
+
+test('veille illisible ou incomplète : l’app reste debout', async ({ page }) => {
+  await page.route(/\/data\/latest\.json/, (r) =>
+    r.fulfill({
+      json: {
+        schema_version: 99,
+        rubriques: [null, { id: 'epr2' }, { id: 'sante', nom: 'Santé', items: [{ titre: 'Seul' }, { titre: 'Piège', source_nom: 'X', source_url: 'javascript:alert(1)' }] }],
+      },
+    }),
+  );
+  await page.goto('');
+  await expect(page.getByText('Rien de majeur aujourd’hui.')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Seul' })).toBeVisible();
+  await expect(page.locator('main a')).toHaveCount(0);
+});
+
+test.describe('hors ligne', () => {
+  test.use({ serviceWorkers: 'allow' });
+  test('tout se relit sans réseau', async ({ page, context }) => {
+    await page.goto('');
+    await page.locator('.carte').first().waitFor();
+    await page.evaluate(() => navigator.serviceWorker.ready);
+    await page.goto('#/archives');
+    await expect(page.getByText(/lisibles? hors ligne/)).toBeVisible();
+    await page.waitForTimeout(1500);
+    await context.setOffline(true);
+    await page.goto('#/aujourdhui');
+    await page.reload();
+    await expect(page.locator('.carte').first()).toBeVisible();
+    await expect(page.getByText(/Hors ligne, reçue/)).toBeVisible();
+    await page.goto('#/archives');
+    await page.locator('.jour').last().click();
+    await expect(page.locator('.carte').first()).toBeVisible();
+    expect(await page.evaluate(() => document.fonts.check('16px Fraunces'))).toBe(true);
+  });
+});
+
+test('bannière d’installation : une seule fois', async ({ page }, info) => {
+  test.skip(!info.project.name.startsWith('iphone'));
+  await page.goto('');
+  await expect(page.getByText('Pour l’installer')).toBeVisible({ timeout: 6000 });
+  await page.screenshot({ path: `captures/${info.project.name}-banniere.png` });
+  await page.reload();
+  await page.waitForTimeout(3500);
+  await expect(page.getByText('Pour l’installer')).toHaveCount(0);
+});
