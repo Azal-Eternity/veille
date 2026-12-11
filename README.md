@@ -48,8 +48,8 @@ La tâche planifiée écrit dans `data/` et lit `config/config.json`. Le build c
 
 | Fichier | Contenu | Écrit par |
 |---|---|---|
-| `data/latest.json` | Dernière veille | la tâche |
-| `data/archive/AAAA-MM-JJ.json` | Une veille par jour | la tâche |
+| `data/latest.json` | Dernière édition du jour | la tâche |
+| `data/archive/AAAA-MM-JJ.json` | Une veille par jour ; les éditions de 14 h et 19 h remplacent celle du matin | la tâche |
 | `data/index.json` | Dates disponibles, la plus récente d'abord : `["2026-12-11", …]` | la tâche |
 | `config/config.json` | Préférences | l'app |
 

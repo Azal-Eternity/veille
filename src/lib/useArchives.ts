@@ -33,7 +33,7 @@ export function useArchives(derniere: Veille | null, demarrer: boolean): Archive
   const ouvrir = useCallback(
     async (date: string): Promise<boolean> => {
       try {
-        const v = { ...(await lireVeille(`data/archive/${date}.json`)), date };
+        const v = { ...(await lireVeille(`data/archive/${date}.json`, true)), date };
         ajouter([v]);
         await ecrire('veilles', date, v).catch(() => undefined);
         return true;
@@ -65,7 +65,9 @@ export function useArchives(derniere: Veille | null, demarrer: boolean): Archive
         // Hors ligne : la liste enregistrée suffit.
       }
       setPret(true);
-      const connues = new Set(gardees.map((v) => v.date));
+      // Une journée compte plusieurs éditions : la copie du jour de la dernière visite est peut-être incomplète.
+      const passees = gardees.map((v) => v.date).filter((d) => d !== derniere?.date).sort();
+      const connues = new Set([...passees.slice(0, -1), derniere?.date]);
       const manquantes = [...dates].sort().reverse().slice(0, A_GARDER).filter((d) => !connues.has(d));
       for (let i = 0; actif && i < manquantes.length; i += EN_PARALLELE) {
         await Promise.all(manquantes.slice(i, i + EN_PARALLELE).map(ouvrir));

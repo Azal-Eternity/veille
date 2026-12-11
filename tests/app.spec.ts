@@ -243,3 +243,20 @@ test('bannière d’installation : une seule fois', async ({ page }, info) => {
   await page.waitForTimeout(3500);
   await expect(page.getByText('Pour l’installer')).toHaveCount(0);
 });
+
+test('plusieurs éditions par jour : la journée passée est complétée', async ({ page }) => {
+  await donnees(page);
+  const hier = fichier('2026-12-10.json') as Record<string, unknown>;
+  await page.route(/\/data\/latest\.json/, (r) => r.fulfill({ json: { ...hier, a_retenir: 'Édition du matin' } }));
+  await page.route(/\/data\/index\.json/, (r) => r.fulfill({ json: ['2026-12-10', '2026-12-09'] }));
+  await page.goto('#/archives');
+  await expect(page.getByText('Édition du matin')).toBeVisible();
+  await page.waitForTimeout(800);
+
+  await page.route(/\/data\/latest\.json/, (r) => r.fulfill({ json: fichier('2026-12-11.json') }));
+  await page.route(/\/data\/index\.json/, (r) => r.fulfill({ json: fichier('index.json') }));
+  await page.route(/\/data\/archive\/2026-12-10\.json/, (r) => r.fulfill({ json: { ...hier, a_retenir: 'Édition du soir' } }));
+  await page.reload();
+  await expect(page.getByText('Édition du soir')).toBeVisible();
+  await expect(page.getByText('Édition du matin')).toHaveCount(0);
+});
