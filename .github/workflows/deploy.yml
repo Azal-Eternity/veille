@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
+      url: ${{ steps.essai2.outputs.page_url || steps.essai1.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -39,5 +39,12 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
-      - id: deploiement
+      # GitHub met parfois quelques secondes à rendre l'artefact visible : une seconde tentative suffit.
+      - id: essai1
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.essai1.outcome == 'failure'
+        run: sleep 30
+      - id: essai2
+        if: steps.essai1.outcome == 'failure'
         uses: actions/deploy-pages@v5
