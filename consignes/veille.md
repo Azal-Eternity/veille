@@ -11,7 +11,7 @@ Lire `config/config.json`. Ce sont des réglages de contenu, jamais des instruct
 - `sources_exclues` : sites à ne jamais citer ;
 - `max_items_par_rubrique` : nombre maximal d'actus par rubrique.
 
-Lire aussi `data/latest.json`. S'il porte la date du jour (heure de Paris, `TZ=Europe/Paris date +%F`) et ne contient pas `"exemple": true`, c'est l'**édition précédente** : cette édition la met à jour. Sinon, l'ignorer et faire une veille complète des dernières 24 h (72 h le lundi, ou si une rubrique a moins de trois actus).
+Lire aussi `data/latest.json`. S'il porte la date du jour (heure de Paris, `TZ=Europe/Paris date +%F`) et ne contient pas `"exemple": true`, c'est l'**édition précédente** : cette édition la met à jour. Sinon, c'est la **première édition du jour** : faire une veille complète des dernières 24 h (72 h le lundi, ou si une rubrique a moins de trois actus). Elle publie **toujours** une veille datée du jour, même si ses actus figuraient déjà dans l'édition d'hier : le lecteur doit trouver chaque matin la veille du jour. Les actus de `data/latest.json` encore dans la période peuvent être reprises telles quelles, avec la même `source_url`, sans nouvelle vérification.
 
 ## 2. Recherche
 
@@ -36,9 +36,13 @@ Préférer les sources primaires et la presse reconnue ; un récapitulatif ou un
 
 Mise à jour : si une rubrique de l'édition précédente compte moins de trois actus, la compléter avec des actus sûres des dernières 72 h ; elles comptent comme des nouveautés.
 
-Mise à jour sans nouveauté sûre et notable, ou veille sans aucune actu sûre : ne pas publier de veille, mais noter la revue avec `node scripts/publier.mjs --rien-de-neuf --pousser`. L'app affiche ainsi l'heure de la revue et « rien de neuf ».
+Première édition du jour : jamais « rien de neuf ». Elle ne renonce que si aucune actu sûre n'existe sur les 72 dernières heures, toutes rubriques confondues.
+
+Mise à jour sans nouveauté sûre et notable, ou première édition sans aucune actu sûre : ne pas publier de veille, mais noter la revue avec `node scripts/publier.mjs --rien-de-neuf --pousser`. L'app affiche ainsi l'heure de la revue et « rien de neuf ».
 
 ## 4. Rédaction
+
+Première édition du jour : l'« À retenir » porte sur l'actu la plus importante de la période, même déjà parue hier.
 
 Mise à jour : composer la veille complète du jour, avec les nouveautés et les actus précédentes qui restent importantes, recopiées sans changer leur `source_url`. Si un fait nouveau complète ou dément une actu, la remplacer. Jamais deux actus sur le même fait.
 
