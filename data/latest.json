@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-11",
-  "titre": "Veille du vendredi 11 décembre 2026",
-  "generated_at": "2026-12-11T19:03:35.862Z",
+  "date": "2026-12-12",
+  "titre": "Veille du samedi 12 décembre 2026",
+  "generated_at": "2026-12-12T13:12:33.052Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -49,10 +49,20 @@
       "vide": false,
       "items": [
         {
+          "titre": "OpenAI lance GPT-6.3 Astra, capable de percevoir son et vidéo",
+          "resume": "OpenAI déploie GPT-6.3 Astra dans ChatGPT, Codex et l’API, avec perception audio-vidéo native et un mode persistant de 24 heures.",
+          "pourquoi": "Les abonnés payants obtiennent trois fois plus d’usage qu’avec GPT-6.2, au même tarif d’API qu’avant.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "Fortune",
+          "source_url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+          "date_info": "2026-12-11"
+        },
+        {
           "titre": "Macron appelle l'Europe à soutenir Mistral AI",
           "resume": "Le président qualifie Mistral AI de « bien public européen » et demande à l'Europe de faire bloc face aux acteurs américains et chinois.",
           "pourquoi": "Un soutien politique fort à l'IA souveraine européenne, citant explicitement Mistral.",
-          "importance": 1,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "Maddyness",
           "source_url": "https://www.maddyness.com/2026/12/10/ia-emmanuel-macron-appelle-leurope-a-faire-bloc-derriere-mistral/",
@@ -62,7 +72,7 @@
           "titre": "Google ouvre son agent Gemini aux modèles Claude et OpenAI",
           "resume": "L'agent Gemini pour Workspace passe en mondial, avec Claude activable par les administrateurs et OpenAI en préversion la semaine suivante.",
           "pourquoi": "Google accepte des modèles concurrents dans son offre entreprise, ce qui change le choix des clients Workspace.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "9to5Google",
           "source_url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
@@ -72,7 +82,7 @@
           "titre": "Anthropic sort Claude Duet de la préversion",
           "resume": "L'agent de travail proactif devient disponible pour les abonnés dans plus de 150 pays, hors Espace économique européen, Royaume-Uni et Suisse.",
           "pourquoi": "Les utilisateurs européens ne peuvent pas encore y accéder.",
-          "importance": 3,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "Heise",
           "source_url": "https://www.heise.de/news/Claude-Duet-startet-in-153-Laendern-Europa-muss-noch-warten-11557094.html",
@@ -82,7 +92,7 @@
           "titre": "Anthropic bloque Claude pour la recherche de failles en cryptographie",
           "resume": "Anthropic étend ses garde-fous cyber pour empêcher Claude de faire progresser les attaques contre le chiffrement largement utilisé.",
           "pourquoi": "Les limites s'appliquent aussi aux membres de son programme de vérification cyber.",
-          "importance": 4,
+          "importance": 5,
           "rumeur": false,
           "source_nom": "CNBC",
           "source_url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
@@ -129,5 +139,5 @@
       ]
     }
   ],
-  "a_retenir": "EDF valide l'investissement de 72,8 milliards d'euros pour six EPR2, dont Penly, sous réserve de l'accord européen sur le financement."
+  "a_retenir": "EDF valide l’investissement de 72,8 milliards d’euros pour six EPR2, sous réserve de Bruxelles, tandis qu’OpenAI lance GPT-6.3 Astra."
 }
