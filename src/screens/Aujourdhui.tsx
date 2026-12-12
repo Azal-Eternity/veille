@@ -3,7 +3,7 @@ import { useEffect, useState } from 'preact/hooks';
 import { Rubriques } from '../components/Rubriques';
 import { Squelette } from '../components/Squelette';
 import { TitreRepliable } from '../components/TitreRepliable';
-import { aujourdhui, dateCourte, heure, ilYA, jourEtMois, nomDuJour, salutation } from '../lib/dates';
+import { aujourdhui, dateCourte, ilYA, jourEtMois, nomDuJour, quand, salutation } from '../lib/dates';
 import type { Favoris } from '../lib/useFavoris';
 import { useTirer } from '../lib/useTirer';
 import type { VeilleDuJour } from '../lib/useVeille';
@@ -21,7 +21,7 @@ function useMaintenant(): number {
 }
 
 export function Aujourdhui({ jour, favoris }: { jour: VeilleDuJour; favoris: Favoris }): JSX.Element {
-  const { veille, recue, statut, horsLigne, rafraichir } = jour;
+  const { veille, revue, recue, statut, horsLigne, rafraichir } = jour;
   const tirage = useTirer(rafraichir);
   const maintenant = Math.max(useMaintenant(), recue);
 
@@ -37,13 +37,18 @@ export function Aujourdhui({ jour, favoris }: { jour: VeilleDuJour; favoris: Fav
           <p class="entete__salut">
             {salutation()} {PRENOM}
           </p>
-          <p class="entete__meta">
+          <div class="entete__meta">
+            {veille.generated_at && (
+              <p class="entete__maj">Mise à jour {quand(veille.generated_at, new Date(maintenant))}</p>
+            )}
+            {revue?.resultat === 'rien' && revue.verifiee_at > veille.generated_at && (
+              <p>Revue {quand(revue.verifiee_at, new Date(maintenant))} : rien de neuf</p>
+            )}
             <button type="button" onClick={() => void rafraichir()}>
-              {horsLigne ? 'Hors ligne, reçue ' : 'Mis à jour '}
-              {ilYA(recue, maintenant)}
+              {horsLigne ? 'Hors ligne, chargée ' : 'Chargée '}
+              {ilYA(recue, maintenant)} · Actualiser
             </button>
-            {veille.generated_at && <span>Rédigée à {heure(veille.generated_at)}</span>}
-          </p>
+          </div>
         </header>
         <Rubriques veille={veille} favoris={favoris} siVide="Rien de majeur aujourd’hui." />
       </>

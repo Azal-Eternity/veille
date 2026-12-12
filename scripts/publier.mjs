@@ -2,6 +2,7 @@
  * Publie la veille du jour. Utilisé par la tâche planifiée :
  *   node scripts/publier.mjs /tmp/veille.json             vérifie seulement
  *   node scripts/publier.mjs /tmp/veille.json --pousser   vérifie, écrit data/ et envoie sur main
+ *   node scripts/publier.mjs --rien-de-neuf --pousser     note seulement l'heure de la revue (data/verification.json)
  *
  * Entrée : { "rubriques": [{ "id": "epr2", "items": [...] }], "a_retenir": "…" }
  * La date, le titre, l'index et l'archive sont calculés ici. Une veille mal formée est refusée en bloc.
@@ -78,6 +79,10 @@ function verifier(entree, config, jour) {
   return { schema_version: 1, date: jour, titre: `Veille du ${long}`, generated_at: new Date().toISOString(), rubriques, a_retenir };
 }
 
+/** L'app affiche l'heure de la dernière revue, même quand elle n'a rien trouvé. */
+const noterRevue = (resultat, instant = new Date().toISOString()) =>
+  writeFileSync('data/verification.json', `${JSON.stringify({ schema_version: 1, verifiee_at: instant, resultat }, null, 2)}\n`);
+
 function ecrire(veille) {
   mkdirSync('data/archive', { recursive: true });
   for (const f of readdirSync('data/archive')) if (lire(`data/archive/${f}`).exemple) rmSync(`data/archive/${f}`);
@@ -86,14 +91,20 @@ function ecrire(veille) {
   writeFileSync('data/latest.json', json);
   const jours = readdirSync('data/archive').map((f) => f.replace('.json', '')).sort().reverse();
   writeFileSync('data/index.json', JSON.stringify(jours) + '\n');
+  noterRevue('publiee', veille.generated_at);
 }
 
 const [fichier, option] = process.argv.slice(2);
 try {
-  if (!fichier) throw new Error('Usage : node scripts/publier.mjs <veille.json> [--pousser]');
-  const entree = lire(fichier);
+  if (!fichier) throw new Error('Usage : node scripts/publier.mjs <veille.json> [--pousser], ou --rien-de-neuf --pousser');
+  const rien = fichier === '--rien-de-neuf';
+  const entree = rien ? null : lire(fichier);
   const jour = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris' }).format(new Date());
   if (option !== '--pousser') {
+    if (rien) {
+      console.log('Ajoute --pousser pour noter la revue.');
+      process.exit();
+    }
     verifier(entree, lire('config/config.json'), jour);
     console.log('Veille valide. Ajoute --pousser pour la publier.');
   } else {
@@ -102,9 +113,10 @@ try {
       // Toujours repartir de main : l'app y écrit aussi (config.json).
       git('fetch', 'origin', 'main');
       git('checkout', '--quiet', '--detach', 'FETCH_HEAD');
-      ecrire(verifier(entree, lire('config/config.json'), jour));
+      if (rien) noterRevue('rien');
+      else ecrire(verifier(entree, lire('config/config.json'), jour));
       git('add', '--all', 'data');
-      git('-c', 'user.name=Azal-Eternity', '-c', 'user.email=297644030+Azal-Eternity@users.noreply.github.com', 'commit', '--quiet', '-m', `Veille du ${jour}`);
+      git('-c', 'user.name=Azal-Eternity', '-c', 'user.email=297644030+Azal-Eternity@users.noreply.github.com', 'commit', '--quiet', '-m', rien ? `Veille du ${jour} : rien de neuf` : `Veille du ${jour}`);
       try {
         git('push', 'origin', 'HEAD:refs/heads/main');
         break;
@@ -112,7 +124,7 @@ try {
         if (essai === 3) throw e;
       }
     }
-    console.log(`Veille du ${jour} publiée sur main (${git('rev-parse', '--short', 'HEAD')}).`);
+    console.log(`${rien ? 'Revue notée' : `Veille du ${jour} publiée`} sur main (${git('rev-parse', '--short', 'HEAD')}).`);
   }
 } catch (e) {
   console.error(e.message);

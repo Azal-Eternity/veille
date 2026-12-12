@@ -1,4 +1,4 @@
-import type { Item, Rubrique, Veille } from './types';
+import type { Item, Revue, Rubrique, Veille } from './types';
 
 type Objet = Record<string, unknown>;
 
@@ -74,4 +74,9 @@ export function normaliserVeille(brut: unknown): Veille | null {
     a_retenir,
     exemple: brut.exemple === true,
   };
+}
+
+export function normaliserRevue(brut: unknown): Revue | null {
+  if (!estObjet(brut) || typeof brut.verifiee_at !== 'string' || Number.isNaN(Date.parse(brut.verifiee_at))) return null;
+  return { verifiee_at: brut.verifiee_at, resultat: brut.resultat === 'rien' ? 'rien' : 'publiee' };
 }

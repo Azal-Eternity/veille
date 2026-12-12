@@ -16,6 +16,12 @@ export interface Rubrique {
   items: Item[];
 }
 
+/** Dernier passage de la tâche planifiée, qu'il ait publié ou non. */
+export interface Revue {
+  verifiee_at: string;
+  resultat: 'publiee' | 'rien';
+}
+
 export interface Veille {
   date: string;
   titre: string;

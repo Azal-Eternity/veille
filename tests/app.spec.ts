@@ -10,6 +10,9 @@ const API = 'https://api.github.com/**';
 /** Données figées : les tests restent valables quand la tâche remplace /data. */
 async function donnees(page: Page): Promise<void> {
   await page.route(/\/data\/latest\.json/, (r) => r.fulfill({ json: fichier('2026-12-11.json') }));
+  await page.route(/\/data\/verification\.json/, (r) =>
+    r.fulfill({ json: { schema_version: 1, verifiee_at: '2026-12-11T13:02:00Z', resultat: 'rien' } }),
+  );
   await page.route(/\/data\/index\.json/, (r) => r.fulfill({ json: fichier('index.json') }));
   await page.route(/\/data\/archive\/(.+\.json)/, (r) =>
     r.fulfill({ json: fichier(r.request().url().split('/').at(-1) ?? '') }),
@@ -228,7 +231,7 @@ test.describe('hors ligne', () => {
     await page.goto('#/aujourdhui');
     await page.reload();
     await expect(page.locator('.carte').first()).toBeVisible();
-    await expect(page.getByText(/Hors ligne, reçue/)).toBeVisible();
+    await expect(page.getByText(/Hors ligne, chargée/)).toBeVisible();
     await page.goto('#/archives');
     await page.locator('.jour').last().click();
     await expect(page.locator('.carte').first()).toBeVisible();
@@ -365,4 +368,24 @@ test.describe('notifications', () => {
     await bascule(page).click();
     await expect(page.getByText('Les notifications de Veille sont bloquées')).toBeVisible();
   });
+});
+
+test('date et heure de mise à jour, et revue sans nouveauté', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-12-11T19:30:00Z'));
+  await donnees(page);
+  await page.addInitScript(() => localStorage.setItem('installation-proposee', 'oui'));
+  await page.goto('#/aujourdhui');
+  await expect(page.getByText('Mise à jour aujourd’hui à 07:00')).toBeVisible();
+  await expect(page.getByText('Revue aujourd’hui à 14:02 : rien de neuf')).toBeVisible();
+  await expect(page.getByRole('button', { name: /Chargée à l’instant · Actualiser/ })).toBeVisible();
+
+  // Sans revue notée, rien à signaler.
+  await page.route(/\/data\/verification\.json/, (r) => r.fulfill({ status: 404 }));
+  await page.reload();
+  await expect(page.getByText('Mise à jour aujourd’hui à 07:00')).toBeVisible();
+  await expect(page.getByText(/rien de neuf/)).toBeHidden();
+
+  await page.clock.setFixedTime(new Date('2026-12-13T09:00:00Z'));
+  await page.reload();
+  await expect(page.getByText('Mise à jour le vendredi 11 décembre à 07:00')).toBeVisible();
 });

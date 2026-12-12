@@ -43,3 +43,17 @@ export const dateLongue = (iso: string): string =>
   new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(
     jourLocal(iso),
   );
+
+/** « aujourd’hui à 20:03 », « hier à 07:02 », « le jeudi 10 décembre à 14:01 » */
+export function quand(instant: string, maintenant = new Date()): string {
+  const d = new Date(instant);
+  const jour = (x: Date): number => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
+  const ecart = Math.round((jour(maintenant) - jour(d)) / 864e5);
+  const date =
+    ecart === 0
+      ? 'aujourd’hui'
+      : ecart === 1
+        ? 'hier'
+        : `le ${new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }).format(d)}`;
+  return `${date} à ${heure(instant)}`;
+}

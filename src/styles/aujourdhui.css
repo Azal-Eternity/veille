@@ -15,16 +15,19 @@
   line-height: 1.4;
 }
 .entete__meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  column-gap: 14px;
+  display: grid;
+  justify-items: start;
+  margin-top: 10px;
   color: var(--second);
   font-size: var(--t-xs);
   font-variant-numeric: tabular-nums;
 }
+.entete__maj {
+  color: var(--texte);
+}
 .entete__meta button {
   min-height: 44px;
+  text-align: start;
   transition: color 200ms var(--courbe);
 }
 .entete__meta button:active {

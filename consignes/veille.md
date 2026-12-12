@@ -36,7 +36,7 @@ Préférer les sources primaires et la presse reconnue ; un récapitulatif ou un
 
 Mise à jour : si une rubrique de l'édition précédente compte moins de trois actus, la compléter avec des actus sûres des dernières 72 h ; elles comptent comme des nouveautés.
 
-Mise à jour sans nouveauté sûre et notable, ou veille sans aucune actu sûre : ne rien publier.
+Mise à jour sans nouveauté sûre et notable, ou veille sans aucune actu sûre : ne pas publier de veille, mais noter la revue avec `node scripts/publier.mjs --rien-de-neuf --pousser`. L'app affiche ainsi l'heure de la revue et « rien de neuf ».
 
 ## 4. Rédaction
 

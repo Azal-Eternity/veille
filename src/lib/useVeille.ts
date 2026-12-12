@@ -1,15 +1,19 @@
 import { useCallback, useEffect, useRef, useState } from 'preact/hooks';
-import { lireVeille } from './api';
+import { lireJson, lireVeille } from './api';
+import { normaliserRevue } from './normaliser';
 import { ecrire, lire } from './stockage';
-import type { Veille } from './types';
+import type { Revue, Veille } from './types';
 
 interface Cache {
   veille: Veille;
   recue: number;
+  revue?: Revue | null;
 }
 
 export interface EtatVeille {
   veille: Veille | null;
+  /** Dernier passage de la tâche, même sans nouvelle veille. */
+  revue: Revue | null;
   /** Instant de la dernière réception réussie. */
   recue: number;
   statut: 'chargement' | 'pret' | 'erreur';
@@ -24,18 +28,22 @@ export interface VeilleDuJour extends EtatVeille {
 }
 
 export function useVeille(): VeilleDuJour {
-  const [etat, setEtat] = useState<EtatVeille>({ veille: null, recue: 0, statut: 'chargement', horsLigne: false });
+  const [etat, setEtat] = useState<EtatVeille>({ veille: null, revue: null, recue: 0, statut: 'chargement', horsLigne: false });
   const enCours = useRef<Promise<boolean> | null>(null);
 
   const rafraichir = useCallback((): Promise<boolean> => {
     enCours.current ??= (async () => {
       try {
-        const veille = await lireVeille('data/latest.json', true);
+        const [veille, revue] = await Promise.all([
+          lireVeille('data/latest.json', true),
+          // Facultative : absente tant que la tâche n'a rien noté.
+          lireJson('data/verification.json', true).then(normaliserRevue, () => null),
+        ]);
         const recue = Date.now();
-        setEtat({ veille, recue, statut: 'pret', horsLigne: false });
+        setEtat({ veille, revue, recue, statut: 'pret', horsLigne: false });
         // Le cache est un confort : s'il échoue (navigation privée), l'app continue.
         await Promise.allSettled([
-          ecrire('reglages', CLE, { veille, recue } satisfies Cache),
+          ecrire('reglages', CLE, { veille, recue, revue } satisfies Cache),
           veille.date ? ecrire('veilles', veille.date, veille) : Promise.resolve(),
         ]);
         return true;
@@ -52,7 +60,7 @@ export function useVeille(): VeilleDuJour {
   useEffect(() => {
     void (async () => {
       const cache = await lire<Cache>('reglages', CLE).catch(() => undefined);
-      if (cache) setEtat((e) => (e.veille ? e : { ...cache, statut: 'pret', horsLigne: false }));
+      if (cache) setEtat((e) => (e.veille ? e : { ...cache, revue: cache.revue ?? null, statut: 'pret', horsLigne: false }));
       await rafraichir();
     })();
     const retour = (): void => {

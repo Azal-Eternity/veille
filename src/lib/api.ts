@@ -3,7 +3,7 @@ import type { Veille } from './types';
 
 /**
  * « reload » contourne le cache du navigateur et la stratégie stale-while-revalidate
- * du service worker : c'est ce qui rend « Mis à jour à l'instant » vrai.
+ * du service worker : c'est ce qui rend « Chargée à l'instant » vrai.
  */
 export async function lireJson(chemin: string, frais = false): Promise<unknown> {
   const rep = await fetch(`${import.meta.env.BASE_URL}${chemin}`, frais ? { cache: 'reload' } : {});
