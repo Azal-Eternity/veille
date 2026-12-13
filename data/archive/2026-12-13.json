@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "titre": "Veille du dimanche 13 décembre 2026",
+  "generated_at": "2026-12-13T06:12:28.245Z",
+  "rubriques": [
+    {
+      "id": "epr2",
+      "emoji": "⚛️",
+      "nom": "EPR2",
+      "vide": false,
+      "items": [
+        {
+          "titre": "EDF valide l'investissement dans les six premiers EPR2",
+          "resume": "Le conseil d'EDF autorise à l'unanimité la décision finale d'investissement pour Penly, Gravelines et Bugey, chiffrée à 72,8 milliards d'euros.",
+          "pourquoi": "C'est le feu vert décisif du programme, encore conditionné à l'aval de la Commission européenne sur le financement.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "EDF (GlobeNewswire)",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/fr/edf-le-conseil-d-administration-d-edf-autorise-la-d%C3%A9cision-finale-d-investissement-pour-les-six-premiers-r%C3%A9acteurs-du-programme-epr2-et-le-lancement-des-%C3%A9tudes-pour-les-huit-r%C3%A9acte.html",
+          "date_info": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "emoji": "🤖",
+      "nom": "IA",
+      "vide": false,
+      "items": [
+        {
+          "titre": "OpenAI lance GPT-6.3 Astra, capable de percevoir son et vidéo",
+          "resume": "OpenAI déploie GPT-6.3 Astra dans ChatGPT, Codex et l’API, avec perception audio-vidéo native et un mode persistant de 24 heures.",
+          "pourquoi": "Les abonnés payants obtiennent trois fois plus d’usage qu’avec GPT-6.2, au même tarif d’API qu’avant.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "Fortune",
+          "source_url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+          "date_info": "2026-12-11"
+        },
+        {
+          "titre": "Macron appelle l'Europe à soutenir Mistral AI",
+          "resume": "Le président qualifie Mistral AI de « bien public européen » et demande à l'Europe de faire bloc face aux acteurs américains et chinois.",
+          "pourquoi": "Un soutien politique fort à l'IA souveraine européenne, citant explicitement Mistral.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "Maddyness",
+          "source_url": "https://www.maddyness.com/2026/12/10/ia-emmanuel-macron-appelle-leurope-a-faire-bloc-derriere-mistral/",
+          "date_info": "2026-12-10"
+        },
+        {
+          "titre": "Anthropic sort Claude Duet de la préversion",
+          "resume": "L'agent de travail proactif devient disponible pour les abonnés dans plus de 150 pays, hors Espace économique européen, Royaume-Uni et Suisse.",
+          "pourquoi": "Les utilisateurs européens ne peuvent pas encore y accéder.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Heise",
+          "source_url": "https://www.heise.de/news/Claude-Duet-startet-in-153-Laendern-Europa-muss-noch-warten-11557094.html",
+          "date_info": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "emoji": "📱",
+      "nom": "Tech",
+      "vide": false,
+      "items": [
+        {
+          "titre": "Huawei dévoile Pura X Max et Watch Air lors de son événement mondial",
+          "resume": "Huawei présente à Istanbul un pliant à double écran large et une montre ultrafine, parmi huit nouveaux produits.",
+          "pourquoi": "Arrivée mondiale d'un pliant de nouvelle forme et d'une montre ultrafine.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "EBNewsDaily",
+          "source_url": "https://www.ebnewsdaily.co.za/2026/12/11/huawei-unveils-dual-wide-foldable-smartphone-and-watch-air-for-global-launch/",
+          "date_info": "2026-12-11"
+        },
+        {
+          "titre": "Les lunettes connectées Samsung en vente aux États-Unis dès 395 dollars",
+          "resume": "Les lunettes Gemini de Samsung, conçues avec Warby Parker et Gentle Monster, sont vendues depuis le 10 décembre aux États-Unis.",
+          "pourquoi": "Samsung et Google s'attaquent au marché des lunettes IA, dominé par Meta ; la demande dépasse déjà le stock.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "Android Authority",
+          "source_url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/",
+          "date_info": "2026-12-10"
+        },
+        {
+          "titre": "Xiaomi lance le Xiaomi 18 en Chine à 5 499 yuans",
+          "resume": "Le dernier flagship 2026 de Xiaomi embarque Snapdragon 8 Elite Gen 6, deux capteurs 200 Mpx et une batterie de 7 250 mAh.",
+          "pourquoi": "Aucun lancement mondial n'est annoncé : le modèle reste réservé à la Chine pour l'instant.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Nokiamob",
+          "source_url": "https://nokiamob.net/2026/12/11/xiaomi-18-official-launched-here-are-full-specs-features-and-prices/",
+          "date_info": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "a_retenir": "Le conseil d'EDF valide l'investissement de 72,8 milliards d'euros pour les six premiers EPR2, tandis qu'OpenAI lance GPT-6.3 Astra."
+}
