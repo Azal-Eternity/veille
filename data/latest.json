@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-13",
-  "titre": "Veille du dimanche 13 décembre 2026",
-  "generated_at": "2026-12-13T06:12:28.245Z",
+  "date": "2026-12-14",
+  "titre": "Veille du lundi 14 décembre 2026",
+  "generated_at": "2026-12-14T06:12:36.602Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -11,14 +11,14 @@
       "vide": false,
       "items": [
         {
-          "titre": "EDF valide l'investissement dans les six premiers EPR2",
-          "resume": "Le conseil d'EDF autorise à l'unanimité la décision finale d'investissement pour Penly, Gravelines et Bugey, chiffrée à 72,8 milliards d'euros.",
-          "pourquoi": "C'est le feu vert décisif du programme, encore conditionné à l'aval de la Commission européenne sur le financement.",
+          "titre": "EDF approuve l'investissement dans six EPR2, sous réserve de Bruxelles",
+          "resume": "Le conseil d'EDF valide à l'unanimité l'investissement pour Penly, Gravelines et Bugey, chiffré à 72,8 milliards d'euros, avec feu vert européen requis.",
+          "pourquoi": "Le premier béton nucléaire de Penly est visé pour 2029, mais le financement attend encore l'aval de la Commission européenne.",
           "importance": 1,
           "rumeur": false,
-          "source_nom": "EDF (GlobeNewswire)",
-          "source_url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/fr/edf-le-conseil-d-administration-d-edf-autorise-la-d%C3%A9cision-finale-d-investissement-pour-les-six-premiers-r%C3%A9acteurs-du-programme-epr2-et-le-lancement-des-%C3%A9tudes-pour-les-huit-r%C3%A9acte.html",
-          "date_info": "2026-12-10"
+          "source_nom": "L'Énergeek",
+          "source_url": "https://lenergeek.com/2026/12/11/edf-epr2-six-reacteurs-investissement-10-decembre-2026/",
+          "date_info": "2026-12-11"
         }
       ]
     },
@@ -37,26 +37,6 @@
           "source_nom": "Fortune",
           "source_url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
           "date_info": "2026-12-11"
-        },
-        {
-          "titre": "Macron appelle l'Europe à soutenir Mistral AI",
-          "resume": "Le président qualifie Mistral AI de « bien public européen » et demande à l'Europe de faire bloc face aux acteurs américains et chinois.",
-          "pourquoi": "Un soutien politique fort à l'IA souveraine européenne, citant explicitement Mistral.",
-          "importance": 2,
-          "rumeur": false,
-          "source_nom": "Maddyness",
-          "source_url": "https://www.maddyness.com/2026/12/10/ia-emmanuel-macron-appelle-leurope-a-faire-bloc-derriere-mistral/",
-          "date_info": "2026-12-10"
-        },
-        {
-          "titre": "Anthropic sort Claude Duet de la préversion",
-          "resume": "L'agent de travail proactif devient disponible pour les abonnés dans plus de 150 pays, hors Espace économique européen, Royaume-Uni et Suisse.",
-          "pourquoi": "Les utilisateurs européens ne peuvent pas encore y accéder.",
-          "importance": 3,
-          "rumeur": false,
-          "source_nom": "Heise",
-          "source_url": "https://www.heise.de/news/Claude-Duet-startet-in-153-Laendern-Europa-muss-noch-warten-11557094.html",
-          "date_info": "2026-12-10"
         }
       ]
     },
@@ -77,20 +57,10 @@
           "date_info": "2026-12-11"
         },
         {
-          "titre": "Les lunettes connectées Samsung en vente aux États-Unis dès 395 dollars",
-          "resume": "Les lunettes Gemini de Samsung, conçues avec Warby Parker et Gentle Monster, sont vendues depuis le 10 décembre aux États-Unis.",
-          "pourquoi": "Samsung et Google s'attaquent au marché des lunettes IA, dominé par Meta ; la demande dépasse déjà le stock.",
-          "importance": 2,
-          "rumeur": false,
-          "source_nom": "Android Authority",
-          "source_url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/",
-          "date_info": "2026-12-10"
-        },
-        {
           "titre": "Xiaomi lance le Xiaomi 18 en Chine à 5 499 yuans",
           "resume": "Le dernier flagship 2026 de Xiaomi embarque Snapdragon 8 Elite Gen 6, deux capteurs 200 Mpx et une batterie de 7 250 mAh.",
           "pourquoi": "Aucun lancement mondial n'est annoncé : le modèle reste réservé à la Chine pour l'instant.",
-          "importance": 3,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "Nokiamob",
           "source_url": "https://nokiamob.net/2026/12/11/xiaomi-18-official-launched-here-are-full-specs-features-and-prices/",
@@ -99,5 +69,5 @@
       ]
     }
   ],
-  "a_retenir": "Le conseil d'EDF valide l'investissement de 72,8 milliards d'euros pour les six premiers EPR2, tandis qu'OpenAI lance GPT-6.3 Astra."
+  "a_retenir": "Le conseil d'EDF valide l'investissement de 72,8 milliards d'euros pour les six premiers EPR2, sous réserve du feu vert de Bruxelles, tandis qu'OpenAI lance GPT-6.3 Astra."
 }
