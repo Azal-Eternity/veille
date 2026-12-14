@@ -21,7 +21,17 @@ Lire aussi `data/latest.json`. S'il porte la date du jour (heure de Paris, `TZ=E
 - `dassault` : toute l'actualité de Dassault Systèmes, l'éditeur de logiciels (pas Dassault Aviation ni le groupe Dassault, sauf si l'info le concerne directement) : résultats et prévisions, mouvements marqués de l'action, acquisitions, partenariats et grands contrats clients, produits (3DEXPERIENCE, CATIA, SOLIDWORKS, SIMULIA, ENOVIA, DELMIA, MEDIDATA, BIOVIA, Outscale), IA et jumeaux virtuels, direction et gouvernance, emploi, événements.
 - `mistral` : toute l'actualité de Mistral AI : nouveaux modèles et produits (Le Chat…), levées de fonds et valorisation, partenariats, contrats publics et industriels, centres de calcul, direction, régulation qui la vise.
 
-Une actu sur Mistral AI va dans `mistral`, pas dans `ia` ; une actu sur Dassault Systèmes va dans `dassault`, pas dans `tech` : jamais le même fait dans deux rubriques. Pour `dassault` et `mistral`, l'actualité d'une seule entreprise est plus rare : si les 72 dernières heures ne donnent rien, chercher sur les 7 derniers jours (le script refuse au-delà). Une rubrique vide est normale quand rien de sûr n'est paru.
+Une actu sur Mistral AI va dans `mistral`, pas dans `ia` ; une actu sur Dassault Systèmes va dans `dassault`, pas dans `tech` : jamais le même fait dans deux rubriques. Pour `dassault` et `mistral`, l'actualité d'une seule entreprise est plus rare : si les 72 dernières heures ne donnent rien, chercher sur les 7 derniers jours (le script refuse au-delà). Une rubrique vide ne se justifie que si rien de sûr n'est paru en 7 jours.
+
+Sources à explorer en plus de la recherche générale, avec des requêtes `site:` quand c'est utile (ex. `site:3ds.com/newsroom`) :
+
+- `epr2` : edf.fr, epr2-penly.edf.fr, asnr.fr, Sfen, World Nuclear News, Connaissance des énergies, Montel, Les Echos, L'Usine Nouvelle, Le Monde, AFP.
+- `ia` : blogs officiels (OpenAI, Anthropic, Google, Meta, Microsoft), TechCrunch, The Verge, VentureBeat, Reuters, Bloomberg, Les Echos, L'Usine Digitale, Numerama, Le Monde Informatique.
+- `tech` : The Verge, Engadget, Ars Technica, 9to5Mac, 9to5Google, Android Authority, Les Numériques, Frandroid, 01net, Numerama.
+- `dassault` : 3ds.com/newsroom, investor.3ds.com, Business Wire, Les Echos, L'Usine Nouvelle, Le Figaro, Investir, Zonebourse (MarketScreener), Boursorama, Idéal Investisseur, Investing.com, BFM Bourse, Reuters, Bloomberg, LeMagIT, Silicon.fr, Journal du Net, ENGINEERING.com, Digital Engineering, presse régionale (Vélizy, Toulouse).
+- `mistral` : mistral.ai/news, Les Echos, L'Usine Digitale, Maddyness, Sifted, TechCrunch, VentureBeat, Reuters, Bloomberg, Le Monde, Numerama, BFM Tech.
+
+Pour `dassault` et `mistral`, publier au moins **l'actu la plus pertinente des 7 derniers jours** dès qu'elle est sûre, plutôt que laisser la rubrique vide : un mouvement de Bourse marqué et daté, une analyse de fond d'un média reconnu, un communiqué ou une déclaration de dirigeant comptent. La date de publication peut venir du résultat de recherche, de l'adresse ou de la page elle-même (« Publié le … »).
 
 **Au moins cinq recherches par rubrique, à chaque édition, mises à jour comprises**, en français et en anglais, avec la date du jour ou de la veille dans la requête : une générale, une par grand acteur du moment, une sur un récapitulatif du jour pour repérer les sujets. Utiliser le mode « extended » dès qu'un résultat est maigre ou ancien. Viser trois à cinq actus par rubrique : s'il y en a moins de trois, faire au moins trois recherches de plus avant de conclure.
 
