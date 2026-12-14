@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "titre": "Veille du lundi 14 décembre 2026",
-  "generated_at": "2026-12-14T11:37:39.239Z",
+  "generated_at": "2026-12-14T11:41:47.331Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -72,8 +72,19 @@
       "id": "dassault",
       "emoji": "🧊",
       "nom": "Dassault Systèmes",
-      "vide": true,
-      "items": []
+      "vide": false,
+      "items": [
+        {
+          "titre": "L'action Dassault Systèmes cède 5 % en deux séances",
+          "resume": "Le titre recule de 5,06 % depuis le 9 décembre et abandonne 11,56 % sur un mois.",
+          "pourquoi": "La Bourse doute toujours du plan 2029 présenté le 17 novembre ; prochain test aux résultats du 3 février.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "Idéal Investisseur",
+          "source_url": "https://www.ideal-investisseur.fr/actions-b/laction-dassault-systemes-cede-5-en-deux-seances-et-frole-les-2214/31552.html",
+          "date_info": "2026-12-11"
+        }
+      ]
     },
     {
       "id": "mistral",
