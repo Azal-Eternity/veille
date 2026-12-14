@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "titre": "Veille du lundi 14 décembre 2026",
-  "generated_at": "2026-12-14T11:49:06.393Z",
+  "generated_at": "2026-12-14T11:57:52.950Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -29,10 +29,20 @@
       "vide": false,
       "items": [
         {
+          "titre": "OpenAI publie douze preuves revendiquées, dont l'hypothèse de Riemann étendue",
+          "resume": "Ajoutés le 12 décembre à son dépôt public, ces manuscrits visent aussi les conjectures abc et de Schanuel.",
+          "pourquoi": "Une vérification Lean indépendante est passée, sans garantir que les énoncés formels correspondent aux manuscrits.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "Implicator.ai",
+          "source_url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/",
+          "date_info": "2026-12-13"
+        },
+        {
           "titre": "OpenAI lance GPT-6.3 Astra, capable de percevoir son et vidéo",
           "resume": "OpenAI déploie GPT-6.3 Astra dans ChatGPT, Codex et l’API, avec perception audio-vidéo native et un mode persistant de 24 heures.",
           "pourquoi": "Les abonnés payants obtiennent trois fois plus d’usage qu’avec GPT-6.2, au même tarif d’API qu’avant.",
-          "importance": 1,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "Fortune",
           "source_url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
@@ -47,10 +57,20 @@
       "vide": false,
       "items": [
         {
+          "titre": "Vivo dévoile ce lundi en Chine ses S70, avec téléobjectif 64 Mpx",
+          "resume": "La version Flagship Edition embarque un capteur périscope Sony de 64 Mpx et un kit portrait Godox en option.",
+          "pourquoi": "Vivo descend la photo de portrait haut de gamme vers le milieu de gamme, face à Xiaomi et Huawei.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "Tech-ish",
+          "source_url": "https://tech-ish.com/2026/12/13/vivo-s70-flagship-edition-launch-explainer/",
+          "date_info": "2026-12-13"
+        },
+        {
           "titre": "Huawei dévoile Pura X Max et Watch Air lors de son événement mondial",
           "resume": "Huawei présente à Istanbul un pliant à double écran large et une montre ultrafine, parmi huit nouveaux produits.",
           "pourquoi": "Arrivée mondiale d'un pliant de nouvelle forme et d'une montre ultrafine.",
-          "importance": 1,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "EBNewsDaily",
           "source_url": "https://www.ebnewsdaily.co.za/2026/12/11/huawei-unveils-dual-wide-foldable-smartphone-and-watch-air-for-global-launch/",
@@ -60,7 +80,7 @@
           "titre": "Xiaomi lance le Xiaomi 18 en Chine à 5 499 yuans",
           "resume": "Le dernier flagship 2026 de Xiaomi embarque Snapdragon 8 Elite Gen 6, deux capteurs 200 Mpx et une batterie de 7 250 mAh.",
           "pourquoi": "Aucun lancement mondial n'est annoncé : le modèle reste réservé à la Chine pour l'instant.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "Nokiamob",
           "source_url": "https://nokiamob.net/2026/12/11/xiaomi-18-official-launched-here-are-full-specs-features-and-prices/",
@@ -75,10 +95,20 @@
       "vide": false,
       "items": [
         {
+          "titre": "Dassault Systèmes Corée défend l'IA générative au service des ingénieurs",
+          "resume": "Jung Woon-sung, PDG de Dassault Systèmes Korea, estime que la conception générative par IA renforcera la compétitivité industrielle.",
+          "pourquoi": "Le groupe répond aux craintes des marchés : l'IA comme outil des ingénieurs, pas comme substitut à ses licences.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "Seoul Economic Daily",
+          "source_url": "https://en.sedaily.com/business/2026/12/14/ai-engineer-collaboration-will-lift-manufacturing",
+          "date_info": "2026-12-14"
+        },
+        {
           "titre": "L'action Dassault Systèmes cède 5 % en deux séances",
           "resume": "Le titre recule de 5,06 % depuis le 9 décembre et abandonne 11,56 % sur un mois.",
           "pourquoi": "La Bourse doute toujours du plan 2029 présenté le 17 novembre ; prochain test aux résultats du 3 février.",
-          "importance": 1,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "Idéal Investisseur",
           "source_url": "https://www.ideal-investisseur.fr/actions-b/laction-dassault-systemes-cede-5-en-deux-seances-et-frole-les-2214/31552.html",
@@ -88,7 +118,7 @@
           "titre": "L'IA va-t-elle tuer Dassault Systèmes ? La Bourse doute de son modèle",
           "resume": "Malgré 3DEXPERIENCE en hausse de 25 % au troisième trimestre, l'action reste plombée par la crainte des agents d'IA.",
           "pourquoi": "Si les agents d'IA réduisent le nombre d'ingénieurs, les licences par poste, cœur du modèle, sont menacées.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "L'Essentiel de l'Éco",
           "source_url": "https://lessentieldeleco.fr/9312-lia-va-t-elle-tuer-dassault-systemes/",
@@ -111,6 +141,16 @@
           "source_nom": "DH Les Dernières Nouvelles (AFP)",
           "source_url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/macron-appelle-leurope-a-soutenir-mistral-ai-bien-public-europeen-7NNZSEXMQBBCPHHU3KYLVHPEAQ/",
           "date_info": "2026-12-10"
+        },
+        {
+          "titre": "Mistral et le Maroc publient un modèle libre de transcription de la darija",
+          "resume": "Voxtral Mini 4B Realtime Arabic, sous licence Apache 2.0, transcrit l'arabe marocain en temps réel, avec 480 ms de délai.",
+          "pourquoi": "Mistral s'impose comme partenaire d'IA souveraine auprès d'États hors d'Europe.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "Middle East AI News",
+          "source_url": "https://www.middleeastainews.com/p/mistral-releases-open-arabic-speech",
+          "date_info": "2026-12-08"
         }
       ]
     }
