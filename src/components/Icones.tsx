@@ -101,10 +101,29 @@ export const Partage = (p: Props): JSX.Element => (
   </Trait>
 );
 
+/** Dassault Systèmes : un volume en 3D. */
+export const Cube = (p: Props): JSX.Element => (
+  <Trait {...p}>
+    <path d="M12 3.25 19.5 7.5v9L12 20.75 4.5 16.5v-9L12 3.25Z" />
+    <path d="M4.5 7.5 12 11.75l7.5-4.25M12 11.75v9" />
+  </Trait>
+);
+
+/** Mistral AI : le vent. */
+export const Vent = (p: Props): JSX.Element => (
+  <Trait {...p}>
+    <path d="M3.5 9h10.75a2.75 2.75 0 1 0-2.75-2.75" />
+    <path d="M3.5 13h14.25a2.5 2.5 0 1 1-2.5 2.5" />
+    <path d="M3.5 17h6.5" />
+  </Trait>
+);
+
 export function IconeRubrique({ id, taille = 24 }: { id: string; taille?: number }): JSX.Element {
   if (id === 'epr2') return <Atome taille={taille} />;
   if (id === 'ia') return <Puce taille={taille} />;
   if (id === 'tech') return <Telephone taille={taille} />;
+  if (id === 'dassault') return <Cube taille={taille} />;
+  if (id === 'mistral') return <Vent taille={taille} />;
   return <Lignes taille={taille} />;
 }
 

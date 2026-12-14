@@ -10,6 +10,8 @@ export const RUBRIQUES = [
   { id: 'epr2', nom: 'EPR2' },
   { id: 'ia', nom: 'IA' },
   { id: 'tech', nom: 'Tech' },
+  { id: 'dassault', nom: 'Dassault Systèmes' },
+  { id: 'mistral', nom: 'Mistral AI' },
 ];
 
 export const MAX_ITEMS = { min: 1, max: 10 };

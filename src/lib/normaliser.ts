@@ -22,7 +22,7 @@ export function urlSure(v: unknown): string {
 
 export const estDate = (v: unknown): v is string => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v);
 
-const NOMS: Record<string, string> = { epr2: 'EPR2', ia: 'IA', tech: 'Tech' };
+const NOMS: Record<string, string> = { epr2: 'EPR2', ia: 'IA', tech: 'Tech', dassault: 'Dassault Systèmes', mistral: 'Mistral AI' };
 
 function normaliserItem(brut: unknown): Item | null {
   if (!estObjet(brut)) return null;

@@ -16,8 +16,12 @@ Lire aussi `data/latest.json`. S'il porte la date du jour (heure de Paris, `TZ=E
 ## 2. Recherche
 
 - `epr2` : programme EPR2 en France (Penly, Gravelines, Bugey et nouveaux sites), EDF, financement, décisions de l'État, calendrier, chantier, régulateur (ASNR), sous-traitants, contrats industriels.
-- `ia` : nouveaux modèles et produits, annonces des grands acteurs (OpenAI, Anthropic, Google, Meta, Microsoft, Mistral…), régulation (AI Act), levées de fonds majeures, usages en entreprise.
+- `ia` : nouveaux modèles et produits, annonces des grands acteurs (OpenAI, Anthropic, Google, Meta, Microsoft…), régulation (AI Act), levées de fonds majeures, usages en entreprise.
 - `tech` : innovations grand public : smartphones, montres connectées, wearables, puces, lunettes AR/VR, annonces produits majeures.
+- `dassault` : toute l'actualité de Dassault Systèmes, l'éditeur de logiciels (pas Dassault Aviation ni le groupe Dassault, sauf si l'info le concerne directement) : résultats et prévisions, mouvements marqués de l'action, acquisitions, partenariats et grands contrats clients, produits (3DEXPERIENCE, CATIA, SOLIDWORKS, SIMULIA, ENOVIA, DELMIA, MEDIDATA, BIOVIA, Outscale), IA et jumeaux virtuels, direction et gouvernance, emploi, événements.
+- `mistral` : toute l'actualité de Mistral AI : nouveaux modèles et produits (Le Chat…), levées de fonds et valorisation, partenariats, contrats publics et industriels, centres de calcul, direction, régulation qui la vise.
+
+Une actu sur Mistral AI va dans `mistral`, pas dans `ia` ; une actu sur Dassault Systèmes va dans `dassault`, pas dans `tech` : jamais le même fait dans deux rubriques. Pour `dassault` et `mistral`, l'actualité d'une seule entreprise est plus rare : si les 72 dernières heures ne donnent rien, chercher sur les 7 derniers jours (le script refuse au-delà). Une rubrique vide est normale quand rien de sûr n'est paru.
 
 **Au moins cinq recherches par rubrique**, en français et en anglais, avec la date du jour ou de la veille dans la requête : une générale, une par grand acteur du moment, une sur un récapitulatif du jour pour repérer les sujets. Utiliser le mode « extended » dès qu'un résultat est maigre ou ancien. Viser trois à cinq actus par rubrique : s'il y en a moins de trois, faire au moins trois recherches de plus avant de conclure.
 

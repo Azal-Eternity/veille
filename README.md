@@ -85,7 +85,7 @@ La tâche planifiée écrit dans `data/` et lit `config/config.json`. Le build c
 }
 ```
 
-- `id` : `epr2`, `ia` ou `tech`. Une autre rubrique s'affiche aussi, avec un pictogramme neutre.
+- `id` : `epr2`, `ia`, `tech`, `dassault` (Dassault Systèmes) ou `mistral` (Mistral AI). Une autre rubrique s'affiche aussi, avec un pictogramme neutre.
 - `importance` : **1 = la plus importante**. Les actus sont triées dans cet ordre ; la première est mise en avant.
 - `source_url` : en `http(s)`, et **unique par actu** : c'est la clé des favoris.
 - Un champ manquant, une rubrique vide ou une `schema_version` inconnue ne bloquent pas l'affichage.
@@ -98,7 +98,7 @@ La tâche planifiée écrit dans `data/` et lit `config/config.json`. Le build c
 ```json
 {
   "schema_version": 1,
-  "rubriques_actives": ["epr2", "ia", "tech"],
+  "rubriques_actives": ["epr2", "ia", "tech", "dassault", "mistral"],
   "mots_cles_prioritaires": ["Penly", "Mistral"],
   "sources_exclues": ["exemple.com"],
   "max_items_par_rubrique": 5,

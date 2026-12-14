@@ -13,7 +13,13 @@ import { fileURLToPath } from 'node:url';
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)));
 
-const RUBRIQUES = { epr2: ['⚛️', 'EPR2'], ia: ['🤖', 'IA'], tech: ['📱', 'Tech'] };
+const RUBRIQUES = {
+  epr2: ['⚛️', 'EPR2'],
+  ia: ['🤖', 'IA'],
+  tech: ['📱', 'Tech'],
+  dassault: ['🧊', 'Dassault Systèmes'],
+  mistral: ['🌬️', 'Mistral AI'],
+};
 const lire = (f) => JSON.parse(readFileSync(f, 'utf8'));
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8' }).trim();
 
