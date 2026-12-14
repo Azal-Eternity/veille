@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "titre": "Veille du lundi 14 décembre 2026",
-  "generated_at": "2026-12-14T06:12:36.602Z",
+  "generated_at": "2026-12-14T11:37:39.239Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -67,7 +67,32 @@
           "date_info": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "dassault",
+      "emoji": "🧊",
+      "nom": "Dassault Systèmes",
+      "vide": true,
+      "items": []
+    },
+    {
+      "id": "mistral",
+      "emoji": "🌬️",
+      "nom": "Mistral AI",
+      "vide": false,
+      "items": [
+        {
+          "titre": "Macron appelle l’Europe à soutenir Mistral AI, « bien public européen »",
+          "resume": "Le 10 décembre, Emmanuel Macron demande aux pays européens de garantir financements et débouchés à Mistral AI, seule voie française vers un modèle de pointe.",
+          "pourquoi": "Aucun financement ni contrat n’est annoncé, mais l’appel prépare un soutien public européen à Mistral lors du vote du budget de l’UE.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "DH Les Dernières Nouvelles (AFP)",
+          "source_url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/macron-appelle-leurope-a-soutenir-mistral-ai-bien-public-europeen-7NNZSEXMQBBCPHHU3KYLVHPEAQ/",
+          "date_info": "2026-12-10"
+        }
+      ]
     }
   ],
-  "a_retenir": "Le conseil d'EDF valide l'investissement de 72,8 milliards d'euros pour les six premiers EPR2, sous réserve du feu vert de Bruxelles, tandis qu'OpenAI lance GPT-6.3 Astra."
+  "a_retenir": "EDF valide l’investissement de 72,8 milliards d’euros pour six EPR2, sous réserve de Bruxelles ; Macron appelle l’Europe à soutenir Mistral AI."
 }
