@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "titre": "Veille du lundi 14 décembre 2026",
-  "generated_at": "2026-12-14T12:57:14.675Z",
+  "generated_at": "2026-12-14T13:18:37.796Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -18,6 +18,20 @@
           "rumeur": false,
           "source_nom": "L'Énergeek",
           "source_url": "https://lenergeek.com/2026/12/11/edf-epr2-six-reacteurs-investissement-10-decembre-2026/",
+          "autres_sources": [
+            {
+              "nom": "EDF (communiqué)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/fr/edf-le-conseil-d-administration-d-edf-autorise-la-d%C3%A9cision-finale-d-investissement-pour-les-six-premiers-r%C3%A9acteurs-du-programme-epr2-et-le-lancement-des-%C3%A9tudes-pour-les-huit-r%C3%A9acte.html"
+            },
+            {
+              "nom": "Connaissance des Énergies (AFP)",
+              "url": "https://www.connaissancedesenergies.org/afp/nucleaire-edf-donne-son-feu-vert-financier-a-la-construction-des-six-premiers-reacteurs-epr2-261210"
+            },
+            {
+              "nom": "Sfen",
+              "url": "https://www.sfen.org/rgn/epr2-avec-la-decision-finale-dinvestissement-edf-entre-dans-le-temps-de-la-realisation/"
+            }
+          ],
           "date_info": "2026-12-11"
         },
         {
@@ -28,6 +42,16 @@
           "rumeur": false,
           "source_nom": "EDF",
           "source_url": "https://www.edf.fr/le-site-du-blayais-choisi-pour-accueillir-deux-reacteurs-epr2",
+          "autres_sources": [
+            {
+              "nom": "Sfen",
+              "url": "https://www.sfen.org/rgn/vingt-epr2-en-perspective-la-france-engage-une-relance-nucleaire-sans-precedent-depuis-cinquante-ans/"
+            },
+            {
+              "nom": "Presse-citron",
+              "url": "https://www.presse-citron.net/emmanuel-macron-annonce-la-construction-de-8-nouveaux-reacteurs-nucleaires-en-france-voici-les-sites-retenus/"
+            }
+          ],
           "date_info": "2026-12-08"
         },
         {
@@ -86,6 +110,12 @@
           "rumeur": false,
           "source_nom": "9to5Google",
           "source_url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+          "autres_sources": [
+            {
+              "nom": "Journal du Geek",
+              "url": "https://www.journaldugeek.com/2026/12/12/google-invite-les-ia-dopenai-et-danthropic-dans-son-agent-gemini/"
+            }
+          ],
           "date_info": "2026-12-09"
         },
         {
@@ -200,6 +230,16 @@
           "rumeur": false,
           "source_nom": "DH Les Dernières Nouvelles (AFP)",
           "source_url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/macron-appelle-leurope-a-soutenir-mistral-ai-bien-public-europeen-7NNZSEXMQBBCPHHU3KYLVHPEAQ/",
+          "autres_sources": [
+            {
+              "nom": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-10/macron-urges-use-of-european-ai-frontier-models-for-defense"
+            },
+            {
+              "nom": "Maddyness",
+              "url": "https://www.maddyness.com/2026/12/10/ia-emmanuel-macron-appelle-leurope-a-faire-bloc-derriere-mistral/"
+            }
+          ],
           "date_info": "2026-12-10"
         },
         {
