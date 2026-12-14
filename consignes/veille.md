@@ -28,8 +28,13 @@ Sources à explorer en plus de la recherche générale, avec des requêtes `site
 - `epr2` : edf.fr, epr2-penly.edf.fr, asnr.fr, Sfen, World Nuclear News, Connaissance des énergies, Montel, Les Echos, L'Usine Nouvelle, Le Monde, AFP.
 - `ia` : blogs officiels (OpenAI, Anthropic, Google, Meta, Microsoft), TechCrunch, The Verge, VentureBeat, Reuters, Bloomberg, Les Echos, L'Usine Digitale, Numerama, Le Monde Informatique.
 - `tech` : The Verge, Engadget, Ars Technica, 9to5Mac, 9to5Google, Android Authority, Les Numériques, Frandroid, 01net, Numerama.
-- `dassault` : 3ds.com/newsroom, investor.3ds.com, Business Wire, Les Echos, L'Usine Nouvelle, L'Essentiel de l'Éco, Le Figaro, Investir, Zonebourse (MarketScreener), Boursorama, Idéal Investisseur, Investing.com, BFM Bourse, Reuters, Bloomberg, LeMagIT, Silicon.fr, Journal du Net, ENGINEERING.com, Digital Engineering, presse régionale (Vélizy, Toulouse).
-- `mistral` : mistral.ai/news, Les Echos, L'Usine Digitale, Maddyness, Sifted, TechCrunch, VentureBeat, Reuters, Bloomberg, Le Monde, Numerama, BFM Tech.
+- `dassault` : 3ds.com/newsroom, investor.3ds.com, Business Wire, Les Echos, L'Usine Nouvelle, L'Informé (enquêtes), L'Essentiel de l'Éco (analyses), Le Figaro, Investir, Zonebourse (MarketScreener), Boursorama, Idéal Investisseur, Investing.com, BFM Bourse, Reuters, Bloomberg, LeMagIT, Silicon.fr, Journal du Net, ENGINEERING.com, Digital Engineering, presse régionale (Vélizy, Toulouse).
+- `mistral` : mistral.ai/news, L'Informé (enquêtes), Les Echos, L'Usine Digitale, Maddyness, Sifted, TechCrunch, VentureBeat, Reuters, Bloomberg, Le Monde, Numerama, BFM Tech.
+
+Médias à manier avec précaution :
+
+- **L'Informé** (linforme.com) : média d'enquête économique signé, sans publicité, sur abonnement ; ses révélations (départs de dirigeants, conflits internes) sont souvent exclusives et payantes. Une révélation qu'aucune autre source ni l'entreprise ne confirme porte `"rumeur": true` et le dit dans le résumé (« selon L'Informé »).
+- **L'Essentiel de l'Éco** (lessentieldeleco.fr) : articles signés qui citent leurs sources, mais éditeur peu documenté (mentions légales incomplètes) : bon pour une analyse de fond, chiffres à recouper avec une autre source.
 
 Pour `dassault` et `mistral`, publier au moins **l'actu la plus pertinente des 7 derniers jours** dès qu'elle est sûre, plutôt que laisser la rubrique vide : un mouvement de Bourse marqué et daté, une analyse de fond d'un média reconnu, un communiqué ou une déclaration de dirigeant comptent. La date de publication peut venir du résultat de recherche, de l'adresse ou de la page elle-même (« Publié le … »).
 
