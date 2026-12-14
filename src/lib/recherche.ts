@@ -34,7 +34,7 @@ export function chercher(veilles: Veille[], requete: string): Resultat[] {
     }
     for (const r of v.rubriques) {
       for (const i of r.items) {
-        if (contient(i.titre, i.resume, i.pourquoi, i.source_nom, r.nom)) {
+        if (contient(i.titre, i.resume, i.pourquoi, i.source_nom, ...i.autres_sources.map((s) => s.nom), r.nom)) {
           resultats.push({ date: v.date, rubrique: r.nom, titre: i.titre, extrait: i.resume });
         }
       }

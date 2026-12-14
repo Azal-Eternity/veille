@@ -1,4 +1,4 @@
-import type { JSX } from 'preact';
+import { Fragment, type JSX } from 'preact';
 import { useId, useState } from 'preact/hooks';
 import { dateCourte } from '../lib/dates';
 import type { Item } from '../lib/types';
@@ -51,6 +51,22 @@ export function CarteActu({ item, une, rang, favori, onFavori }: Props): JSX.Ele
             <p>{item.pourquoi}</p>
           </div>
         </div>
+      )}
+
+      {item.autres_sources.length > 0 && (
+        <p class="aussi">
+          <span>Aussi chez</span>
+          {item.autres_sources.map((s, i) => (
+            <Fragment key={s.url}>
+              {i > 0 && <span class="invisible">,</span>}
+              <a href={s.url} target="_blank" rel="noopener noreferrer">
+                <span>{s.nom}</span>
+                <Sortie taille={14} />
+                <span class="invisible"> (nouvel onglet)</span>
+              </a>
+            </Fragment>
+          ))}
+        </p>
       )}
 
       {(item.source_nom || item.source_url) && (

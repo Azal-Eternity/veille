@@ -76,6 +76,7 @@ La tâche planifiée écrit dans `data/` et lit `config/config.json`. Le build c
           "rumeur": false,
           "source_nom": "EDF",
           "source_url": "https://…",
+          "autres_sources": [{ "nom": "Les Echos", "url": "https://…" }],
           "date_info": "2026-12-10"
         }
       ]
@@ -88,6 +89,7 @@ La tâche planifiée écrit dans `data/` et lit `config/config.json`. Le build c
 - `id` : `epr2`, `ia`, `tech`, `dassault` (Dassault Systèmes) ou `mistral` (Mistral AI). Une autre rubrique s'affiche aussi, avec un pictogramme neutre.
 - `importance` : **1 = la plus importante**. Les actus sont triées dans cet ordre ; la première est mise en avant.
 - `source_url` : en `http(s)`, et **unique par actu** : c'est la clé des favoris.
+- `autres_sources` (facultatif, quatre au plus) : les autres médias qui rapportent le même fait. Une info n'apparaît qu'une fois ; l'app affiche « Aussi chez … » avec un lien par média. Aucun lien ne sert deux fois.
 - Un champ manquant, une rubrique vide ou une `schema_version` inconnue ne bloquent pas l'affichage.
 - `"exemple": true` ne figure que dans les trois veilles d'exemple livrées ici ; la tâche ne doit pas l'écrire.
 
@@ -129,7 +131,7 @@ src/        l'app : screens/ (écrans), components/, lib/ (données), styles/, f
 public/     icônes, écrans de démarrage, thème
 data/       veilles, écrites par la tâche
 config/     préférences, écrites par l'app
-consignes/  consignes de la tâche planifiée
+consignes/  consignes des tâches planifiées : veille.md (chaque édition), sources-hebdo.md (revue des sources du dimanche), sources.md (registre des sources)
 scripts/    icônes, captures, publier.mjs (publie la veille), notifications.mjs (prévient les appareils)
 tests/      tests Playwright et données figées
 ```

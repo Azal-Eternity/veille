@@ -93,6 +93,21 @@ test.describe('avec données', () => {
     await expect(page.getByRole('searchbox')).toHaveValue('matter');
   });
 
+  test('un fait, plusieurs sources : liens sûrs, sans doublon', async ({ page }, info) => {
+    await page.goto('');
+    const carte = page.locator('.carte').first();
+    await expect(carte.locator('.aussi')).toContainText('Aussi chez');
+    await expect(carte.locator('.aussi a')).toHaveCount(2);
+    await expect(carte.getByRole('link', { name: /Les Echos/ })).toHaveAttribute('href', 'https://www.lesechos.fr/#exemple-1');
+    await expect(carte.getByRole('link', { name: /L’Usine Nouvelle|L'Usine Nouvelle/ })).toHaveAttribute('target', '_blank');
+    await expect(page.locator('.carte').nth(1).locator('.aussi')).toHaveCount(0);
+    await carte.locator('.aussi').scrollIntoViewIfNeeded();
+    await carte.screenshot({ path: `captures/${info.project.name}-aussi.png` });
+    await page.goto('#/archives');
+    await page.getByRole('searchbox').fill('usine nouvelle');
+    await expect(page.getByText('1 résultat')).toBeVisible();
+  });
+
   test('une date inconnue ne casse rien', async ({ page }) => {
     await page.route(/archive\/2020/, (r) => r.fulfill({ status: 404 }));
     await page.goto('#/archives/2020-01-01');

@@ -19,7 +19,25 @@
           "rumeur": false,
           "source_nom": "EDF",
           "source_url": "https://www.edf.fr/#exemple-1",
-          "date_info": "2026-12-10"
+          "date_info": "2026-12-10",
+          "autres_sources": [
+            {
+              "nom": "Les Echos",
+              "url": "https://www.lesechos.fr/#exemple-1"
+            },
+            {
+              "nom": "L'Usine Nouvelle",
+              "url": "https://www.usinenouvelle.com/#exemple-1"
+            },
+            {
+              "nom": "Doublon",
+              "url": "https://www.edf.fr/#exemple-1"
+            },
+            {
+              "nom": "Piège",
+              "url": "javascript:alert(1)"
+            }
+          ]
         },
         {
           "titre": "L’instruction du dossier de sûreté se poursuit",

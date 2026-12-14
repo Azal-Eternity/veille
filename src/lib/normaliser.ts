@@ -1,4 +1,4 @@
-import type { Item, Revue, Rubrique, Veille } from './types';
+import type { Item, Revue, Rubrique, Source, Veille } from './types';
 
 type Objet = Record<string, unknown>;
 
@@ -22,6 +22,22 @@ export function urlSure(v: unknown): string {
 
 export const estDate = (v: unknown): v is string => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v);
 
+const hote = (url: string): string => new URL(url).hostname.replace(/^www\./, '');
+
+/** Autres sources d'un même fait : liens sûrs, sans doublon, quatre au plus. */
+function normaliserSources(v: unknown, principale: string): Source[] {
+  const vues = new Set([principale]);
+  const sources: Source[] = [];
+  for (const s of liste(v)) {
+    if (!estObjet(s)) continue;
+    const url = urlSure(s.url);
+    if (!url || vues.has(url)) continue;
+    vues.add(url);
+    sources.push({ nom: texte(s.nom) || hote(url), url });
+  }
+  return sources.slice(0, 4);
+}
+
 const NOMS: Record<string, string> = { epr2: 'EPR2', ia: 'IA', tech: 'Tech', dassault: 'Dassault Systèmes', mistral: 'Mistral AI' };
 
 function normaliserItem(brut: unknown): Item | null {
@@ -29,6 +45,7 @@ function normaliserItem(brut: unknown): Item | null {
   const titre = texte(brut.titre);
   const resume = texte(brut.resume);
   if (!titre && !resume) return null;
+  const source_url = urlSure(brut.source_url);
   return {
     titre: titre || resume,
     resume: titre ? resume : '',
@@ -36,7 +53,8 @@ function normaliserItem(brut: unknown): Item | null {
     importance: typeof brut.importance === 'number' ? brut.importance : 99,
     rumeur: brut.rumeur === true,
     source_nom: texte(brut.source_nom),
-    source_url: urlSure(brut.source_url),
+    source_url,
+    autres_sources: normaliserSources(brut.autres_sources, source_url),
     date_info: estDate(brut.date_info) ? brut.date_info : '',
   };
 }

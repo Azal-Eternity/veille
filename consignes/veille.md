@@ -23,23 +23,22 @@ Lire aussi `data/latest.json`. S'il porte la date du jour (heure de Paris, `TZ=E
 
 Une actu sur Mistral AI va dans `mistral`, pas dans `ia` ; une actu sur Dassault Systèmes va dans `dassault`, pas dans `tech` : jamais le même fait dans deux rubriques. Pour `dassault` et `mistral`, l'actualité d'une seule entreprise est plus rare : si les 72 dernières heures ne donnent rien, chercher sur les 7 derniers jours (le script refuse au-delà). Une rubrique vide ne se justifie que si rien de sûr n'est paru en 7 jours.
 
-Sources à explorer en plus de la recherche générale, avec des requêtes `site:` quand c'est utile (ex. `site:3ds.com/newsroom`) :
+Sources à explorer en plus de la recherche générale, avec des requêtes `site:` quand c'est utile (ex. `site:3ds.com/newsroom`).
 
-- `epr2` : edf.fr, epr2-penly.edf.fr, La Lettre (coulisses d'EDF et de l'État), asnr.fr, Sfen, World Nuclear News, Connaissance des énergies, Montel, Les Echos, L'Usine Nouvelle, Le Monde, AFP.
-- `ia` : blogs officiels (OpenAI, Anthropic, Google, Meta, Microsoft), TechCrunch, The Verge, VentureBeat, Reuters, Bloomberg, Les Echos, L'Usine Digitale, Numerama, Le Monde Informatique.
+**Dans toutes les rubriques, à chaque édition : Les Echos (lesechos.fr) et L'Usine Nouvelle (usinenouvelle.com)**, presse économique et industrielle de référence, avec au moins une requête `site:` chacune. Leurs articles sont souvent payants : le titre et le chapô visibles dans les résultats suffisent pour citer le fait qu'ils énoncent.
+
+`consignes/sources.md` complète ces listes : sources validées chaque semaine, sources à manier avec précaution et sources écartées (à ne pas citer). Le lire à chaque édition.
+
+
+- `epr2` : edf.fr, epr2-penly.edf.fr, La Lettre (coulisses d'EDF et de l'État), asnr.fr, Sfen, World Nuclear News, Connaissance des énergies, Montel, Le Monde, AFP.
+- `ia` : blogs officiels (OpenAI, Anthropic, Google, Meta, Microsoft), TechCrunch, The Verge, VentureBeat, Reuters, Bloomberg, L'Usine Digitale, Numerama, Le Monde Informatique.
 - `tech` : The Verge, Engadget, Ars Technica, 9to5Mac, 9to5Google, Android Authority, Les Numériques, Frandroid, 01net, Numerama.
-- `dassault` : 3ds.com/newsroom, investor.3ds.com, Business Wire, Les Echos, L'Usine Nouvelle, L'Informé (enquêtes), La Lettre (coulisses, nominations), L'Essentiel de l'Éco (analyses), Le Figaro, Investir, Zonebourse (MarketScreener), Boursorama, Idéal Investisseur, Investing.com, BFM Bourse, Reuters, Bloomberg, LeMagIT, Silicon.fr, Journal du Net, ENGINEERING.com, Digital Engineering, presse régionale (Vélizy, Toulouse).
-- `mistral` : mistral.ai/news, L'Informé (enquêtes), La Lettre (coulisses), Atlantico (analyses), Les Echos, L'Usine Digitale, Maddyness, Sifted, TechCrunch, VentureBeat, Reuters, Bloomberg, Le Monde, Numerama, BFM Tech.
-
-Médias à manier avec précaution :
-
-- **L'Informé** (linforme.com) : média d'enquête économique signé, sans publicité, sur abonnement ; ses révélations (départs de dirigeants, conflits internes) sont souvent exclusives et payantes. Une révélation qu'aucune autre source ni l'entreprise ne confirme porte `"rumeur": true` et le dit dans le résumé (« selon L'Informé »).
-- **La Lettre** (lalettre.fr, ex-La Lettre A, Indigo Publications, depuis 1978) : lettre confidentielle sur les coulisses du pouvoir et des affaires (nominations, départs, tensions internes), indépendante et payante ; le site est fermé aux robots, ses informations se lisent dans les résultats de recherche et sur son compte X (@lalettre_fr). Même règle que L'Informé : une information qu'aucune autre source ni l'entreprise ne confirme porte `"rumeur": true` et le résumé dit « selon La Lettre ».
-- **L'Essentiel de l'Éco** (lessentieldeleco.fr) : articles signés qui citent leurs sources, mais éditeur peu documenté (mentions légales incomplètes) : bon pour une analyse de fond, chiffres à recouper avec une autre source.
+- `dassault` : 3ds.com/newsroom, investor.3ds.com, Business Wire, L'Informé (enquêtes), La Lettre (coulisses, nominations), L'Essentiel de l'Éco (analyses), Le Figaro, Investir, Zonebourse (MarketScreener), Boursorama, Idéal Investisseur, Investing.com, BFM Bourse, Reuters, Bloomberg, LeMagIT, Silicon.fr, Journal du Net, ENGINEERING.com, Digital Engineering, presse régionale (Vélizy, Toulouse).
+- `mistral` : mistral.ai/news, L'Informé (enquêtes), La Lettre (coulisses), Atlantico (analyses), L'Usine Digitale, Maddyness, Sifted, TechCrunch, VentureBeat, Reuters, Bloomberg, Le Monde, Numerama, BFM Tech.
 
 Pour `dassault` et `mistral`, publier au moins **l'actu la plus pertinente des 7 derniers jours** dès qu'elle est sûre, plutôt que laisser la rubrique vide : un mouvement de Bourse marqué et daté, une analyse de fond d'un média reconnu, un communiqué ou une déclaration de dirigeant comptent. La date de publication peut venir du résultat de recherche, de l'adresse ou de la page elle-même (« Publié le … »).
 
-**Au moins cinq recherches par rubrique, à chaque édition, mises à jour comprises**, en français et en anglais, avec la date du jour ou de la veille dans la requête : une générale, une par grand acteur du moment, une sur un récapitulatif du jour pour repérer les sujets. Utiliser le mode « extended » dès qu'un résultat est maigre ou ancien. Viser trois à cinq actus par rubrique : s'il y en a moins de trois, faire au moins trois recherches de plus avant de conclure.
+**Au moins cinq recherches par rubrique, à chaque édition, mises à jour comprises**, en français et en anglais, avec la date du jour ou de la veille dans la requête : une générale, une par grand acteur du moment, une sur un récapitulatif du jour pour repérer les sujets. Utiliser le mode « extended » dès qu'un résultat est maigre ou ancien. Couvrir le plus large possible : viser cinq actus distinctes par rubrique, jusqu'à `max_items_par_rubrique` ; s'il y en a moins de trois, faire au moins trois recherches de plus avant de conclure.
 
 ## 3. Vérification
 
@@ -47,7 +46,7 @@ L'accès direct aux sites est bloqué dans cet environnement, et c'est normal. E
 
 1. le résultat de recherche énonce lui-même le fait : aucun détail, chiffre ou date ajouté, rien de mémoire ;
 2. la date de publication apparaît dans le résultat (texte, ancienneté ou adresse) et tombe dans la période ;
-3. une autre source confirme le fait, ou bien la source est primaire (entreprise, État, régulateur) ;
+3. une autre source confirme le fait (elle va alors dans `autres_sources`), ou bien la source est primaire (entreprise, État, régulateur) ;
 4. pour un événement daté, rechercher s'il a eu lieu : ne jamais présenter comme prévu ce qui est fait, ni l'inverse.
 
 En cas de doute ou de contradiction, écarter l'actu. Une fuite ou une rumeur crédible porte `"rumeur": true`.
@@ -63,6 +62,8 @@ Mise à jour sans nouveauté sûre et notable, ou première édition sans aucune
 ## 4. Rédaction
 
 Première édition du jour : l'« À retenir » porte sur l'actu la plus importante de la période, même déjà parue hier.
+
+**Un fait, une actu.** Avant d'écrire, regrouper les résultats par fait : quand plusieurs médias rapportent le même fait (même annonce, même chiffre, même décision), en faire **une seule actu**. `source_url` est la meilleure source (primaire de préférence, sinon la plus complète) ; les autres médias vont dans `autres_sources` (quatre au plus, chacun avec un lien exact vers son article). Si un média apporte un élément nouveau (chiffre, réaction, conséquence), l'intégrer au résumé ou au `pourquoi` seulement s'il est énoncé dans son résultat. Deux faits distincts sur un même sujet (ex. la décision d'EDF puis le décret) restent deux actus. La place gagnée sert à couvrir d'autres faits. Le script refuse un lien utilisé deux fois.
 
 Mise à jour : composer la veille complète du jour, avec les nouveautés et les actus précédentes qui restent importantes, recopiées sans changer leur `source_url`. Si un fait nouveau complète ou dément une actu, la remplacer. Jamais deux actus sur le même fait.
 
@@ -81,6 +82,7 @@ Mise à jour : composer la veille complète du jour, avec les nouveautés et les
           "rumeur": false,
           "source_nom": "Nom court du média",
           "source_url": "https://…",
+          "autres_sources": [{ "nom": "Les Echos", "url": "https://…" }],
           "date_info": "AAAA-MM-JJ, date de publication de l'article"
         }
       ]
@@ -90,7 +92,7 @@ Mise à jour : composer la veille complète du jour, avec les nouveautés et les
 }
 ```
 
-Le `pourquoi` découle des faits trouvés : une conséquence concrète, pas une généralité ni une paraphrase du résumé. Rubrique sans rien de sûr : `"items": []`. Toujours reformuler. Le dépôt est public : aucune information personnelle sur le lecteur.
+Le `pourquoi` découle des faits trouvés : une conséquence concrète, pas une généralité ni une paraphrase du résumé. `autres_sources` est facultatif (liste vide ou absente si une seule source). Rubrique sans rien de sûr : `"items": []`. Toujours reformuler. Le dépôt est public : aucune information personnelle sur le lecteur.
 
 ## 5. Publication
 

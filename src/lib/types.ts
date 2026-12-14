@@ -1,3 +1,9 @@
+/** Autre média qui rapporte le même fait. */
+export interface Source {
+  nom: string;
+  url: string;
+}
+
 export interface Item {
   titre: string;
   resume: string;
@@ -6,6 +12,8 @@ export interface Item {
   rumeur: boolean;
   source_nom: string;
   source_url: string;
+  /** Même fait, autres médias : une info n'apparaît qu'une fois. */
+  autres_sources: Source[];
   date_info: string;
 }
 

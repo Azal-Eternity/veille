@@ -5,6 +5,7 @@
  *   node scripts/publier.mjs --rien-de-neuf --pousser     note seulement l'heure de la revue (data/verification.json)
  *
  * Entrée : { "rubriques": [{ "id": "epr2", "items": [...] }], "a_retenir": "…" }
+ * Une actu = un fait : les autres médias qui le rapportent vont dans "autres_sources" (4 au plus).
  * La date, le titre, l'index et l'archive sont calculés ici. Une veille mal formée est refusée en bloc.
  */
 import { execFileSync } from 'node:child_process';
@@ -31,6 +32,22 @@ function verifier(entree, config, jour) {
   const exclues = (config.sources_exclues ?? []).map((s) => String(s).toLowerCase().replace(/^(https?:\/\/)?(www\.)?/, '').replace(/\/.*$/, ''));
   const plusVieux = new Date(Date.parse(jour) - 7 * 864e5).toISOString().slice(0, 10);
 
+  /** Lien http(s), hors sources exclues, jamais réutilisé : un fait n'apparaît qu'une fois. */
+  const lien = (url, ou) => {
+    let hote = '';
+    try {
+      const u = new URL(url);
+      hote = u.hostname.toLowerCase().replace(/^www\./, '');
+      if (!/^https?:$/.test(u.protocol)) erreurs.push(`${ou} : lien non http(s)`);
+    } catch {
+      erreurs.push(`${ou} : lien illisible`);
+    }
+    if (exclues.some((s) => s && (hote === s || hote.endsWith(`.${s}`)))) erreurs.push(`${ou} : source exclue (${hote})`);
+    if (url && vues.has(url)) erreurs.push(`${ou} : lien déjà utilisé ailleurs (même fait ? fusionner les deux actus)`);
+    vues.add(url);
+    return url;
+  };
+
   const champ = (item, nom, longueur, ou) => {
     const v = typeof item[nom] === 'string' ? item[nom].trim() : '';
     if (!v) erreurs.push(`${ou} : « ${nom} » manque`);
@@ -46,18 +63,13 @@ function verifier(entree, config, jour) {
     if (bruts.length > max) erreurs.push(`${id} : ${bruts.length} actus, ${max} au maximum`);
     const items = bruts.map((item, i) => {
       const ou = `${id} n° ${i + 1}`;
-      const source_url = champ(item, 'source_url', 600, ou);
-      let hote = '';
-      try {
-        const u = new URL(source_url);
-        hote = u.hostname.toLowerCase().replace(/^www\./, '');
-        if (!/^https?:$/.test(u.protocol)) erreurs.push(`${ou} : lien non http(s)`);
-      } catch {
-        erreurs.push(`${ou} : lien illisible`);
-      }
-      if (exclues.some((s) => s && (hote === s || hote.endsWith(`.${s}`)))) erreurs.push(`${ou} : source exclue (${hote})`);
-      if (vues.has(source_url)) erreurs.push(`${ou} : lien déjà utilisé par une autre actu`);
-      vues.add(source_url);
+      const source_url = lien(champ(item, 'source_url', 600, ou), ou);
+      const autres = item.autres_sources ?? [];
+      if (!Array.isArray(autres) || autres.length > 4) erreurs.push(`${ou} : « autres_sources » doit être une liste de 4 sources au plus`);
+      const autres_sources = (Array.isArray(autres) ? autres : []).map((s, j) => {
+        const ici = `${ou}, autre source n° ${j + 1}`;
+        return { nom: champ(s ?? {}, 'nom', 40, ici), url: lien(champ(s ?? {}, 'url', 600, ici), ici) };
+      });
       const date_info = champ(item, 'date_info', 10, ou);
       if (!/^\d{4}-\d{2}-\d{2}$/.test(date_info) || date_info > jour || date_info < plusVieux) {
         erreurs.push(`${ou} : date_info « ${date_info} » hors de la période ${plusVieux} à ${jour}`);
@@ -70,6 +82,7 @@ function verifier(entree, config, jour) {
         rumeur: item.rumeur === true,
         source_nom: champ(item, 'source_nom', 40, ou),
         source_url,
+        ...(autres_sources.length ? { autres_sources } : {}),
         date_info,
       };
     });

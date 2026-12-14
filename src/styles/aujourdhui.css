@@ -168,6 +168,34 @@
   padding-bottom: 14px;
 }
 
+.aussi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 14px;
+  margin-top: 6px;
+  color: var(--second);
+  font-size: var(--t-xs);
+}
+.aussi a {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  min-height: 44px;
+  color: var(--texte);
+  font-weight: 500;
+}
+.aussi a svg {
+  color: var(--second);
+}
+@media (hover: hover) {
+  .aussi a:hover span:first-child {
+    text-decoration: underline;
+    text-decoration-color: var(--or);
+    text-underline-offset: 3px;
+  }
+}
+
 .carte__pied {
   display: flex;
   align-items: center;
