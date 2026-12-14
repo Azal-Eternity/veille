@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-14",
   "titre": "Veille du lundi 14 décembre 2026",
-  "generated_at": "2026-12-14T11:41:47.331Z",
+  "generated_at": "2026-12-14T11:49:06.393Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -82,6 +82,16 @@
           "rumeur": false,
           "source_nom": "Idéal Investisseur",
           "source_url": "https://www.ideal-investisseur.fr/actions-b/laction-dassault-systemes-cede-5-en-deux-seances-et-frole-les-2214/31552.html",
+          "date_info": "2026-12-11"
+        },
+        {
+          "titre": "L'IA va-t-elle tuer Dassault Systèmes ? La Bourse doute de son modèle",
+          "resume": "Malgré 3DEXPERIENCE en hausse de 25 % au troisième trimestre, l'action reste plombée par la crainte des agents d'IA.",
+          "pourquoi": "Si les agents d'IA réduisent le nombre d'ingénieurs, les licences par poste, cœur du modèle, sont menacées.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "L'Essentiel de l'Éco",
+          "source_url": "https://lessentieldeleco.fr/9312-lia-va-t-elle-tuer-dassault-systemes/",
           "date_info": "2026-12-11"
         }
       ]
