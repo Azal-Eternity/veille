@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
-  "titre": "Veille du lundi 14 décembre 2026",
-  "generated_at": "2026-12-14T13:18:37.796Z",
+  "date": "2026-12-15",
+  "titre": "Veille du mardi 15 décembre 2026",
+  "generated_at": "2026-12-15T06:12:43.070Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -137,20 +137,10 @@
       "vide": false,
       "items": [
         {
-          "titre": "Vivo dévoile ce lundi en Chine ses S70, avec téléobjectif 64 Mpx",
-          "resume": "La version Flagship Edition embarque un capteur périscope Sony de 64 Mpx et un kit portrait Godox en option.",
-          "pourquoi": "Vivo descend la photo de portrait haut de gamme vers le milieu de gamme, face à Xiaomi et Huawei.",
-          "importance": 1,
-          "rumeur": false,
-          "source_nom": "Tech-ish",
-          "source_url": "https://tech-ish.com/2026/12/13/vivo-s70-flagship-edition-launch-explainer/",
-          "date_info": "2026-12-13"
-        },
-        {
           "titre": "Huawei dévoile Pura X Max et Watch Air lors de son événement mondial",
           "resume": "Huawei présente à Istanbul un pliant à double écran large et une montre ultrafine, parmi huit nouveaux produits.",
           "pourquoi": "Arrivée mondiale d'un pliant de nouvelle forme et d'une montre ultrafine.",
-          "importance": 2,
+          "importance": 1,
           "rumeur": false,
           "source_nom": "EBNewsDaily",
           "source_url": "https://www.ebnewsdaily.co.za/2026/12/11/huawei-unveils-dual-wide-foldable-smartphone-and-watch-air-for-global-launch/",
@@ -160,7 +150,7 @@
           "titre": "Xiaomi lance le Xiaomi 18 en Chine à 5 499 yuans",
           "resume": "Le dernier flagship 2026 de Xiaomi embarque Snapdragon 8 Elite Gen 6, deux capteurs 200 Mpx et une batterie de 7 250 mAh.",
           "pourquoi": "Aucun lancement mondial n'est annoncé : le modèle reste réservé à la Chine pour l'instant.",
-          "importance": 3,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "Nokiamob",
           "source_url": "https://nokiamob.net/2026/12/11/xiaomi-18-official-launched-here-are-full-specs-features-and-prices/",
@@ -170,7 +160,7 @@
           "titre": "Les lunettes connectées Samsung en vente aux États-Unis dès 395 dollars",
           "resume": "Les lunettes Gemini de Samsung, conçues avec Warby Parker et Gentle Monster, sont vendues depuis le 10 décembre aux États-Unis.",
           "pourquoi": "Samsung et Google s'attaquent au marché des lunettes IA, dominé par Meta ; la demande dépasse déjà le stock.",
-          "importance": 4,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "Android Authority",
           "source_url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/",
@@ -265,5 +255,5 @@
       ]
     }
   ],
-  "a_retenir": "EDF valide l’investissement de 72,8 milliards d’euros pour six EPR2, sous réserve de Bruxelles ; Macron appelle l’Europe à soutenir Mistral AI."
+  "a_retenir": "EDF a validé l’investissement de 72,8 milliards d’euros pour six EPR2, sous réserve de l’accord de Bruxelles ; Macron appelle l’Europe à soutenir Mistral AI."
 }
