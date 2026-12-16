@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-16",
   "titre": "Veille du mercredi 16 décembre 2026",
-  "generated_at": "2026-12-16T06:02:52.580Z",
+  "generated_at": "2026-12-16T13:02:24.428Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -235,10 +235,26 @@
       "vide": false,
       "items": [
         {
+          "titre": "Mistral lève 229 millions d’euros de dette garantie par Bpifrance",
+          "resume": "Mistral obtient 229 millions d’euros de dette bancaire pour son calcul en Essonne, avec une garantie de 114,5 millions d’euros de Bpifrance.",
+          "pourquoi": "C’est la première fois que la garantie des projets stratégiques sert à un projet d’IA, ce qui finance la capacité de calcul de Mistral.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "Maddyness",
+          "source_url": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
+          "autres_sources": [
+            {
+              "nom": "Journal du Net",
+              "url": "https://www.journaldunet.com/intelligence-artificielle/1560495-mistral-ai-annonce-un-financement-de-229-millions-d-euros-avec-le-soutien-de-l-etat-francais/"
+            }
+          ],
+          "date_info": "2026-12-15"
+        },
+        {
           "titre": "Macron appelle l’Europe à soutenir Mistral AI, « bien public européen »",
           "resume": "Le 10 décembre, Emmanuel Macron demande aux pays européens de garantir financements et débouchés à Mistral AI, seule voie française vers un modèle de pointe.",
           "pourquoi": "Aucun financement ni contrat n’est annoncé, mais l’appel prépare un soutien public européen à Mistral lors du vote du budget de l’UE.",
-          "importance": 1,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "DH Les Dernières Nouvelles (AFP)",
           "source_url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/macron-appelle-leurope-a-soutenir-mistral-ai-bien-public-europeen-7NNZSEXMQBBCPHHU3KYLVHPEAQ/",
@@ -258,7 +274,7 @@
           "titre": "Avec Crashtral, Mistral mise sur l'IA industrielle plutôt que sur son chatbot",
           "resume": "Son premier modèle de simulation physique accélère les crash-tests automobiles ; Stellantis l'évalue sur ses propres données.",
           "pourquoi": "Face à OpenAI et Anthropic, Mistral cherche sa place dans l'IA spécialisée pour l'industrie européenne.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "Atlantico",
           "source_url": "https://atlantico.fr/article/decryptage/crashtral-alors-qu-on-se-focalisait-sur-son-chat-grand-public-mistral-preparait-son-offensive-industrielle",
