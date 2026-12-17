@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-16",
-  "titre": "Veille du mercredi 16 décembre 2026",
-  "generated_at": "2026-12-16T13:02:24.428Z",
+  "date": "2026-12-17",
+  "titre": "Veille du jeudi 17 décembre 2026",
+  "generated_at": "2026-12-17T06:03:10.519Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -35,30 +35,6 @@
             }
           ],
           "date_info": "2026-12-15"
-        },
-        {
-          "titre": "EDF approuve l'investissement dans six EPR2, sous réserve de Bruxelles",
-          "resume": "Le conseil d'EDF valide à l'unanimité l'investissement pour Penly, Gravelines et Bugey, chiffré à 72,8 milliards d'euros, avec feu vert européen requis.",
-          "pourquoi": "Le premier béton nucléaire de Penly est visé pour 2029, mais le financement attend encore l'aval de la Commission européenne.",
-          "importance": 3,
-          "rumeur": false,
-          "source_nom": "L'Énergeek",
-          "source_url": "https://lenergeek.com/2026/12/11/edf-epr2-six-reacteurs-investissement-10-decembre-2026/",
-          "autres_sources": [
-            {
-              "nom": "EDF (communiqué)",
-              "url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/fr/edf-le-conseil-d-administration-d-edf-autorise-la-d%C3%A9cision-finale-d-investissement-pour-les-six-premiers-r%C3%A9acteurs-du-programme-epr2-et-le-lancement-des-%C3%A9tudes-pour-les-huit-r%C3%A9acte.html"
-            },
-            {
-              "nom": "Connaissance des Énergies (AFP)",
-              "url": "https://www.connaissancedesenergies.org/afp/nucleaire-edf-donne-son-feu-vert-financier-a-la-construction-des-six-premiers-reacteurs-epr2-261210"
-            },
-            {
-              "nom": "Sfen",
-              "url": "https://www.sfen.org/rgn/epr2-avec-la-decision-finale-dinvestissement-edf-entre-dans-le-temps-de-la-realisation/"
-            }
-          ],
-          "date_info": "2026-12-11"
         }
       ]
     },
@@ -103,52 +79,6 @@
             }
           ],
           "date_info": "2026-12-14"
-        },
-        {
-          "titre": "OpenAI publie douze preuves revendiquées, dont l'hypothèse de Riemann étendue",
-          "resume": "Ajoutés le 12 décembre à son dépôt public, ces manuscrits visent aussi les conjectures abc et de Schanuel.",
-          "pourquoi": "Une vérification Lean indépendante est passée, sans garantir que les énoncés formels correspondent aux manuscrits.",
-          "importance": 3,
-          "rumeur": false,
-          "source_nom": "Implicator.ai",
-          "source_url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/",
-          "date_info": "2026-12-13"
-        },
-        {
-          "titre": "OpenAI lance GPT-6.3 Astra, capable de percevoir son et vidéo",
-          "resume": "OpenAI déploie GPT-6.3 Astra dans ChatGPT, Codex et l’API, avec perception audio-vidéo native et un mode persistant de 24 heures.",
-          "pourquoi": "Les abonnés payants obtiennent trois fois plus d’usage qu’avec GPT-6.2, au même tarif d’API qu’avant.",
-          "importance": 4,
-          "rumeur": false,
-          "source_nom": "Fortune",
-          "source_url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
-          "date_info": "2026-12-11"
-        },
-        {
-          "titre": "Anthropic sort Claude Duet de la préversion",
-          "resume": "L'agent de travail proactif devient disponible pour les abonnés dans plus de 150 pays, hors Espace économique européen, Royaume-Uni et Suisse.",
-          "pourquoi": "Les utilisateurs européens ne peuvent pas encore y accéder.",
-          "importance": 5,
-          "rumeur": false,
-          "source_nom": "Heise",
-          "source_url": "https://www.heise.de/news/Claude-Duet-startet-in-153-Laendern-Europa-muss-noch-warten-11557094.html",
-          "date_info": "2026-12-10"
-        },
-        {
-          "titre": "Google ouvre son agent Gemini aux modèles Claude et OpenAI",
-          "resume": "L'agent Gemini pour Workspace passe en mondial, avec Claude activable par les administrateurs et OpenAI en préversion la semaine suivante.",
-          "pourquoi": "Google accepte des modèles concurrents dans son offre entreprise, ce qui change le choix des clients Workspace.",
-          "importance": 6,
-          "rumeur": false,
-          "source_nom": "9to5Google",
-          "source_url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
-          "autres_sources": [
-            {
-              "nom": "Journal du Geek",
-              "url": "https://www.journaldugeek.com/2026/12/12/google-invite-les-ia-dopenai-et-danthropic-dans-son-agent-gemini/"
-            }
-          ],
-          "date_info": "2026-12-09"
         }
       ]
     },
@@ -156,39 +86,8 @@
       "id": "tech",
       "emoji": "📱",
       "nom": "Tech",
-      "vide": false,
-      "items": [
-        {
-          "titre": "Huawei dévoile Pura X Max et Watch Air lors de son événement mondial",
-          "resume": "Huawei présente à Istanbul un pliant à double écran large et une montre ultrafine, parmi huit nouveaux produits.",
-          "pourquoi": "Arrivée mondiale d'un pliant de nouvelle forme et d'une montre ultrafine.",
-          "importance": 1,
-          "rumeur": false,
-          "source_nom": "EBNewsDaily",
-          "source_url": "https://www.ebnewsdaily.co.za/2026/12/11/huawei-unveils-dual-wide-foldable-smartphone-and-watch-air-for-global-launch/",
-          "date_info": "2026-12-11"
-        },
-        {
-          "titre": "Xiaomi lance le Xiaomi 18 en Chine à 5 499 yuans",
-          "resume": "Le dernier flagship 2026 de Xiaomi embarque Snapdragon 8 Elite Gen 6, deux capteurs 200 Mpx et une batterie de 7 250 mAh.",
-          "pourquoi": "Aucun lancement mondial n'est annoncé : le modèle reste réservé à la Chine pour l'instant.",
-          "importance": 2,
-          "rumeur": false,
-          "source_nom": "Nokiamob",
-          "source_url": "https://nokiamob.net/2026/12/11/xiaomi-18-official-launched-here-are-full-specs-features-and-prices/",
-          "date_info": "2026-12-11"
-        },
-        {
-          "titre": "Les lunettes connectées Samsung en vente aux États-Unis dès 395 dollars",
-          "resume": "Les lunettes Gemini de Samsung, conçues avec Warby Parker et Gentle Monster, sont vendues depuis le 10 décembre aux États-Unis.",
-          "pourquoi": "Samsung et Google s'attaquent au marché des lunettes IA, dominé par Meta ; la demande dépasse déjà le stock.",
-          "importance": 3,
-          "rumeur": false,
-          "source_nom": "Android Authority",
-          "source_url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-us-sale-3744945/",
-          "date_info": "2026-12-10"
-        }
-      ]
+      "vide": true,
+      "items": []
     },
     {
       "id": "dassault",
@@ -283,5 +182,5 @@
       ]
     }
   ],
-  "a_retenir": "EDF nomme Olivier Lamarre à la tête du nucléaire et du thermique et autorise Framatome à bâtir une nouvelle forge, après la validation de six EPR2."
+  "a_retenir": "Mistral AI obtient 229 millions d’euros de dette garantie par Bpifrance, tandis qu’EDF nomme Olivier Lamarre à la tête du nucléaire et autorise une nouvelle forge Framatome."
 }
