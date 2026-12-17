@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "titre": "Veille du jeudi 17 décembre 2026",
-  "generated_at": "2026-12-17T06:03:10.519Z",
+  "generated_at": "2026-12-17T13:03:05.684Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -45,10 +45,26 @@
       "vide": false,
       "items": [
         {
+          "titre": "Quatre États américains attaquent en justice Anthropic, OpenAI et Meta",
+          "resume": "Des procureurs d’États assignent plusieurs géants de l’IA, dont Anthropic, OpenAI et Meta, en invoquant des risques de sécurité.",
+          "pourquoi": "Ces plaintes d’États ajoutent un risque judiciaire aux grands laboratoires d’IA, au-delà du débat réglementaire.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "CNBC",
+          "source_url": "https://cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "autres_sources": [
+            {
+              "nom": "NPR",
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
           "titre": "OpenAI lance Skydive : ChatGPT pilote l’ordinateur par la voix",
           "resume": "Skydive suit l’écran en vidéo continue et commande souris et clavier, d’abord dans l’application macOS de ChatGPT.",
           "pourquoi": "Réservé aux abonnés Pro hors Espace économique européen, Royaume-Uni et Suisse : les Européens attendront.",
-          "importance": 1,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "TechCrunch",
           "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
@@ -68,7 +84,7 @@
           "titre": "Google refond son agent Gemini pour rivaliser avec Meta et OpenAI",
           "resume": "Le nouvel agent, gratuit, achète des produits et appelle des commerces ; déploiement aux États-Unis, Canada, Australie et Corée du Sud.",
           "pourquoi": "L’utilisateur fixe un budget et valide achats et messages, face à l’agent Muse de Meta.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "CNBC",
           "source_url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
