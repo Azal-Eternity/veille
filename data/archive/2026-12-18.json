@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "titre": "Veille du vendredi 18 décembre 2026",
-  "generated_at": "2026-12-18T06:03:04.905Z",
+  "generated_at": "2026-12-18T11:48:54.025Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -76,10 +76,34 @@
       "vide": false,
       "items": [
         {
+          "titre": "AWS Marketplace proposera le cloud souverain d'OUTSCALE début 2027",
+          "resume": "Les services SecNumCloud d'OUTSCALE, GPU compris, seront proposés aux organisations françaises sur AWS Marketplace au premier trimestre 2027.",
+          "pourquoi": "Les clients d'AWS pourront confier leurs données sensibles à un cloud qualifié par l'ANSSI, avec une facture unique.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "OUTSCALE (communiqué)",
+          "source_url": "https://en.outscale.com/press-releases/aws-and-outscale-announce-collaboration/",
+          "autres_sources": [
+            {
+              "nom": "ChannelBiz",
+              "url": "https://www.channelbiz.fr/2026/12/14/aws-reference-les-services-secnumcloud-outscale-sur-sa-marketplace/"
+            },
+            {
+              "nom": "InformatiqueNews",
+              "url": "https://www.informatiquenews.fr/secnumcloud-outscale-aws-marketplace-2027-304160"
+            },
+            {
+              "nom": "LeBigData",
+              "url": "https://www.lebigdata.fr/cloud-secnumcloud-aws-outscale"
+            }
+          ],
+          "date_info": "2026-12-14"
+        },
+        {
           "titre": "Dassault Systèmes Corée défend l'IA générative au service des ingénieurs",
           "resume": "Jung Woon-sung, PDG de Dassault Systèmes Korea, estime que la conception générative par IA renforcera la compétitivité industrielle.",
           "pourquoi": "Le groupe répond aux craintes des marchés : l'IA comme outil des ingénieurs, pas comme substitut à ses licences.",
-          "importance": 1,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "Seoul Economic Daily",
           "source_url": "https://en.sedaily.com/business/2026/12/14/ai-engineer-collaboration-will-lift-manufacturing",
@@ -89,7 +113,7 @@
           "titre": "L'action Dassault Systèmes cède 5 % en deux séances",
           "resume": "Le titre recule de 5,06 % depuis le 9 décembre et abandonne 11,56 % sur un mois.",
           "pourquoi": "La Bourse doute toujours du plan 2029 présenté le 17 novembre ; prochain test aux résultats du 3 février.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "Idéal Investisseur",
           "source_url": "https://www.ideal-investisseur.fr/actions-b/laction-dassault-systemes-cede-5-en-deux-seances-et-frole-les-2214/31552.html",
@@ -99,7 +123,7 @@
           "titre": "L'IA va-t-elle tuer Dassault Systèmes ? La Bourse doute de son modèle",
           "resume": "Malgré 3DEXPERIENCE en hausse de 25 % au troisième trimestre, l'action reste plombée par la crainte des agents d'IA.",
           "pourquoi": "Si les agents d'IA réduisent le nombre d'ingénieurs, les licences par poste, cœur du modèle, sont menacées.",
-          "importance": 3,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "L'Essentiel de l'Éco",
           "source_url": "https://lessentieldeleco.fr/9312-lia-va-t-elle-tuer-dassault-systemes/",
