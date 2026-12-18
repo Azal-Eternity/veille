@@ -1,0 +1,38 @@
+name: Relever Les Echos
+
+# Les titres publiés par Les Echos sur leur compte officiel Bluesky, pour la tâche planifiée.
+# Rangés sur la branche « sources », remplacée à chaque relevé : ni historique, ni déploiement, ni notification.
+on:
+  schedule:
+    - cron: '23 3-19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: echos
+
+jobs:
+  relever:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: |
+          git fetch -q origin sources && git show FETCH_HEAD:echos.json > "$RUNNER_TEMP/avant.json" || true
+          node scripts/echos.mjs "$RUNNER_TEMP/echos.json" "$RUNNER_TEMP/avant.json"
+      - name: Remplacer la branche « sources »
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          fichier=$(git hash-object -w "$RUNNER_TEMP/echos.json")
+          arbre=$(printf '100644 blob %s\techos.json\n' "$fichier" | git mktree)
+          commit=$(git commit-tree "$arbre" -m "Relevé des titres des Echos")
+          git push -q --force origin "$commit:refs/heads/sources"

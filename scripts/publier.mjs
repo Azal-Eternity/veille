@@ -27,7 +27,7 @@ const RUBRIQUES = {
   dassault: ['🧊', 'Dassault Systèmes'],
   airbus: ['✈️', 'Airbus'],
 };
-/** Recherches exigées à chaque édition : [au total, dont « extended », rubrique qui porte le sujet]. */
+/** Recherches exigées à chaque édition : [au total, dont « extended », rubrique qui porte le sujet, ou null si toutes]. */
 const MINIMUM = {
   epr2: [5, 2, 'epr2'],
   ia: [5, 2, 'ia'],
@@ -37,6 +37,7 @@ const MINIMUM = {
   outscale: [2, 0, 'dassault'],
   airbus: [5, 2, 'airbus'],
   plm: [3, 1, 'airbus'],
+  usine: [2, 1, null],
 };
 const lire = (f) => JSON.parse(readFileSync(f, 'utf8'));
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8' }).trim();
@@ -127,7 +128,7 @@ function verifierRecherches(fichier, config) {
   const vues = new Set();
   const manques = [];
   for (const [sujet, [total, etendues, rubrique]] of Object.entries(MINIMUM)) {
-    if (!actives.includes(rubrique)) continue;
+    if (rubrique && !actives.includes(rubrique)) continue;
     const faites = (Array.isArray(declarees?.[sujet]) ? declarees[sujet] : []).filter((r) => {
       const cle = typeof r?.requete === 'string' ? r.requete.trim().toLowerCase().replace(/\s+/g, ' ') : '';
       return cle && !vues.has(cle) && vues.add(cle);

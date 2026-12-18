@@ -32,7 +32,18 @@ Une actu sur Mistral AI va dans `ia` : il n'y a plus de rubrique `mistral`. Si l
 
 Sources à explorer en plus de la recherche générale, avec des requêtes `site:` quand c'est utile (ex. `site:3ds.com/newsroom`).
 
-**Dans toutes les rubriques, à chaque édition : Les Echos (lesechos.fr) et L'Usine Nouvelle (usinenouvelle.com)**, presse économique et industrielle de référence, avec au moins une requête `site:` chacune. Leurs articles sont souvent payants : le titre et le chapô visibles dans les résultats suffisent pour citer le fait qu'ils énoncent. Les Echos, La Tribune et La Dépêche refusent l'outil de recherche : ne pas les passer dans `allowed_domains` (erreur 400), et chercher plutôt les médias qui reprennent leurs informations (« selon Les Echos », « a déclaré à La Tribune »).
+**À chaque édition, pour toutes les rubriques : Les Echos et L'Usine Nouvelle**, presse économique et industrielle de référence. Leurs articles sont souvent payants : le titre et le chapô suffisent pour citer le fait qu'ils énoncent, et rien de plus.
+
+- **Les Echos** refusent l'outil de recherche (erreur 400 dans `allowed_domains`, `site:` sans effet), mais publient leurs titres sur leur compte officiel Bluesky. Un workflow GitHub les relève chaque heure sur la branche `sources`. À lire **avant les recherches** :
+
+  ```sh
+  git fetch -q origin sources && git show FETCH_HEAD:echos.json
+  ```
+
+  Chaque article donne `date`, `sujets` (tri automatique par mots-clés, large et parfois faux), `titre`, `chapo` et `url`. Retenir ceux qui portent vraiment sur une rubrique et tombent dans la période ; écarter tribunes, portraits, conseils et sujets hors thème. `url` sert de `source_url` (ou va dans `autres_sources` si l'actu est déjà là), avec « Les Echos » comme nom. Le relevé compte comme un résultat de la session pour la section 3 ; un fait exclusif des Echos se confirme par une recherche. Si `releve_at` a plus de 12 heures ou si la branche manque, continuer sans et le dire dans la réponse finale. N'ouvrir ni lesechos.fr ni Bluesky.
+- **L'Usine Nouvelle** accepte l'outil de recherche, à condition de passer ses domaines dans `allowed_domains` : `["usinenouvelle.com", "usine-digitale.fr"]`. La requête `site:` ne marche pas. Au moins deux recherches ainsi filtrées à chaque édition, dont une en « extended », sur les sujets du jour de deux rubriques différentes, notées sous `usine`. Les dates y sont peu fiables (« il y a 340 jours » pour un article récent) : ne retenir un article que si son texte date le fait dans la période ou si une autre source datée rapporte le même fait. Les pages de rubrique (« toute l'actualité… ») ne se citent pas.
+
+La Tribune et La Dépêche refusent aussi l'outil de recherche (erreur 400) : chercher les médias qui reprennent leurs informations (« a déclaré à La Tribune »).
 
 `consignes/sources.md` complète ces listes : sources validées chaque semaine, sources à manier avec précaution et sources écartées (à ne pas citer). Le lire à chaque édition.
 
@@ -55,13 +66,14 @@ Pour `dassault` et `airbus`, publier au moins **l'actu la plus pertinente des 7 
 | `mistral` (dans `ia`) | 3 | 1 |
 | `outscale` (dans `dassault`) | 2 | 0 |
 | `plm` (dans `airbus`) | 3 | 1 |
+| `usine` (L'Usine Nouvelle, filtrée par `allowed_domains`) | 2 | 1 |
 
-Soit 33 recherches avec toutes les rubriques, à lancer en parallèle par groupes. Les noter **toutes** dans `/tmp/recherches.json`, chacune sous un seul sujet, avec la requête exacte et le mode réellement utilisé :
+Soit 35 recherches avec toutes les rubriques, à lancer en parallèle par groupes. Les noter **toutes** dans `/tmp/recherches.json`, chacune sous un seul sujet, avec la requête exacte et le mode réellement utilisé :
 
 ```json
 {
   "epr2": [{ "requete": "EDF EPR2 Penly 18 décembre 2026", "mode": "extended" }],
-  "ia": [], "mistral": [], "tech": [], "dassault": [], "outscale": [], "airbus": [], "plm": []
+  "ia": [], "mistral": [], "tech": [], "dassault": [], "outscale": [], "airbus": [], "plm": [], "usine": []
 }
 ```
 
@@ -90,7 +102,7 @@ Première édition du jour : jamais « rien de neuf ». Elle ne renonce que si a
 2. les sujets repérés dans les récapitulatifs et absents de l'édition ont chacun eu leur recherche précise, en « extended », pour trouver l'article d'origine et une seconde source ; trois pistes au moins pour une rubrique de moins de trois actus ;
 3. une actu sûre parue ces 72 dernières heures et **absente de l'édition précédente est une nouveauté**, même si elle date d'avant cette édition : le lecteur ne l'a pas vue. Il n'est pas nécessaire qu'elle soit parue depuis la dernière revue.
 
-La réponse finale donne alors, pour chaque rubrique, le nombre de recherches (dont « extended ») et les pistes écartées avec leur raison.
+La réponse finale donne alors, pour chaque rubrique, le nombre de recherches (dont « extended ») et les pistes écartées avec leur raison, et ce que Les Echos et L'Usine Nouvelle ont apporté.
 
 Mise à jour sans nouveauté sûre et notable, ou première édition sans aucune actu sûre : ne pas publier de veille, mais noter la revue avec `node scripts/publier.mjs --rien-de-neuf --pousser`. L'app affiche ainsi l'heure de la revue et « rien de neuf ».
 

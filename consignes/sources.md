@@ -8,8 +8,8 @@ Critères d'une source sûre : éditeur identifié (mentions légales, directeur
 
 Format : **Nom** (domaine) : rubriques ; ce qu'elle apporte ; pourquoi elle est sûre ; date d'ajout.
 
-- **Les Echos** (lesechos.fr) : toutes ; quotidien économique de référence, souvent premier sur EDF, Dassault Systèmes et Mistral AI ; groupe Les Echos-Le Parisien, rédaction signée, charte de déontologie ; 2026-12-14.
-- **L'Usine Nouvelle** (usinenouvelle.com) : toutes ; hebdomadaire de l'industrie depuis 1891 : nucléaire, logiciels industriels, IA en usine ; groupe Infopro Digital, articles signés ; 2026-12-14.
+- **Les Echos** (lesechos.fr) : toutes ; quotidien économique de référence, souvent premier sur EDF, Dassault Systèmes et Mistral AI ; groupe Les Echos-Le Parisien, rédaction signée, charte de déontologie ; se lit par le relevé de son compte officiel Bluesky (`consignes/veille.md`, section 2) ; 2026-12-14.
+- **L'Usine Nouvelle** (usinenouvelle.com) : toutes ; hebdomadaire de l'industrie depuis 1891 : nucléaire, logiciels industriels, IA en usine ; groupe Infopro Digital, articles signés ; se cherche avec `allowed_domains` (usinenouvelle.com, usine-digitale.fr), dates à vérifier ; 2026-12-14.
 - **Atlantico** (atlantico.fr) : `ia` ; tribunes et décryptages signés par des spécialistes ; analyses, pas faits bruts : citer le fait seulement s'il est énoncé, sinon le présenter comme une analyse ; 2026-12-14.
 - **OUTSCALE** (en.outscale.com, fr.outscale.com, blog.outscale.com) : `dassault` ; communiqués et blog de la marque cloud de Dassault Systèmes (éditeur : OUTSCALE SASU) ; source primaire pour ce qu'elle annonce d'elle-même, à recouper pour toute comparaison avec ses concurrents. La date figure en tête du communiqué (« Paris, December 14, 2026 ») ; la liste des communiqués peut avoir du retard sur la page d'accueil. Le blog est surtout promotionnel : ne citer que des annonces datées. 2026-12-18.
 - **Airbus** (airbus.com, aircraft.airbus.com) : `airbus` ; communiqués, « stories » et bilan mensuel des commandes et livraisons ; source primaire pour ce que le groupe annonce de lui-même. L'index de recherche a souvent du retard sur la salle de presse : chercher le titre exact d'une annonce repérée ailleurs. 2026-12-18.
@@ -45,3 +45,4 @@ Une ligne par revue hebdomadaire : date, sources ajoutées, déplacées ou écar
 - 2026-12-18 : OUTSCALE ajouté comme source primaire de la rubrique `dassault`.
 - 2026-12-18 : nouvelle rubrique `airbus` ; dix sources validées (Airbus, presse aéronautique, La Tribune, spécialistes du PLM), Air Journal en précaution, Digital Engineering écarté. À vérifier lors d'une prochaine revue, faute d'éditeur confirmé : Aerobuzz, AeroTime, ENGINEERING.com, PLM & ERP News.
 - 2026-12-18 : la rubrique `mistral` rejoint `ia` ; ses sources y sont rattachées.
+- 2026-12-18 : accès trouvé pour Les Echos (compte officiel Bluesky) et L'Usine Nouvelle (recherche filtrée par domaine).

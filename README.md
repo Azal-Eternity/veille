@@ -132,9 +132,16 @@ public/     icônes, écrans de démarrage, thème
 data/       veilles, écrites par la tâche
 config/     préférences, écrites par l'app
 consignes/  consignes des tâches planifiées : veille.md (chaque édition), sources-hebdo.md (revue des sources du dimanche), sources.md (registre des sources)
-scripts/    icônes, captures, publier.mjs (publie la veille), notifications.mjs (prévient les appareils)
+scripts/    icônes, captures, publier.mjs (publie la veille), notifications.mjs (prévient les appareils), echos.mjs (relève les titres des Echos)
 tests/      tests Playwright et données figées
 ```
+
+## Les Echos et L'Usine Nouvelle
+
+Les deux sites refusent les robots, et ce refus est respecté.
+
+- **Les Echos** : le workflow *Relever Les Echos* lit chaque heure, en journée, les titres publiés par le journal sur son [compte officiel Bluesky](https://bsky.app/profile/lesechosfr.bsky.social), par l'API publique et gratuite. Il garde 7 jours d'articles liés aux rubriques dans `echos.json`, sur la branche `sources`, remplacée à chaque relevé. Aucun déploiement ni notification.
+- **L'Usine Nouvelle** : la tâche planifiée la cherche avec l'outil de recherche de Claude, filtré sur ses deux sites.
 
 ## Notifications
 
