@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "titre": "Veille du vendredi 18 décembre 2026",
-  "generated_at": "2026-12-18T15:41:48.360Z",
+  "generated_at": "2026-12-18T15:51:16.580Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -74,8 +74,12 @@
           "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
           "autres_sources": [
             {
-              "nom": "TokenPost",
-              "url": "https://www.tokenpost.com/news/technology/77641"
+              "nom": "VentureBeat",
+              "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu"
+            },
+            {
+              "nom": "The Next Web",
+              "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
             }
           ],
           "date_info": "2026-12-17"
@@ -113,30 +117,10 @@
           "date_info": "2026-12-15"
         },
         {
-          "titre": "OpenAI lance GPT-6.3 Astra, qui comprend directement le son et la vidéo",
-          "resume": "Le modèle arrive dans ChatGPT et Codex pour les abonnés payants, avec environ trois fois plus d'utilisation incluse qu'avec GPT-6.2.",
-          "pourquoi": "Les modèles précédents passaient par une transcription ou des images fixes ; le prix de l'API reste inchangé.",
-          "importance": 4,
-          "rumeur": false,
-          "source_nom": "MacRumors",
-          "source_url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
-          "autres_sources": [
-            {
-              "nom": "VentureBeat",
-              "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
-            },
-            {
-              "nom": "Fortune",
-              "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
-            }
-          ],
-          "date_info": "2026-12-11"
-        },
-        {
           "titre": "Google lance Gemini Live Duplex 1, qui voit, écoute et parle en même temps",
           "resume": "Ce premier modèle « full-duplex » de Google est ouvert aux développeurs ; Gemini Live 1 arrive dans l'app Gemini.",
           "pourquoi": "L'assistant peut suivre la caméra ou l'écran tout en parlant, au lieu d'attendre son tour.",
-          "importance": 5,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "Google (sur X)",
           "source_url": "https://x.com/Google/status/2133291707957416059",
@@ -152,7 +136,7 @@
           "titre": "Physical Intelligence lève plus de 1,5 milliard de dollars et dévoile son modèle π1",
           "resume": "La start-up de robotique Physical Intelligence lève plus de 1,5 milliard de dollars pour une valorisation de 20,6 milliards et lance π1.",
           "pourquoi": "Sa valorisation passe de 11,5 à 20,6 milliards de dollars en 2026 : les investisseurs misent fort sur l’IA des robots.",
-          "importance": 6,
+          "importance": 5,
           "rumeur": false,
           "source_nom": "Forbes",
           "source_url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
@@ -160,6 +144,26 @@
             {
               "nom": "Seoul Economic Daily",
               "url": "https://en.sedaily.com/economy/2026/12/18/physical-intelligence-raises-15-billion-on-robot-ai-prowess"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
+          "titre": "Google dévoile Gemini Titanium, un modèle de cyberdéfense à accès restreint",
+          "resume": "Google présente Gemini Titanium, réservé aux organisations approuvées via un niveau baptisé Fairwind Beacon, et non diffusé au grand public.",
+          "pourquoi": "Google invoque le risque d'usage dual ; des chercheurs y ont trouvé plus de 100 failles inconnues en 48 heures de test.",
+          "importance": 6,
+          "rumeur": false,
+          "source_nom": "Google (blog)",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "autres_sources": [
+            {
+              "nom": "9to5Google",
+              "url": "https://9to5google.com/2026/12/16/gemini-titanium/"
+            },
+            {
+              "nom": "CyberScoop",
+              "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/"
             }
           ],
           "date_info": "2026-12-16"
@@ -379,10 +383,26 @@
           "date_info": "2026-12-16"
         },
         {
+          "titre": "Airbus livre son premier A350-900 à Aircalin",
+          "resume": "Airbus remet à Toulouse un A350-900 de 325 sièges à la compagnie calédonienne, d'abord sur les lignes régionales depuis Nouméa.",
+          "pourquoi": "Cette livraison compte dans le sprint de décembre, où Airbus doit livrer un nombre record d’avions pour son objectif annuel.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "Option Finance",
+          "source_url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-18-airbus-livre-son-premier-a350-900-a-aircalin.html",
+          "autres_sources": [
+            {
+              "nom": "Boursorama",
+              "url": "https://www.boursorama.com/bourse/actualites/airbus-livre-son-premier-a350-900-a-aircalin-9db07e22f345028d5a7e4bc5105f7a92"
+            }
+          ],
+          "date_info": "2026-12-18"
+        },
+        {
           "titre": "L'armée allemande commande à Airbus deux satellites d'alerte antimissile",
           "resume": "Airbus Defence and Space est maître d'œuvre de ces deux satellites infrarouges géostationnaires, avec OHB comme sous-traitant.",
           "pourquoi": "L'Europe se dote de sa propre détection des tirs de missiles balistiques, avec une première capacité visée au début des années 2030.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "Airbus (communiqué)",
           "source_url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-german-armed-forces-awards-contract-to-airbus-for-space-based-missile-detection-satellites",
@@ -406,7 +426,7 @@
           "titre": "Livraisons : il manque 124 avions à Airbus pour tenir son objectif 2026",
           "resume": "Selon les données Cirium citées par Citi, Airbus avait livré 746 avions au 15 décembre, pour un objectif d'environ 870.",
           "pourquoi": "Décembre devrait battre le record mensuel de 138 livraisons ; Citi juge pourtant Airbus mieux placé que ces chiffres ne le suggèrent.",
-          "importance": 3,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "Investing.com",
           "source_url": "https://fr.investing.com/news/company-news/airbus-sur-la-bonne-voie-malgre-un-ecart-de-livraisons-selon-citi-93CH-3739677",
@@ -422,7 +442,7 @@
           "titre": "Airbus agrandit l'usine de Kinston pour produire 12 A350 par mois",
           "resume": "Le chantier ajoute environ 34 000 m² au site de Caroline du Nord, repris à Spirit AeroSystems, et 300 emplois.",
           "pourquoi": "Ce site fabrique des tronçons de fuselage assemblés à Toulouse : sa capacité conditionne la cadence visée en 2028.",
-          "importance": 4,
+          "importance": 5,
           "rumeur": false,
           "source_nom": "Airbus (communiqué)",
           "source_url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-expands-operations-at-its-kinston-north-carolina-facility",
@@ -442,7 +462,7 @@
           "titre": "Moteurs : Pratt & Whitney ne freine plus les livraisons, selon Guillaume Faury",
           "resume": "Le patron d'Airbus assure que le motoriste a tenu ses engagements révisés pour 2026 et s'attend à la même chose en 2027.",
           "pourquoi": "Les moteurs dictent encore la montée en cadence de l'A320, et les avions immobilisés le resteraient jusque vers fin 2027.",
-          "importance": 5,
+          "importance": 6,
           "rumeur": false,
           "source_nom": "AeroTime",
           "source_url": "https://www.aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets",
@@ -458,7 +478,7 @@
           "titre": "Satellites : la France presse Bruxelles d'autoriser la fusion Airbus, Thales et Leonardo",
           "resume": "Le ministre Philippe Baptiste attend la décision de l'autorité européenne de la concurrence sur le projet Bromo.",
           "pourquoi": "Sans ce feu vert, la société commune, prévue pour fin 2027 face aux rivaux américains et chinois, ne peut pas naître.",
-          "importance": 6,
+          "importance": 7,
           "rumeur": false,
           "source_nom": "Reuters (U.S. News)",
           "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-15/france-urges-swift-eu-approval-of-bromo-satellite-project",
@@ -474,7 +494,7 @@
           "titre": "Le deuxième A350F d'essai a volé, certification visée en 2027",
           "resume": "L'avion cargo MSN701 rejoint la campagne d'essais ; il doit surtout certifier la détection de fumée du pont principal.",
           "pourquoi": "Deux appareils se partagent désormais les essais, dont 300 heures prévues pour le premier et environ 110 pour le second.",
-          "importance": 7,
+          "importance": 8,
           "rumeur": false,
           "source_nom": "Airbus",
           "source_url": "https://www.airbus.com/en/newsroom/stories/2026-12-a350f-flight-test-campaign-steps-up-with-first-flight-of-second-aircraft",
@@ -489,16 +509,6 @@
             }
           ],
           "date_info": "2026-12-15"
-        },
-        {
-          "titre": "L'hélicoptère de combat Tigre Mark III entame ses essais en vol",
-          "resume": "Le premier des trois prototypes a commencé sa campagne le 3 décembre ; la France et l'Espagne ont commandé cette modernisation.",
-          "pourquoi": "Avionique tactile, liaisons de données et coopération avec des drones : la mise à niveau est surtout numérique.",
-          "importance": 8,
-          "rumeur": false,
-          "source_nom": "Airbus (communiqué)",
-          "source_url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-attack-helicopter-tiger-mark-iii-starts-flight-testing",
-          "date_info": "2026-12-11"
         }
       ]
     }
