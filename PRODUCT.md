@@ -10,7 +10,7 @@ web
 Une seule personne, qui lit sa veille sur son téléphone (iPhone ou Android), à l'arrêt ou en déplacement : le matin, en début d'après-midi, le soir. Elle veut savoir en une minute ce qui compte, puis lire le détail de quelques actus.
 
 ## Product Purpose
-Veille affiche une veille d'actualités produite par une tâche Claude planifiée : EPR2, IA, Tech, Dassault Systèmes, Mistral AI, Airbus. Réussite : l'essentiel du jour est compris sans défiler, et chaque info mène à sa source.
+Veille affiche une veille d'actualités produite par une tâche Claude planifiée : EPR2, IA (avec Mistral AI), Tech, Dassault Systèmes, Airbus. Réussite : l'essentiel du jour est compris sans défiler, et chaque info mène à sa source.
 
 ## Positioning
 Une info n'apparaît qu'une fois, avec toutes les sources qui la rapportent, et dit pourquoi elle compte.

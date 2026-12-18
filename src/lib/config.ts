@@ -11,7 +11,6 @@ export const RUBRIQUES = [
   { id: 'ia', nom: 'IA' },
   { id: 'tech', nom: 'Tech' },
   { id: 'dassault', nom: 'Dassault Systèmes' },
-  { id: 'mistral', nom: 'Mistral AI' },
   { id: 'airbus', nom: 'Airbus' },
 ];
 
@@ -25,6 +24,9 @@ export const PAR_DEFAUT: Config = {
   updated_at: '',
 };
 
+/** Mistral AI fait partie de la rubrique IA : les réglages enregistrés avant la fusion sont convertis. */
+export const FUSIONNEES: Record<string, string> = { mistral: 'ia' };
+
 const textes = (v: unknown, defaut: string[]): string[] =>
   Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string' && x.trim() !== '') : defaut;
 
@@ -32,7 +34,7 @@ export function normaliserConfig(brut: unknown): Config {
   const c = (typeof brut === 'object' && brut !== null ? brut : {}) as Record<string, unknown>;
   const max = Math.round(Number(c.max_items_par_rubrique));
   return {
-    rubriques_actives: textes(c.rubriques_actives, PAR_DEFAUT.rubriques_actives),
+    rubriques_actives: [...new Set(textes(c.rubriques_actives, PAR_DEFAUT.rubriques_actives).map((id) => FUSIONNEES[id] ?? id))],
     mots_cles_prioritaires: textes(c.mots_cles_prioritaires, []),
     sources_exclues: textes(c.sources_exclues, []),
     max_items_par_rubrique: max >= MAX_ITEMS.min ? Math.min(max, MAX_ITEMS.max) : PAR_DEFAUT.max_items_par_rubrique,

@@ -213,6 +213,19 @@ test.describe('avec données', () => {
     expect(Number.isNaN(Date.parse(String(ecrit.updated_at)))).toBe(false);
   });
 
+  test('réglages : ceux d’un autre appareil arrivent au retour dans l’app, Mistral compris dans IA', async ({ page }) => {
+    await page.goto('#/reglages');
+    await expect(page.getByRole('switch', { name: 'Airbus' })).toHaveAttribute('aria-checked', 'false');
+    await page.route(/\/config\/config\.json/, (r) =>
+      r.fulfill({ json: { rubriques_actives: ['epr2', 'mistral', 'airbus'], max_items_par_rubrique: 7, updated_at: '2026-12-12T05:00:00Z' } }),
+    );
+    await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+    await expect(page.getByRole('switch', { name: 'Airbus' })).toHaveAttribute('aria-checked', 'true');
+    await expect(page.getByRole('switch', { name: 'IA', exact: true })).toHaveAttribute('aria-checked', 'true');
+    await expect(page.getByRole('switch', { name: 'Tech' })).toHaveAttribute('aria-checked', 'false');
+    await expect(page.getByRole('switch', { name: 'Mistral' })).toHaveCount(0);
+  });
+
   test('jeton : refus d’un jeton classique, erreur claire, jamais affiché, oubli', async ({ page }) => {
     await page.route(API, (r) =>
       r.request().method() === 'PUT' ? r.fulfill({ status: 403, json: {} }) : r.fulfill({ status: 404, json: {} }),
@@ -241,6 +254,23 @@ test.describe('avec données', () => {
     });
     expect(restes).toBeNull();
   });
+});
+
+test('ancienne rubrique Mistral AI : rangée à la suite de l’IA', async ({ page }) => {
+  await page.route(/\/data\/latest\.json/, (r) =>
+    r.fulfill({
+      json: {
+        rubriques: [
+          { id: 'ia', nom: 'IA', items: [{ titre: 'Deux', importance: 2 }, { titre: 'Un', importance: 1 }] },
+          { id: 'tech', nom: 'Tech', items: [{ titre: 'Montre' }] },
+          { id: 'mistral', nom: 'Mistral AI', items: [{ titre: 'Trois', importance: 1 }] },
+        ],
+      },
+    }),
+  );
+  await page.goto('');
+  await expect(page.locator('.carte__titre')).toHaveText(['Un', 'Deux', 'Trois', 'Montre']);
+  await expect(page.locator('.sommaire button')).toHaveText(['IA', 'Tech']);
 });
 
 test('veille illisible ou incomplète : l’app reste debout', async ({ page }) => {

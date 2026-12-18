@@ -1,3 +1,4 @@
+import { FUSIONNEES } from './config';
 import type { Item, Revue, Rubrique, Source, Veille } from './types';
 
 type Objet = Record<string, unknown>;
@@ -43,7 +44,6 @@ const NOMS: Record<string, string> = {
   ia: 'IA',
   tech: 'Tech',
   dassault: 'Dassault Systèmes',
-  mistral: 'Mistral AI',
   airbus: 'Airbus',
 };
 
@@ -78,15 +78,31 @@ function normaliserRubrique(brut: unknown): Rubrique | null {
   return { id, nom, items, vide: items.length === 0 };
 }
 
+/** Range les rubriques fusionnées (Mistral AI) à la suite de leur rubrique d'accueil, y compris dans les archives. */
+function fusionner(rubriques: Rubrique[]): Rubrique[] {
+  const suite: Rubrique[] = [];
+  for (const r of rubriques) {
+    const id = FUSIONNEES[r.id] ?? r.id;
+    const accueil = id === r.id ? undefined : suite.find((s) => s.id === id);
+    if (accueil) {
+      accueil.items = [...accueil.items, ...r.items].map((item, i) => ({ ...item, importance: i + 1 }));
+      accueil.vide = accueil.items.length === 0;
+    } else suite.push(id === r.id ? r : { ...r, id, nom: NOMS[id] ?? r.nom });
+  }
+  return suite;
+}
+
 /**
  * Lit une veille quelle que soit sa schema_version : tout ce qui est lisible est
  * gardé, le reste est ignoré. Ne renvoie null que s'il n'y a rien à afficher.
  */
 export function normaliserVeille(brut: unknown): Veille | null {
   if (!estObjet(brut)) return null;
-  const rubriques = liste(brut.rubriques)
-    .map(normaliserRubrique)
-    .filter((r): r is Rubrique => r !== null);
+  const rubriques = fusionner(
+    liste(brut.rubriques)
+      .map(normaliserRubrique)
+      .filter((r): r is Rubrique => r !== null),
+  );
   const a_retenir = texte(brut.a_retenir);
   if (rubriques.length === 0 && !a_retenir) return null;
   const generated_at = texte(brut.generated_at);

@@ -48,7 +48,13 @@ export function useConfig(): Reglages {
       if (!actif) return;
       setJetonPresent(Boolean(jeton));
       if (depotGarde) setDepot(depotGarde);
-      if (brouillon) setBrouillon(brouillon);
+      if (brouillon) setBrouillon({ ...brouillon, config: normaliserConfig(brouillon.config) });
+      await relire();
+    })();
+
+    /** Les réglages envoyés depuis un autre appareil, sauf si celui-ci a des changements en attente. */
+    async function relire(): Promise<void> {
+      const brouillon = await lire<Brouillon>('reglages', 'config').catch(() => undefined);
       if (brouillon?.enAttente) return;
       try {
         const publiee = normaliserConfig(await lireJson('config/config.json', true));
@@ -58,9 +64,14 @@ export function useConfig(): Reglages {
       } catch {
         // Hors ligne : on garde la dernière configuration connue.
       }
-    })();
+    }
+    const retour = (): void => {
+      if (document.visibilityState === 'visible') void relire();
+    };
+    document.addEventListener('visibilitychange', retour);
     return () => {
       actif = false;
+      document.removeEventListener('visibilitychange', retour);
     };
   }, []);
 

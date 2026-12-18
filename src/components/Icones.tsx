@@ -103,15 +103,6 @@ export const Cube = (p: Props): JSX.Element => (
   </Trait>
 );
 
-/** Mistral AI : le vent. */
-export const Vent = (p: Props): JSX.Element => (
-  <Trait {...p}>
-    <path d="M3.5 9h10.75a2.75 2.75 0 1 0-2.75-2.75" />
-    <path d="M3.5 13h14.25a2.5 2.5 0 1 1-2.5 2.5" />
-    <path d="M3.5 17h6.5" />
-  </Trait>
-);
-
 /** Airbus : un avion vu de dessus. */
 export const Avion = (p: Props): JSX.Element => (
   <Trait {...p}>
@@ -124,7 +115,6 @@ export function IconeRubrique({ id, taille = 24 }: { id: string; taille?: number
   if (id === 'ia') return <Puce taille={taille} />;
   if (id === 'tech') return <Telephone taille={taille} />;
   if (id === 'dassault') return <Cube taille={taille} />;
-  if (id === 'mistral') return <Vent taille={taille} />;
   if (id === 'airbus') return <Avion taille={taille} />;
   return <Lignes taille={taille} />;
 }
