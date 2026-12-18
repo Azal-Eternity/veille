@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "titre": "Veille du vendredi 18 décembre 2026",
-  "generated_at": "2026-12-18T14:15:11.667Z",
+  "generated_at": "2026-12-18T15:29:25.827Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -394,6 +394,152 @@
           "rumeur": false,
           "source_nom": "Atlantico",
           "source_url": "https://atlantico.fr/article/decryptage/crashtral-alors-qu-on-se-focalisait-sur-son-chat-grand-public-mistral-preparait-son-offensive-industrielle",
+          "date_info": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "airbus",
+      "emoji": "✈️",
+      "nom": "Airbus",
+      "vide": false,
+      "items": [
+        {
+          "titre": "65 failles critiques chez Airbus en huit mois, contre dix en 2025",
+          "resume": "Catherine Jestin, directrice du numérique, attribue cette hausse à l'IA ; Airbus scanne son code avec les modèles de Mistral et de Google.",
+          "pourquoi": "Le délai entre la publication d'une faille et son exploitation se compte désormais en heures : les correctifs doivent suivre ce rythme.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "The Register",
+          "source_url": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+          "autres_sources": [
+            {
+              "nom": "Arageek",
+              "url": "https://www.arageek.com/en/airbus-logs-65-critical-security-flaws-in-2026-as-ai-speeds-up-attacks"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
+          "titre": "L'armée allemande commande à Airbus deux satellites d'alerte antimissile",
+          "resume": "Airbus Defence and Space est maître d'œuvre de ces deux satellites infrarouges géostationnaires, avec OHB comme sous-traitant.",
+          "pourquoi": "L'Europe se dote de sa propre détection des tirs de missiles balistiques, avec une première capacité visée au début des années 2030.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "Airbus (communiqué)",
+          "source_url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-german-armed-forces-awards-contract-to-airbus-for-space-based-missile-detection-satellites",
+          "autres_sources": [
+            {
+              "nom": "ESUT",
+              "url": "https://esut.de/2026/12/meldungen/space/77635/bundeswehr-satelliten-airbus/"
+            },
+            {
+              "nom": "hartpunkt",
+              "url": "https://www.hartpunkt.de/bundeswehr-erhaelt-zwei-fruehwarnsatelliten-fuer-die-raketenabwehr/"
+            },
+            {
+              "nom": "Option Finance",
+              "url": "https://optionfinance.fr/info-financiere-en-continu/d/2026-12-17-airbus-remporte-un-contrat-aupres-de-larmee-allemande-pour-deux-satellites-de-detection-de-missiles.html"
+            }
+          ],
+          "date_info": "2026-12-17"
+        },
+        {
+          "titre": "Livraisons : il manque 124 avions à Airbus pour tenir son objectif 2026",
+          "resume": "Selon les données Cirium citées par Citi, Airbus avait livré 746 avions au 15 décembre, pour un objectif d'environ 870.",
+          "pourquoi": "Décembre devrait battre le record mensuel de 138 livraisons ; Citi juge pourtant Airbus mieux placé que ces chiffres ne le suggèrent.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Investing.com",
+          "source_url": "https://fr.investing.com/news/company-news/airbus-sur-la-bonne-voie-malgre-un-ecart-de-livraisons-selon-citi-93CH-3739677",
+          "autres_sources": [
+            {
+              "nom": "Le Journal de l'Aviation",
+              "url": "https://www.journal-aviation.com/actualites-industrie-aeronautique/avions-commerciaux/airbus-accelere-ses-livraisons-avant-un-mois-de-decembre-historique-20261207.html"
+            }
+          ],
+          "date_info": "2026-12-17"
+        },
+        {
+          "titre": "Airbus agrandit l'usine de Kinston pour produire 12 A350 par mois",
+          "resume": "Le chantier ajoute environ 34 000 m² au site de Caroline du Nord, repris à Spirit AeroSystems, et 300 emplois.",
+          "pourquoi": "Ce site fabrique des tronçons de fuselage assemblés à Toulouse : sa capacité conditionne la cadence visée en 2028.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "Airbus (communiqué)",
+          "source_url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-expands-operations-at-its-kinston-north-carolina-facility",
+          "autres_sources": [
+            {
+              "nom": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html"
+            },
+            {
+              "nom": "Quartz",
+              "url": "https://qz.com/airbus-north-carolina-plant-expansion-300-jobs-121526"
+            }
+          ],
+          "date_info": "2026-12-15"
+        },
+        {
+          "titre": "Moteurs : Pratt & Whitney ne freine plus les livraisons, selon Guillaume Faury",
+          "resume": "Le patron d'Airbus assure que le motoriste a tenu ses engagements révisés pour 2026 et s'attend à la même chose en 2027.",
+          "pourquoi": "Les moteurs dictent encore la montée en cadence de l'A320, et les avions immobilisés le resteraient jusque vers fin 2027.",
+          "importance": 5,
+          "rumeur": false,
+          "source_nom": "AeroTime",
+          "source_url": "https://www.aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets",
+          "autres_sources": [
+            {
+              "nom": "Air Data News",
+              "url": "https://www.airdatanews.com/airbus-says-engine-shortages-no-longer-threaten-delivery-targets/"
+            }
+          ],
+          "date_info": "2026-12-13"
+        },
+        {
+          "titre": "Satellites : la France presse Bruxelles d'autoriser la fusion Airbus, Thales et Leonardo",
+          "resume": "Le ministre Philippe Baptiste attend la décision de l'autorité européenne de la concurrence sur le projet Bromo.",
+          "pourquoi": "Sans ce feu vert, la société commune, prévue pour fin 2027 face aux rivaux américains et chinois, ne peut pas naître.",
+          "importance": 6,
+          "rumeur": false,
+          "source_nom": "Reuters (U.S. News)",
+          "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-15/france-urges-swift-eu-approval-of-bromo-satellite-project",
+          "autres_sources": [
+            {
+              "nom": "Euronext",
+              "url": "https://live.euronext.com/en/financial-news/france-urges-swift-eu-approval-bromo-satellite-project"
+            }
+          ],
+          "date_info": "2026-12-15"
+        },
+        {
+          "titre": "Le deuxième A350F d'essai a volé, certification visée en 2027",
+          "resume": "L'avion cargo MSN701 rejoint la campagne d'essais ; il doit surtout certifier la détection de fumée du pont principal.",
+          "pourquoi": "Deux appareils se partagent désormais les essais, dont 300 heures prévues pour le premier et environ 110 pour le second.",
+          "importance": 7,
+          "rumeur": false,
+          "source_nom": "Airbus",
+          "source_url": "https://www.airbus.com/en/newsroom/stories/2026-12-a350f-flight-test-campaign-steps-up-with-first-flight-of-second-aircraft",
+          "autres_sources": [
+            {
+              "nom": "Aerospace Testing International",
+              "url": "https://www.aerospacetestinginternational.com/news/second-a350f-test-aircraft-flies-as-certification-campaign-expands.html"
+            },
+            {
+              "nom": "Air Journal",
+              "url": "https://www.air-journal.fr/2026-12-16-a350f-le-second-prototype-msn701-decolle-et-airbus-accelere-vers-la-certification-easa-prevue-en-2027-5281488.html"
+            }
+          ],
+          "date_info": "2026-12-15"
+        },
+        {
+          "titre": "L'hélicoptère de combat Tigre Mark III entame ses essais en vol",
+          "resume": "Le premier des trois prototypes a commencé sa campagne le 3 décembre ; la France et l'Espagne ont commandé cette modernisation.",
+          "pourquoi": "Avionique tactile, liaisons de données et coopération avec des drones : la mise à niveau est surtout numérique.",
+          "importance": 8,
+          "rumeur": false,
+          "source_nom": "Airbus (communiqué)",
+          "source_url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-attack-helicopter-tiger-mark-iii-starts-flight-testing",
           "date_info": "2026-12-11"
         }
       ]
