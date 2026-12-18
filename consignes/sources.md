@@ -11,6 +11,7 @@ Format : **Nom** (domaine) : rubriques ; ce qu'elle apporte ; pourquoi elle est 
 - **Les Echos** (lesechos.fr) : toutes ; quotidien économique de référence, souvent premier sur EDF, Dassault Systèmes et Mistral AI ; groupe Les Echos-Le Parisien, rédaction signée, charte de déontologie ; 2026-12-14.
 - **L'Usine Nouvelle** (usinenouvelle.com) : toutes ; hebdomadaire de l'industrie depuis 1891 : nucléaire, logiciels industriels, IA en usine ; groupe Infopro Digital, articles signés ; 2026-12-14.
 - **Atlantico** (atlantico.fr) : `mistral`, `ia` ; tribunes et décryptages signés par des spécialistes ; analyses, pas faits bruts : citer le fait seulement s'il est énoncé, sinon le présenter comme une analyse ; 2026-12-14.
+- **OUTSCALE** (en.outscale.com, fr.outscale.com, blog.outscale.com) : `dassault` ; communiqués et blog de la marque cloud de Dassault Systèmes (éditeur : OUTSCALE SASU) ; source primaire pour ce qu'elle annonce d'elle-même, à recouper pour toute comparaison avec ses concurrents. La date figure en tête du communiqué (« Paris, December 14, 2026 ») ; la liste des communiqués peut avoir du retard sur la page d'accueil. Le blog est surtout promotionnel : ne citer que des annonces datées. 2026-12-18.
 
 ## À manier avec précaution
 
@@ -29,3 +30,4 @@ Sites à ne pas citer, même s'ils remontent dans les recherches. Format : **Nom
 Une ligne par revue hebdomadaire : date, sources ajoutées, déplacées ou écartées.
 
 - 2026-12-14 : création du registre ; Les Echos et L'Usine Nouvelle étendues à toutes les rubriques ; Atlantico ajouté.
+- 2026-12-18 : OUTSCALE ajouté comme source primaire de la rubrique `dassault`.
