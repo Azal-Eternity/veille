@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "titre": "Veille du vendredi 18 décembre 2026",
-  "generated_at": "2026-12-18T15:38:02.311Z",
+  "generated_at": "2026-12-18T15:41:48.360Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -113,10 +113,46 @@
           "date_info": "2026-12-15"
         },
         {
+          "titre": "OpenAI lance GPT-6.3 Astra, qui comprend directement le son et la vidéo",
+          "resume": "Le modèle arrive dans ChatGPT et Codex pour les abonnés payants, avec environ trois fois plus d'utilisation incluse qu'avec GPT-6.2.",
+          "pourquoi": "Les modèles précédents passaient par une transcription ou des images fixes ; le prix de l'API reste inchangé.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "MacRumors",
+          "source_url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+          "autres_sources": [
+            {
+              "nom": "VentureBeat",
+              "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+            },
+            {
+              "nom": "Fortune",
+              "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+            }
+          ],
+          "date_info": "2026-12-11"
+        },
+        {
+          "titre": "Google lance Gemini Live Duplex 1, qui voit, écoute et parle en même temps",
+          "resume": "Ce premier modèle « full-duplex » de Google est ouvert aux développeurs ; Gemini Live 1 arrive dans l'app Gemini.",
+          "pourquoi": "L'assistant peut suivre la caméra ou l'écran tout en parlant, au lieu d'attendre son tour.",
+          "importance": 5,
+          "rumeur": false,
+          "source_nom": "Google (sur X)",
+          "source_url": "https://x.com/Google/status/2133291707957416059",
+          "autres_sources": [
+            {
+              "nom": "TestingCatalog",
+              "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
           "titre": "Physical Intelligence lève plus de 1,5 milliard de dollars et dévoile son modèle π1",
           "resume": "La start-up de robotique Physical Intelligence lève plus de 1,5 milliard de dollars pour une valorisation de 20,6 milliards et lance π1.",
           "pourquoi": "Sa valorisation passe de 11,5 à 20,6 milliards de dollars en 2026 : les investisseurs misent fort sur l’IA des robots.",
-          "importance": 4,
+          "importance": 6,
           "rumeur": false,
           "source_nom": "Forbes",
           "source_url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
@@ -132,7 +168,7 @@
           "titre": "Google accepte de payer 1 milliard de dollars pour l'IA imposée aux enfants",
           "resume": "L'accord avec la FTC américaine porte sur la vie privée des mineurs ; écoles et parents pourront désactiver l'IA du moteur.",
           "pourquoi": "Google doit séparer l'IA de son moteur de recherche, ce qu'il disait jusque-là trop difficile à faire.",
-          "importance": 5,
+          "importance": 7,
           "rumeur": false,
           "source_nom": "The Record",
           "source_url": "https://therecord.media/google-ai-overview-ftc",
@@ -148,7 +184,7 @@
           "titre": "Quatre États américains attaquent en justice Anthropic, OpenAI et Meta",
           "resume": "Des procureurs d’États assignent plusieurs géants de l’IA, dont Anthropic, OpenAI et Meta, en invoquant des risques de sécurité.",
           "pourquoi": "Ces plaintes d’États ajoutent un risque judiciaire aux grands laboratoires d’IA, au-delà du débat réglementaire.",
-          "importance": 6,
+          "importance": 8,
           "rumeur": false,
           "source_nom": "CNBC",
           "source_url": "https://cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
@@ -159,42 +195,6 @@
             }
           ],
           "date_info": "2026-12-16"
-        },
-        {
-          "titre": "Anthropic négocierait un prêt de 17 milliards de dollars pour acheter des puces Nvidia",
-          "resume": "Selon Bloomberg, Goldman Sachs, Apollo et Blackstone discutent de ce financement ; l'accord n'est pas signé.",
-          "pourquoi": "Le calcul devient si coûteux que même les grands laboratoires l'achètent à crédit, avec Nvidia comme garant possible.",
-          "importance": 7,
-          "rumeur": true,
-          "source_nom": "The Star (Bloomberg)",
-          "source_url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports",
-          "autres_sources": [
-            {
-              "nom": "The Next Web",
-              "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
-            }
-          ],
-          "date_info": "2026-12-17"
-        },
-        {
-          "titre": "Anthropic offre jusqu'à 100 millions de dollars pour tester des hypothèses de biologie",
-          "resume": "Anthropic publie « Claude Conjectures », un catalogue d'hypothèses biologiques générées par Claude, avec des subventions pour les équipes qui les testent.",
-          "pourquoi": "Aucune de ces pistes n'a été revue par des pairs : les laboratoires financés diront si l'IA produit de vraies découvertes.",
-          "importance": 8,
-          "rumeur": false,
-          "source_nom": "Anthropic",
-          "source_url": "https://www.anthropic.com/conjectures",
-          "autres_sources": [
-            {
-              "nom": "Fortune",
-              "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
-            },
-            {
-              "nom": "SiliconANGLE",
-              "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
-            }
-          ],
-          "date_info": "2026-12-17"
         }
       ]
     },
@@ -319,24 +319,30 @@
           "date_info": "2026-12-18"
         },
         {
+          "titre": "L'action Dassault Systèmes rebondit ; Goldman Sachs relève son objectif à 25 €",
+          "resume": "La banque passe son objectif de 24 à 25 € et garde un avis neutre ; le titre remonte autour de 23 €.",
+          "pourquoi": "L'action s'éloigne de son plancher de 22,14 €, après une baisse de 5 % en deux séances la semaine précédente.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Zonebourse",
+          "source_url": "https://www.zonebourse.com/actualite-bourse/dassault-systemes-goldman-sachs-maintient-sa-recommandation-neutre-et-releve-son-objectif-de-cours-ce7850dfdc81f122",
+          "autres_sources": [
+            {
+              "nom": "Idéal Investisseur",
+              "url": "https://ideal-investisseur.fr/actions-b/laction-dassault-systemes-rebondit-et-seloigne-de-son-support-de-2214/31972.html"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
           "titre": "Dassault Systèmes Corée défend l'IA générative au service des ingénieurs",
           "resume": "Jung Woon-sung, PDG de Dassault Systèmes Korea, estime que la conception générative par IA renforcera la compétitivité industrielle.",
           "pourquoi": "Le groupe répond aux craintes des marchés : l'IA comme outil des ingénieurs, pas comme substitut à ses licences.",
-          "importance": 3,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "Seoul Economic Daily",
           "source_url": "https://en.sedaily.com/business/2026/12/14/ai-engineer-collaboration-will-lift-manufacturing",
           "date_info": "2026-12-14"
-        },
-        {
-          "titre": "L'action Dassault Systèmes cède 5 % en deux séances",
-          "resume": "Le titre recule de 5,06 % depuis le 9 décembre et abandonne 11,56 % sur un mois.",
-          "pourquoi": "La Bourse doute toujours du plan 2029 présenté le 17 novembre ; prochain test aux résultats du 3 février.",
-          "importance": 4,
-          "rumeur": false,
-          "source_nom": "Idéal Investisseur",
-          "source_url": "https://www.ideal-investisseur.fr/actions-b/laction-dassault-systemes-cede-5-en-deux-seances-et-frole-les-2214/31552.html",
-          "date_info": "2026-12-11"
         },
         {
           "titre": "L'IA va-t-elle tuer Dassault Systèmes ? La Bourse doute de son modèle",
