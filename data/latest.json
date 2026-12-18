@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "titre": "Veille du vendredi 18 décembre 2026",
-  "generated_at": "2026-12-18T15:51:16.580Z",
+  "generated_at": "2026-12-18T16:07:44.518Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -55,6 +55,26 @@
             }
           ],
           "date_info": "2026-12-11"
+        },
+        {
+          "titre": "Marcoule retenu pour le futur réacteur à neutrons rapides",
+          "resume": "Le site CEA de Marcoule, dans le Gard, accueillera le futur réacteur à neutrons rapides, avec un début de chantier visé en 2030.",
+          "pourquoi": "Quatre années d'études s'ouvrent pour un réacteur clé du recyclage des combustibles usés.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "Les Echos",
+          "source_url": "https://www.lesechos.fr/pme-regions/occitanie/nucleaire-le-site-du-cea-de-marcoule-accueillera-le-futur-reacteur-a-neutrons-rapides-2268122",
+          "autres_sources": [
+            {
+              "nom": "TV Sud Magazine",
+              "url": "https://tvsudmagazine.fr/2026/12/nucleaire-le-cea-marcoule-retenu-pour-accueillir-le-futur-reacteur-a-neutrons-rapides/"
+            },
+            {
+              "nom": "ICI",
+              "url": "https://www.ici.fr/occitanie/gard-30/chusclan/le-site-nucleaire-de-marcoule-choisi-pour-accueillir-le-futur-reacteur-a-neutrons-rapides-1765900"
+            }
+          ],
+          "date_info": "2026-12-17"
         }
       ]
     },
@@ -74,12 +94,12 @@
           "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
           "autres_sources": [
             {
-              "nom": "VentureBeat",
-              "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu"
+              "nom": "Blog du Modérateur",
+              "url": "https://www.blogdumoderateur.com/mistral-5-nano-flash-deux-modeles-open-weight/"
             },
             {
-              "nom": "The Next Web",
-              "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
+              "nom": "IT for Business",
+              "url": "https://www.itforbusiness.fr/mistral-5-nano-flash-modeles-ouverts-111323"
             }
           ],
           "date_info": "2026-12-17"
@@ -459,26 +479,10 @@
           "date_info": "2026-12-15"
         },
         {
-          "titre": "Moteurs : Pratt & Whitney ne freine plus les livraisons, selon Guillaume Faury",
-          "resume": "Le patron d'Airbus assure que le motoriste a tenu ses engagements révisés pour 2026 et s'attend à la même chose en 2027.",
-          "pourquoi": "Les moteurs dictent encore la montée en cadence de l'A320, et les avions immobilisés le resteraient jusque vers fin 2027.",
-          "importance": 6,
-          "rumeur": false,
-          "source_nom": "AeroTime",
-          "source_url": "https://www.aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets",
-          "autres_sources": [
-            {
-              "nom": "Air Data News",
-              "url": "https://www.airdatanews.com/airbus-says-engine-shortages-no-longer-threaten-delivery-targets/"
-            }
-          ],
-          "date_info": "2026-12-13"
-        },
-        {
           "titre": "Satellites : la France presse Bruxelles d'autoriser la fusion Airbus, Thales et Leonardo",
           "resume": "Le ministre Philippe Baptiste attend la décision de l'autorité européenne de la concurrence sur le projet Bromo.",
           "pourquoi": "Sans ce feu vert, la société commune, prévue pour fin 2027 face aux rivaux américains et chinois, ne peut pas naître.",
-          "importance": 7,
+          "importance": 6,
           "rumeur": false,
           "source_nom": "Reuters (U.S. News)",
           "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-15/france-urges-swift-eu-approval-of-bromo-satellite-project",
@@ -494,7 +498,7 @@
           "titre": "Le deuxième A350F d'essai a volé, certification visée en 2027",
           "resume": "L'avion cargo MSN701 rejoint la campagne d'essais ; il doit surtout certifier la détection de fumée du pont principal.",
           "pourquoi": "Deux appareils se partagent désormais les essais, dont 300 heures prévues pour le premier et environ 110 pour le second.",
-          "importance": 8,
+          "importance": 7,
           "rumeur": false,
           "source_nom": "Airbus",
           "source_url": "https://www.airbus.com/en/newsroom/stories/2026-12-a350f-flight-test-campaign-steps-up-with-first-flight-of-second-aircraft",
@@ -509,6 +513,26 @@
             }
           ],
           "date_info": "2026-12-15"
+        },
+        {
+          "titre": "Airbus confie à Zéphyr & Borée son futur roulier à voile",
+          "resume": "Airbus retient l'armateur lorientais pour concevoir et exploiter un navire roulier de 170 mètres, attendu en 2029.",
+          "pourquoi": "Ce quatrième roulier doit transporter des tronçons d'A220 et d'A320 vers Montoir-de-Bretagne.",
+          "importance": 8,
+          "rumeur": false,
+          "source_nom": "Les Echos",
+          "source_url": "https://www.lesechos.fr/pme-regions/bretagne/zephyr-boree-retenu-pour-piloter-le-futur-navire-roulier-dairbus-2268305",
+          "autres_sources": [
+            {
+              "nom": "Mer et Marine",
+              "url": "https://www.meretmarine.com/fr/construction-navale/airbus-zephyr-boree-decroche-le-contrat-pour-un-nouveau-roulier-a-propulsion-velique"
+            },
+            {
+              "nom": "Le Marin",
+              "url": "https://lemarin.ouest-france.fr/shipping/airbus-designe-la-societe-lorientaise-zephyr-boree-pour-piloter-son-projet-de-roulier-a-propulsion-hybride-velique-et-gnl-46e52c22-f7e0-11f1-b219-3f5f3696a494"
+            }
+          ],
+          "date_info": "2026-12-18"
         }
       ]
     }
