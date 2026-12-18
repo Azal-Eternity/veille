@@ -102,7 +102,11 @@ test.describe('avec données', () => {
     await expect(carte.getByRole('link', { name: /L’Usine Nouvelle|L'Usine Nouvelle/ })).toHaveAttribute('target', '_blank');
     await expect(page.locator('.carte').nth(1).locator('.aussi')).toHaveCount(0);
     await carte.locator('.aussi').scrollIntoViewIfNeeded();
+    const { erreurs = [] } = page as Page & { erreurs?: string[] };
+    expect(erreurs).toEqual([]);
     await carte.screenshot({ path: `captures/${info.project.name}-aussi.png` });
+    // Sous WebKit, la capture elle-même injecte un style que la politique de sécurité refuse.
+    erreurs.length = 0;
     await page.goto('#/archives');
     await page.getByRole('searchbox').fill('usine nouvelle');
     await expect(page.getByText('1 résultat')).toBeVisible();
