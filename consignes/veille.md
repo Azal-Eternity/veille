@@ -39,7 +39,7 @@ Sources à explorer en plus de la recherche générale, avec des requêtes `site
 
 Pour `dassault` et `mistral`, publier au moins **l'actu la plus pertinente des 7 derniers jours** dès qu'elle est sûre, plutôt que laisser la rubrique vide : un mouvement de Bourse marqué et daté, une analyse de fond d'un média reconnu, un communiqué ou une déclaration de dirigeant comptent. La date de publication peut venir du résultat de recherche, de l'adresse ou de la page elle-même (« Publié le … »).
 
-**Au moins cinq recherches par rubrique, à chaque édition, mises à jour comprises**, en français et en anglais, avec la date du jour ou de la veille dans la requête : une générale, une par grand acteur du moment, une sur un récapitulatif du jour pour repérer les sujets. Utiliser le mode « extended » dès qu'un résultat est maigre ou ancien. Couvrir le plus large possible : viser cinq actus distinctes par rubrique, jusqu'à `max_items_par_rubrique` ; s'il y en a moins de trois, faire au moins trois recherches de plus avant de conclure.
+**Au moins cinq recherches par rubrique, à chaque édition, mises à jour comprises**, en français et en anglais, avec la date du jour ou de la veille dans la requête : une générale, une par grand acteur du moment, une sur un récapitulatif du jour pour repérer les sujets. **Au moins deux de ces cinq recherches en mode « extended »** (dont la générale et le récapitulatif du jour) : le mode « standard » renvoie surtout des pages anciennes et ne suffit jamais pour dire qu'il n'y a rien. Couvrir le plus large possible : viser cinq actus distinctes par rubrique, jusqu'à `max_items_par_rubrique` ; s'il y en a moins de trois, faire au moins trois recherches de plus avant de conclure.
 
 ## 3. Vérification
 
@@ -58,7 +58,13 @@ Mise à jour : une rubrique active **absente** de l'édition précédente (rubri
 
 Première édition du jour : jamais « rien de neuf ». Elle ne renonce que si aucune actu sûre n'existe sur les 72 dernières heures, toutes rubriques confondues.
 
-Avant de conclure « rien de neuf » : si une rubrique compte moins de trois actus, avoir suivi au moins trois pistes précises pour elle (un sujet nommé par recherche, pas seulement « actualité du 17 décembre »), et les citer dans la réponse finale avec la raison de leur rejet.
+**Contrôle obligatoire avant de conclure « rien de neuf »**, même si chaque rubrique compte déjà trois actus. Vérifier rubrique par rubrique, et faire ce qui manque avant de continuer :
+
+1. cinq recherches au moins, dont deux en mode « extended » (plus les deux sur OUTSCALE) ;
+2. les sujets repérés dans les récapitulatifs et absents de l'édition ont chacun eu leur recherche précise, en « extended », pour trouver l'article d'origine et une seconde source ; trois pistes au moins pour une rubrique de moins de trois actus ;
+3. une actu sûre parue ces 72 dernières heures et **absente de l'édition précédente est une nouveauté**, même si elle date d'avant cette édition : le lecteur ne l'a pas vue. Il n'est pas nécessaire qu'elle soit parue depuis la dernière revue.
+
+La réponse finale donne alors, pour chaque rubrique, le nombre de recherches (dont « extended ») et les pistes écartées avec leur raison.
 
 Mise à jour sans nouveauté sûre et notable, ou première édition sans aucune actu sûre : ne pas publier de veille, mais noter la revue avec `node scripts/publier.mjs --rien-de-neuf --pousser`. L'app affiche ainsi l'heure de la revue et « rien de neuf ».
 
