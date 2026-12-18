@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "rubriques_actives": ["epr2", "ia", "tech", "dassault", "mistral", "airbus"],
+  "rubriques_actives": ["epr2", "ia", "tech", "dassault", "airbus"],
   "mots_cles_prioritaires": ["Penly", "Mistral"],
   "sources_exclues": [],
   "max_items_par_rubrique": 8,
-  "updated_at": "2026-12-14T10:31:34Z"
+  "updated_at": "2026-12-18T15:36:14.854Z"
 }
