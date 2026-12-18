@@ -1,6 +1,6 @@
 # Veille
 
-Application web installable (PWA) qui affiche chaque matin une veille d'actualités : EPR2, IA et tech grand public.
+Application web installable (PWA) qui affiche chaque matin une veille d'actualités : EPR2, IA, tech grand public, Dassault Systèmes, Mistral AI et Airbus.
 Une tâche Claude planifiée écrit la veille en JSON dans ce dépôt ; l'app la lit. **Coût : 0 €**, sans serveur ni service tiers.
 
 ## Mise en ligne, pas à pas
@@ -86,7 +86,7 @@ La tâche planifiée écrit dans `data/` et lit `config/config.json`. Le build c
 }
 ```
 
-- `id` : `epr2`, `ia`, `tech`, `dassault` (Dassault Systèmes) ou `mistral` (Mistral AI). Une autre rubrique s'affiche aussi, avec un pictogramme neutre.
+- `id` : `epr2`, `ia`, `tech`, `dassault` (Dassault Systèmes), `mistral` (Mistral AI) ou `airbus` (Airbus). Une autre rubrique s'affiche aussi, avec un pictogramme neutre.
 - `importance` : **1 = la plus importante**. Les actus sont triées dans cet ordre ; la première est mise en avant.
 - `source_url` : en `http(s)`, et **unique par actu** : c'est la clé des favoris.
 - `autres_sources` (facultatif, quatre au plus) : les autres médias qui rapportent le même fait. Une info n'apparaît qu'une fois ; l'app affiche « Aussi chez … » avec un lien par média. Aucun lien ne sert deux fois.
@@ -100,7 +100,7 @@ La tâche planifiée écrit dans `data/` et lit `config/config.json`. Le build c
 ```json
 {
   "schema_version": 1,
-  "rubriques_actives": ["epr2", "ia", "tech", "dassault", "mistral"],
+  "rubriques_actives": ["epr2", "ia", "tech", "dassault", "mistral", "airbus"],
   "mots_cles_prioritaires": ["Penly", "Mistral"],
   "sources_exclues": ["exemple.com"],
   "max_items_par_rubrique": 5,

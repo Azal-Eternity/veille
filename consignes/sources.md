@@ -12,18 +12,30 @@ Format : **Nom** (domaine) : rubriques ; ce qu'elle apporte ; pourquoi elle est 
 - **L'Usine Nouvelle** (usinenouvelle.com) : toutes ; hebdomadaire de l'industrie depuis 1891 : nucléaire, logiciels industriels, IA en usine ; groupe Infopro Digital, articles signés ; 2026-12-14.
 - **Atlantico** (atlantico.fr) : `mistral`, `ia` ; tribunes et décryptages signés par des spécialistes ; analyses, pas faits bruts : citer le fait seulement s'il est énoncé, sinon le présenter comme une analyse ; 2026-12-14.
 - **OUTSCALE** (en.outscale.com, fr.outscale.com, blog.outscale.com) : `dassault` ; communiqués et blog de la marque cloud de Dassault Systèmes (éditeur : OUTSCALE SASU) ; source primaire pour ce qu'elle annonce d'elle-même, à recouper pour toute comparaison avec ses concurrents. La date figure en tête du communiqué (« Paris, December 14, 2026 ») ; la liste des communiqués peut avoir du retard sur la page d'accueil. Le blog est surtout promotionnel : ne citer que des annonces datées. 2026-12-18.
+- **Airbus** (airbus.com, aircraft.airbus.com) : `airbus` ; communiqués, « stories » et bilan mensuel des commandes et livraisons ; source primaire pour ce que le groupe annonce de lui-même. L'index de recherche a souvent du retard sur la salle de presse : chercher le titre exact d'une annonce repérée ailleurs. 2026-12-18.
+- **Le Journal de l'Aviation** (journal-aviation.com) : `airbus` ; presse professionnelle fondée en 2011 (production, livraisons, fournisseurs) ; filiale du groupe Aerocontact, directeur de la publication nommé, articles datés ; 2026-12-18.
+- **Air & Cosmos** (air-cosmos.com) : `airbus` ; magazine spécialisé aéronautique, espace et défense, entretiens de dirigeants ; équipe et rédacteur en chef identifiés ; 2026-12-18.
+- **La Tribune** (latribune.fr) : `airbus`, `epr2`, `dassault` ; presse économique, entretiens avec les dirigeants d'Airbus ; propriété du groupe CMA CGM depuis 2023 (prudence sur le transport et la logistique) ; refuse l'outil de recherche : se lit par les reprises. 2026-12-18.
+- **FlightGlobal** (flightglobal.com) : `airbus` ; référence internationale (programmes, flottes, essais) ; groupe DVV Media ; 2026-12-18.
+- **Aviation Week** (aviationweek.com) : `airbus` ; référence internationale sur les programmes et la production ; groupe Informa, rédaction publiée ; 2026-12-18.
+- **Leeham News and Analysis** (leehamnews.com) : `airbus` ; analyses signées sur Airbus, Boeing et leurs fournisseurs ; groupe AIN Media depuis 2025, rédacteur en chef nommé ; distinguer analyse et fait. 2026-12-18.
+- **Aerospace Testing International** (aerospacetestinginternational.com) : `airbus` ; essais, certification et numérique en aéronautique ; Mark Allen Group, équipe publiée ; 2026-12-18.
+- **CIMdata** (cimdata.com) : `airbus`, `dassault` ; cabinet de conseil et de recherche spécialisé dans le PLM, groupe de travail PLM de l'aéronautique et de la défense ; y lire les annonces, qui reprennent parfois des communiqués d'éditeurs : citer alors l'éditeur. 2026-12-18.
+- **DEVELOP3D** (develop3d.com) : `airbus`, `dassault` ; magazine de la conception et de l'ingénierie numériques ; X3DMedia, Londres ; 2026-12-18.
 
 ## À manier avec précaution
 
 - **L'Informé** (linforme.com) : `dassault`, `mistral`, `epr2` ; média d'enquête économique lancé en 2022, signé, sans publicité, sur abonnement, société des journalistes au capital (34 %). Ses révélations (départs de dirigeants, conflits internes) sont souvent exclusives et payantes : une révélation qu'aucune autre source ni l'entreprise ne confirme porte `"rumeur": true` et le résumé dit « selon L'Informé ». 2026-12-14.
 - **La Lettre** (lalettre.fr, ex-La Lettre A, Indigo Publications, depuis 1978) : `epr2`, `dassault`, `mistral` ; lettre confidentielle sur les coulisses du pouvoir et des affaires (nominations, départs, tensions internes), indépendante et payante ; le site est fermé aux robots, ses informations se lisent dans les résultats de recherche et sur son compte X (@lalettre_fr). Même règle que L'Informé, avec « selon La Lettre ». 2026-12-14.
 - **L'Essentiel de l'Éco** (lessentieldeleco.fr) : `dassault` ; articles signés qui citent leurs sources, mais éditeur peu documenté (adresses et mentions légales incohérentes) : bon pour une analyse de fond, chiffres à recouper avec une autre source. 2026-12-14.
+- **Air Journal** (air-journal.fr) : `airbus` ; très réactif et daté, déclare ne pas publier de texte produit par IA, mais erreur de chiffre relevée le 2026-12-16 (« 34 m² » pour l'extension de l'usine de Kinston, contre 365 000 pieds carrés ailleurs) : recouper tout chiffre. 2026-12-18.
 
 ## Écartées
 
 Sites à ne pas citer, même s'ils remontent dans les recherches. Format : **Nom** (domaine) : raison ; date.
 
 - Agrégateurs et récapitulatifs automatiques (pages « AI news today », « Product Hunt digest », listes générées) : servent à repérer un sujet, jamais à le citer. 2026-12-14.
+- **Digital Engineering 24/7** (digitalengineering247.com) : a cessé de paraître le 1er juillet 2026, le site n'est plus qu'une archive : aucune actualité à en attendre. 2026-12-18.
 
 ## Journal des revues
 
@@ -31,3 +43,4 @@ Une ligne par revue hebdomadaire : date, sources ajoutées, déplacées ou écar
 
 - 2026-12-14 : création du registre ; Les Echos et L'Usine Nouvelle étendues à toutes les rubriques ; Atlantico ajouté.
 - 2026-12-18 : OUTSCALE ajouté comme source primaire de la rubrique `dassault`.
+- 2026-12-18 : nouvelle rubrique `airbus` ; dix sources validées (Airbus, presse aéronautique, La Tribune, spécialistes du PLM), Air Journal en précaution, Digital Engineering écarté. À vérifier lors d'une prochaine revue, faute d'éditeur confirmé : Aerobuzz, AeroTime, ENGINEERING.com, PLM & ERP News.

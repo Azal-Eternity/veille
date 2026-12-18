@@ -117,7 +117,7 @@ export default defineConfig({
         id: base,
         name: 'Veille',
         short_name: 'Veille',
-        description: 'Ma veille d’actualités du matin : EPR2, IA et tech.',
+        description: 'Ma veille d’actualités du matin : EPR2, IA, tech, Dassault Systèmes, Mistral AI et Airbus.',
         lang: 'fr',
         dir: 'ltr',
         start_url: base,

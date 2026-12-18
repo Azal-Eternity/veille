@@ -38,7 +38,14 @@ function normaliserSources(v: unknown, principale: string): Source[] {
   return sources.slice(0, 4);
 }
 
-const NOMS: Record<string, string> = { epr2: 'EPR2', ia: 'IA', tech: 'Tech', dassault: 'Dassault Systèmes', mistral: 'Mistral AI' };
+const NOMS: Record<string, string> = {
+  epr2: 'EPR2',
+  ia: 'IA',
+  tech: 'Tech',
+  dassault: 'Dassault Systèmes',
+  mistral: 'Mistral AI',
+  airbus: 'Airbus',
+};
 
 function normaliserItem(brut: unknown): Item | null {
   if (!estObjet(brut)) return null;

@@ -20,6 +20,7 @@ const RUBRIQUES = {
   tech: ['📱', 'Tech'],
   dassault: ['🧊', 'Dassault Systèmes'],
   mistral: ['🌬️', 'Mistral AI'],
+  airbus: ['✈️', 'Airbus'],
 };
 const lire = (f) => JSON.parse(readFileSync(f, 'utf8'));
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8' }).trim();

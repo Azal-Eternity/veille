@@ -12,7 +12,7 @@ But : élargir les sources de la veille pour couvrir un maximum d'informations s
 Pour chaque rubrique active, au moins quatre recherches (français et anglais, mode « extended » si le résultat est maigre) :
 
 - qui a sorti en premier les faits de la semaine (« scoop », « révèle », « selon nos informations ») ;
-- les médias spécialisés du domaine (ex. nucléaire : WNN, Nucnet, Montel ; logiciels industriels : ENGINEERING.com, Digital Engineering, CIMdata ; IA : newsletters et médias techniques signés) ;
+- les médias spécialisés du domaine (ex. nucléaire : WNN, Nucnet, Montel ; logiciels industriels et PLM : ENGINEERING.com, CIMdata, DEVELOP3D ; aéronautique : Le Journal de l'Aviation, FlightGlobal, Leeham News ; IA : newsletters et médias techniques signés) ;
 - la presse régionale et internationale qui couvre les sites, les filiales et les marchés de la rubrique ;
 - les sources primaires encore absentes (communiqués, salles de presse, régulateurs, registres publics).
 

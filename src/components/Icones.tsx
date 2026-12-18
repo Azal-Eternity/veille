@@ -112,12 +112,20 @@ export const Vent = (p: Props): JSX.Element => (
   </Trait>
 );
 
+/** Airbus : un avion vu de dessus. */
+export const Avion = (p: Props): JSX.Element => (
+  <Trait {...p}>
+    <path d="M12 2.75c-.9 0-1.5 1.1-1.5 2.5V9.5L3.25 14v1.75l7.25-2V18l-2.25 1.75V21L12 20l3.75 1v-1.25L13.5 18v-4.25l7.25 2V14L13.5 9.5V5.25c0-1.4-.6-2.5-1.5-2.5Z" />
+  </Trait>
+);
+
 export function IconeRubrique({ id, taille = 24 }: { id: string; taille?: number }): JSX.Element {
   if (id === 'epr2') return <Atome taille={taille} />;
   if (id === 'ia') return <Puce taille={taille} />;
   if (id === 'tech') return <Telephone taille={taille} />;
   if (id === 'dassault') return <Cube taille={taille} />;
   if (id === 'mistral') return <Vent taille={taille} />;
+  if (id === 'airbus') return <Avion taille={taille} />;
   return <Lignes taille={taille} />;
 }
 
