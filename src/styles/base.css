@@ -1,48 +1,66 @@
 @font-face {
-  font-family: 'Fraunces';
-  src: url('../fonts/fraunces.woff2') format('woff2');
-  font-weight: 100 900;
+  font-family: 'Cormorant Garamond';
+  src: url('../fonts/cormorant.woff2') format('woff2');
+  font-weight: 400 600;
   font-display: swap;
 }
 @font-face {
-  font-family: 'Inter';
-  src: url('../fonts/inter.woff2') format('woff2');
-  font-weight: 100 900;
+  font-family: 'Cormorant Garamond';
+  src: url('../fonts/cormorant-italique.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Jost';
+  src: url('../fonts/jost.woff2') format('woff2');
+  font-weight: 300 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Italiana';
+  src: url('../fonts/italiana.woff2') format('woff2');
   font-display: swap;
 }
 
+/* Charte AZAL ETERNITY : thème Crème en clair, thème Forêt en sombre. L'or est la seule couleur vive. */
 :root {
   color-scheme: light dark;
 
-  --fond: light-dark(#f7f5f0, #0e0e0e);
-  --surface: light-dark(#fffefb, #171717);
-  --texte: light-dark(#111111, #f2f0eb);
-  --second: light-dark(#6b6b6b, #a39f97);
-  --trait: light-dark(#e6e2d9, #2a2825);
-  --or: light-dark(#b08d57, #c9a66b);
-  /* L'or du brief n'atteint que 2,9:1 sur ivoire : le texte prend sa nuance foncée (5,3:1). */
-  --or-texte: light-dark(#7f6130, #c9a66b);
-  --verre: light-dark(rgb(247 245 240 / 0.88), rgb(14 14 14 / 0.85));
-  --ombre: light-dark(rgb(60 46 20 / 0.05), transparent);
-  --lueur: light-dark(#f1ede4, #232323);
+  --reliure: #1f3830;
+  --fond: light-dark(#fbf9f4, #152722);
+  --fond-2: light-dark(#f3eee1, #1f3830);
+  --texte: light-dark(#0a0a0a, #eae0c8);
+  --second: light-dark(#5c5c54, #a8b0a9);
+  --trait: light-dark(rgb(10 10 10 / 0.12), rgb(234 224 200 / 0.15));
+  --or: #b8a369;
+  /* L'or de la charte n'atteint que 2,4:1 sur crème : le texte prend une nuance foncée (5,3:1). */
+  --or-texte: light-dark(#776633, #b8a369);
+  --or-doux: light-dark(#776633, #c9b888);
+  --filet: rgb(184 163 105 / 0.55);
+  --sur-or: #152722;
+  --ombre: rgb(10 10 10 / 0.35);
 
-  --serif: 'Fraunces', 'Iowan Old Style', Georgia, serif;
-  --sans: 'Inter', system-ui, sans-serif;
+  --serif: 'Cormorant Garamond', 'Iowan Old Style', 'Times New Roman', serif;
+  --sans: 'Jost', 'Futura', system-ui, sans-serif;
 
-  /* Échelle modulaire 1,25 ; --echelle est le réglage « taille du texte ». */
+  /* --echelle est le réglage « taille du texte ». */
   --echelle: 1;
-  --t-xs: calc(0.8rem * var(--echelle));
-  --t-m: calc(1rem * var(--echelle));
-  --t-l: calc(1.25rem * var(--echelle));
-  --t-xl: calc(1.5625rem * var(--echelle));
-  --t-2xl: calc(1.953rem * var(--echelle));
-  --t-date: min(calc(3.052rem * var(--echelle)), 12vw);
+  --t-xs: calc(0.875rem * var(--echelle));
+  --t-m: calc(1.0625rem * var(--echelle));
+  --t-l: calc(1.5rem * var(--echelle));
+  --t-xl: calc(1.9375rem * var(--echelle));
+  --t-2xl: calc(2.5rem * var(--echelle));
+  --t-date: min(calc(4rem * var(--echelle)), 16.5vw);
+  /* Petites capitales espacées : navigation, boutons, sources. */
+  --capitales: 400 calc(0.78rem * var(--echelle)) / 1.4 var(--sans);
 
-  --courbe: cubic-bezier(0.2, 0.8, 0.2, 1);
-  --marge: 20px;
+  --courbe: cubic-bezier(0.16, 1, 0.3, 1);
+  --marge: 24px;
   --haut: env(safe-area-inset-top, 0px);
   --bas: env(safe-area-inset-bottom, 0px);
-  --h-onglets: 56px;
+  --h-onglets: 60px;
+  --h-sommaire: 52px;
 }
 :root[data-theme='clair'] {
   color-scheme: light;
@@ -71,7 +89,7 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   overscroll-behavior-y: none;
-  scrollbar-color: var(--trait) transparent;
+  scrollbar-color: var(--or) transparent;
 }
 /* Sur iPhone et iPad, 1rem suit la taille de texte choisie dans les réglages iOS. */
 @supports (font: -apple-system-body) {
@@ -86,8 +104,7 @@ body {
   min-height: 100dvh;
   background: var(--fond);
   color: var(--texte);
-  font: 400 var(--t-m) / 1.5 var(--sans);
-  font-optical-sizing: auto;
+  font: 400 var(--t-m) / 1.55 var(--sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   -webkit-tap-highlight-color: transparent;
@@ -100,7 +117,9 @@ h1,
 h2,
 h3 {
   font-family: var(--serif);
-  font-weight: 400;
+  font-weight: 500;
+  /* Les chiffres elzéviriens feraient lire « EPR₂ ». */
+  font-variant-numeric: lining-nums;
   text-wrap: balance;
 }
 p {
@@ -116,6 +135,7 @@ button {
   background: none;
   color: inherit;
   font: inherit;
+  letter-spacing: inherit;
   text-align: inherit;
   cursor: pointer;
 }
@@ -128,12 +148,12 @@ svg {
   flex: none;
 }
 ::selection {
-  background: color-mix(in srgb, var(--or) 32%, transparent);
+  background: var(--or);
+  color: var(--sur-or);
 }
 :focus-visible {
-  outline: 2px solid var(--or-texte);
-  outline-offset: 3px;
-  border-radius: 6px;
+  outline: 1px solid var(--or-texte);
+  outline-offset: 4px;
 }
 
 .invisible {
@@ -146,10 +166,11 @@ svg {
 }
 
 .ecran {
+  position: relative;
   max-width: 680px;
   margin-inline: auto;
-  padding: calc(var(--haut) + 28px) max(var(--marge), env(safe-area-inset-right, 0px))
-    calc(var(--bas) + var(--h-onglets) + 40px) max(var(--marge), env(safe-area-inset-left, 0px));
+  padding: 0 max(var(--marge), env(safe-area-inset-right, 0px)) calc(var(--bas) + var(--h-onglets) + 56px)
+    max(var(--marge), env(safe-area-inset-left, 0px));
 }
 .ecran[data-phase] {
   transform: translateY(var(--tirage));
@@ -162,34 +183,123 @@ svg {
   transform: none;
 }
 
-/* black-translucent impose une heure blanche en haut de l'iPhone : elle reste lisible en clair. */
+/*
+ * La reliure : tout ce qui encadre la page (couverture, sommaire, barres, messages) garde
+ * le vert forêt et ses encres dans les deux thèmes.
+ */
+.couverture,
+.sommaire,
+.barre,
+.onglets,
+.toast,
+.banniere {
+  color-scheme: dark;
+  color: var(--texte);
+}
+/* Fond et filet débordent jusqu'aux bords de la fenêtre, sans créer de défilement. */
+.couverture,
+.sommaire {
+  position: relative;
+  isolation: isolate;
+}
+.couverture::before,
+.sommaire::before,
+.couverture::after,
+.sommaire::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--reliure);
+  box-shadow: 0 0 0 100vmax var(--reliure);
+  clip-path: inset(0 -100vmax);
+}
+/* Rien à voir au-dessus de la couverture quand on tire l'écran vers le bas. */
+.couverture::before {
+  clip-path: inset(-100vmax -100vmax 0);
+}
+/* Un pixel de recouvrement : pas de jour entre la couverture et le sommaire. */
+.couverture + .sommaire::before {
+  top: -1px;
+}
+.couverture::after,
+.sommaire::after {
+  inset: auto 0 0;
+  z-index: 1;
+  height: 1px;
+  background: var(--or);
+  box-shadow: 0 0 0 100vmax var(--or);
+  animation: filet 1.4s 150ms var(--courbe) both;
+}
+.couverture:has(+ .sommaire)::after {
+  content: none;
+}
+@keyframes filet {
+  from {
+    clip-path: inset(0 100vmax 0 -100vmax);
+  }
+}
+
+.couverture {
+  padding: calc(var(--haut) + 12px) 0 36px;
+}
+.enseigne {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  color: var(--or);
+}
+.enseigne__nom {
+  font: 400 1.25rem / 1 'Italiana', var(--serif);
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+}
+.grand-titre {
+  margin-top: 28px;
+  font-size: var(--t-date);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  text-wrap: wrap;
+}
+.grand-titre > * {
+  display: block;
+}
+.grand-titre em {
+  color: var(--or-doux);
+}
+.grand-titre--phrase {
+  font-size: var(--t-2xl);
+  line-height: 1.1;
+}
+
+/* black-translucent impose une heure blanche en haut de l'iPhone. */
 .bandeau-statut {
   position: fixed;
   inset: 0 0 auto;
   z-index: 30;
   height: var(--haut);
-  background: #0e0e0e;
+  background: var(--reliure);
 }
 
 .barre {
   position: fixed;
-  inset: var(--haut) 0 auto;
+  inset: 0 0 auto;
   z-index: 20;
   display: grid;
   place-items: end center;
-  height: 48px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--trait);
-  background: var(--verre);
-  -webkit-backdrop-filter: blur(20px) saturate(1.6);
-  backdrop-filter: blur(20px) saturate(1.6);
-  font: 500 var(--t-m) / 1.5 var(--serif);
+  height: calc(var(--haut) + 48px);
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--or);
+  background: var(--reliure);
+  font: 500 calc(1.25rem * var(--echelle)) / 1.3 var(--serif);
   translate: 0 -101%;
   visibility: hidden;
   pointer-events: none;
   transition:
-    translate 260ms var(--courbe),
-    visibility 260ms;
+    translate 400ms var(--courbe),
+    visibility 400ms;
 }
 .barre[data-visible='true'] {
   translate: none;
@@ -204,61 +314,71 @@ svg {
   justify-content: center;
   padding: 0 max(8px, env(safe-area-inset-right, 0px)) var(--bas) max(8px, env(safe-area-inset-left, 0px));
   border-top: 1px solid var(--trait);
-  background: var(--verre);
-  -webkit-backdrop-filter: blur(20px) saturate(1.6);
-  backdrop-filter: blur(20px) saturate(1.6);
+  background: var(--reliure);
 }
 .onglet {
+  position: relative;
   display: flex;
   flex: 1;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 3px;
+  gap: 4px;
   max-width: 150px;
   min-height: var(--h-onglets);
   color: var(--second);
-  font-size: 0.6875rem;
-  font-weight: 500;
+  font-size: 0.75rem;
   line-height: 1.2;
-  transition:
-    color 200ms var(--courbe),
-    transform 200ms var(--courbe);
+  letter-spacing: 0.04em;
+  transition: color 400ms var(--courbe);
+}
+.onglet::before {
+  content: '';
+  position: absolute;
+  inset: -1px 50% auto;
+  height: 1px;
+  background: var(--or);
+  transition: inset 400ms var(--courbe);
+}
+.onglet[aria-current]::before {
+  inset-inline: 26%;
 }
 .onglet[aria-current] {
-  color: var(--or-texte);
+  color: var(--or);
 }
 .onglet:active {
-  transform: scale(0.94);
+  color: var(--texte);
 }
 .onglet:focus-visible {
-  outline-offset: -4px;
-  border-radius: 14px;
+  outline-offset: -5px;
 }
 
 .bouton {
-  min-height: 48px;
-  padding: 0 24px;
-  border-radius: 999px;
-  background: var(--texte);
-  color: var(--fond);
-  font-weight: 500;
-  transition: transform 200ms var(--courbe);
+  min-height: 52px;
+  padding: 0 32px;
+  background: var(--or);
+  color: var(--sur-or);
+  font: var(--capitales);
+  letter-spacing: 0.16em;
+  text-align: center;
+  text-transform: uppercase;
+  transition: background 400ms var(--courbe);
 }
 .bouton:active {
-  transform: scale(0.98);
+  background: #c9b888;
+}
+.bouton:focus-visible {
+  outline-color: var(--texte);
 }
 .bouton:disabled {
-  background: var(--trait);
+  border: 1px solid var(--trait);
+  background: none;
   color: var(--second);
   cursor: default;
-  transform: none;
 }
 .bouton--large {
   width: 100%;
-  min-height: 52px;
-  margin-top: 24px;
-  text-align: center;
+  margin-top: 40px;
 }
 
 @media (hover: hover) {
@@ -266,18 +386,13 @@ svg {
     color: var(--texte);
   }
   .onglet[aria-current]:hover {
-    color: var(--or-texte);
+    color: var(--or);
+  }
+  .bouton:not(:disabled):hover {
+    background: #c9b888;
   }
 }
 
-@media (prefers-reduced-transparency: reduce) {
-  .barre,
-  .onglets {
-    background: var(--fond);
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
-  }
-}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

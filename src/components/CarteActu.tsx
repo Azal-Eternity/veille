@@ -2,7 +2,7 @@ import { Fragment, type JSX } from 'preact';
 import { useId, useState } from 'preact/hooks';
 import { dateCourte } from '../lib/dates';
 import type { Item } from '../lib/types';
-import { Chevron, Partage, Signet, Sortie } from './Icones';
+import { Partage, Plus, Signet, Sortie } from './Icones';
 
 interface Props {
   item: Item;
@@ -45,7 +45,7 @@ export function CarteActu({ item, une, rang, favori, onFavori }: Props): JSX.Ele
             onClick={() => setOuvert(!ouvert)}
           >
             Pourquoi ça compte
-            <Chevron taille={18} />
+            <Plus taille={18} />
           </button>
           <div class="pourquoi__volet" id={id} data-ouvert={ouvert} inert={!ouvert}>
             <p>{item.pourquoi}</p>

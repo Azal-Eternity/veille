@@ -1,7 +1,7 @@
 import type { JSX } from 'preact';
 import { CarteActu } from '../components/CarteActu';
+import { Couverture } from '../components/Couverture';
 import { Signet } from '../components/Icones';
-import { TitreRepliable } from '../components/TitreRepliable';
 import type { Favoris as DonneesFavoris } from '../lib/useFavoris';
 
 interface Props {
@@ -12,7 +12,7 @@ interface Props {
 export function Favoris({ favoris, notifier }: Props): JSX.Element {
   return (
     <main class="ecran">
-      <TitreRepliable court="Favoris">Favoris</TitreRepliable>
+      <Couverture titre="Favoris" court="Favoris" />
       {favoris.favoris.length === 0 ? (
         <div class="rien">
           <Signet taille={32} />

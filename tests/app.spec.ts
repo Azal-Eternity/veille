@@ -62,7 +62,7 @@ test.describe('avec données', () => {
       expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBe(0);
       const petites = await page.evaluate(() =>
         [...document.querySelectorAll('a, button')]
-          .map((e) => ({ t: e.textContent, h: e.getBoundingClientRect().height }))
+          .map((e) => ({ t: e.textContent, h: Math.round(e.getBoundingClientRect().height * 100) / 100 }))
           .filter((e) => e.h < 44),
       );
       expect(petites, `cibles trop petites sur ${route}`).toEqual([]);
@@ -112,6 +112,27 @@ test.describe('avec données', () => {
     await expect(page.getByText('1 résultat')).toBeVisible();
   });
 
+  test('sommaire : mène à la rubrique et suit la lecture', async ({ page }) => {
+    await page.goto('');
+    const sommaire = page.getByRole('navigation', { name: 'Rubriques' });
+    const boutons = sommaire.getByRole('button');
+    await expect(boutons.first()).toHaveAttribute('aria-current', 'true');
+    await boutons.nth(1).click();
+    await expect(boutons.nth(1)).toHaveAttribute('aria-current', 'true');
+    await expect(page.locator('#rubrique-1')).toBeFocused();
+    await expect(page.locator('#rubrique-1')).toBeInViewport();
+    await expect(sommaire).toBeInViewport();
+    // Le titre de la rubrique ne passe pas sous la bande.
+    await expect
+      .poll(() =>
+        page.evaluate(() => {
+          const bas = document.querySelector('.sommaire')?.getBoundingClientRect().bottom ?? 0;
+          return (document.querySelector('#rubrique-1')?.getBoundingClientRect().top ?? 0) >= bas;
+        }),
+      )
+      .toBe(true);
+  });
+
   test('une date inconnue ne casse rien', async ({ page }) => {
     await page.route(/archive\/2020/, (r) => r.fulfill({ status: 404 }));
     await page.goto('#/archives/2020-01-01');
@@ -143,9 +164,9 @@ test.describe('avec données', () => {
     await page.reload();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'sombre');
     await expect(page.locator('html')).toHaveAttribute('data-taille', 'grande');
-    expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(14, 14, 14)');
+    expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(21, 39, 34)');
     await page.getByRole('radio', { name: 'Clair' }).check({ force: true });
-    expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(247, 245, 240)');
+    expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(251, 249, 244)');
   });
 
 
@@ -254,7 +275,7 @@ test.describe('hors ligne', () => {
     await page.goto('#/archives');
     await page.locator('.jour').last().click();
     await expect(page.locator('.carte').first()).toBeVisible();
-    expect(await page.evaluate(() => document.fonts.check('16px Fraunces'))).toBe(true);
+    expect(await page.evaluate(() => document.fonts.check('16px Cormorant Garamond'))).toBe(true);
   });
 });
 

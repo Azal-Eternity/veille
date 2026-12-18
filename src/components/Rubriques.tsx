@@ -4,6 +4,17 @@ import type { Veille } from '../lib/types';
 import { CarteActu } from './CarteActu';
 import { IconeRubrique } from './Icones';
 
+/** L'info du jour, citée sur la couverture. */
+export function Retenir({ texte }: { texte: string }): JSX.Element | null {
+  if (!texte) return null;
+  return (
+    <section class="retenir" aria-labelledby="retenir">
+      <h2 id="retenir">À retenir</h2>
+      <p>{texte}</p>
+    </section>
+  );
+}
+
 interface Props {
   veille: Veille;
   favoris: Favoris;
@@ -11,22 +22,16 @@ interface Props {
   siVide: string;
 }
 
-/** « À retenir » puis les rubriques : partagé par l'accueil et les archives. */
+/** Les rubriques et leurs actus : partagé par l'accueil et les archives. */
 export function Rubriques({ veille, favoris, siVide }: Props): JSX.Element {
   let rang = 0;
   return (
     <>
-      {veille.a_retenir && (
-        <section class="retenir" aria-labelledby="retenir">
-          <h2 id="retenir">À retenir</h2>
-          <p>{veille.a_retenir}</p>
-        </section>
-      )}
       {veille.rubriques.map((r, i) => (
-        <section class="rubrique" key={r.id || i} aria-labelledby={`rubrique-${i}`}>
-          <h2 class="rubrique__titre" id={`rubrique-${i}`}>
-            <IconeRubrique id={r.id} taille={24} />
+        <section class="rubrique" key={r.id || i} data-rang={i} aria-labelledby={`rubrique-${i}`}>
+          <h2 class="rubrique__titre" id={`rubrique-${i}`} tabIndex={-1}>
             {r.nom}
+            <IconeRubrique id={r.id} taille={26} />
           </h2>
           {r.vide ? (
             <p class="rubrique__vide">{siVide}</p>

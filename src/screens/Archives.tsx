@@ -1,7 +1,7 @@
 import type { JSX } from 'preact';
 import { useMemo } from 'preact/hooks';
+import { Couverture } from '../components/Couverture';
 import { Boite, Croix, Loupe } from '../components/Icones';
-import { TitreRepliable } from '../components/TitreRepliable';
 import { dateCourte, dateLongue, moisEtAnnee, nomDuJour } from '../lib/dates';
 import { chercher, decouper, motsDe } from '../lib/recherche';
 import type { Archives as DonneesArchives } from '../lib/useArchives';
@@ -89,7 +89,7 @@ export function Archives({ archives, requete, onRequete }: Props): JSX.Element {
   const n = archives.veilles.size;
   return (
     <main class="ecran">
-      <TitreRepliable court="Archives">Archives</TitreRepliable>
+      <Couverture titre="Archives" court="Archives" />
       <form class="recherche" role="search" onSubmit={(e) => e.preventDefault()}>
         <Loupe taille={20} />
         <input
@@ -122,10 +122,10 @@ export function Archives({ archives, requete, onRequete }: Props): JSX.Element {
           <p>Tes veilles passées apparaîtront ici, une par jour.</p>
         </div>
       ) : (
-        <div role="status" style={{ marginTop: '40px' }}>
+        <div class="attente" role="status">
           <span class="invisible">Chargement des archives…</span>
           {[0, 1, 2].map((i) => (
-            <div class="sq" key={i} style={{ height: '64px', marginBottom: '16px' }} />
+            <div class="sq" key={i} />
           ))}
         </div>
       )}

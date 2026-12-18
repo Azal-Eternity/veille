@@ -149,4 +149,5 @@ Pour un essai : *Actions → Déployer → Run workflow*, en cochant *Envoyer un
 
 ## Licences
 
-Polices [Fraunces](https://github.com/undercasetype/Fraunces) et [Inter](https://github.com/rsms/inter), sous licence OFL (textes dans `src/fonts/`).
+Polices [Cormorant Garamond](https://github.com/CatharsisFonts/Cormorant), [Jost](https://github.com/indestructible-type/Jost) et Italiana, sous licence OFL (textes dans `src/fonts/`).
+Le monogramme AE et l'identité AZAL ETERNITY restent la propriété de la marque.

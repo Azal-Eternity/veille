@@ -1,10 +1,11 @@
 import type { JSX } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
+import { Couverture } from '../components/Couverture';
 import { Retour } from '../components/Icones';
-import { Rubriques } from '../components/Rubriques';
+import { Retenir, Rubriques } from '../components/Rubriques';
+import { Sommaire } from '../components/Sommaire';
 import { Squelette } from '../components/Squelette';
-import { TitreRepliable } from '../components/TitreRepliable';
-import { dateCourte, jourEtMois, nomDuJour } from '../lib/dates';
+import { jourEtMois, nomDuJour } from '../lib/dates';
 import { estDate } from '../lib/normaliser';
 import type { Archives } from '../lib/useArchives';
 import type { Favoris } from '../lib/useFavoris';
@@ -31,26 +32,33 @@ export function JourArchive({ date, archives, favoris }: Props): JSX.Element {
   }, [date, valide, ouvrir]);
 
   const veille = archives.veilles.get(date);
+  const retour = (
+    <a class="retour" href="#/archives">
+      <Retour taille={20} />
+      Archives
+    </a>
+  );
   return (
-    <main class="ecran ecran--detail">
-      <a class="retour" href="#/archives">
-        <Retour taille={22} />
-        Archives
-      </a>
+    <main class="ecran">
       {veille && valide ? (
         <>
-          <TitreRepliable court={`${nomDuJour(date)} ${dateCourte(date)}`}>
-            <span>{nomDuJour(date)}</span> <span>{jourEtMois(date)}</span>
-          </TitreRepliable>
-          <div class="detail">
-            <Rubriques veille={veille} favoris={favoris} siVide="Rien de majeur ce jour-là." />
-          </div>
+          <Couverture
+            retour={retour}
+            titre={
+              <>
+                <span>{nomDuJour(date)}</span> <em>{jourEtMois(date)}</em>
+              </>
+            }
+          >
+            <Retenir texte={veille.a_retenir} />
+          </Couverture>
+          <Sommaire rubriques={veille.rubriques} />
+          <Rubriques veille={veille} favoris={favoris} siVide="Rien de majeur ce jour-là." />
         </>
       ) : echec || !valide ? (
-        <div class="vide">
-          <h1>Cette veille n’est pas disponible</h1>
-          <p>Elle n’existe pas, ou n’a pas encore été enregistrée pour une lecture hors ligne.</p>
-        </div>
+        <Couverture retour={retour} titre="Cette veille n’est pas disponible" phrase>
+          <p class="entete__salut">Elle n’existe pas, ou n’a pas encore été enregistrée pour une lecture hors ligne.</p>
+        </Couverture>
       ) : (
         <Squelette />
       )}

@@ -2,10 +2,10 @@ import type { JSX } from 'preact';
 import { useState } from 'preact/hooks';
 import { Choix } from '../components/Choix';
 import { Connexion } from '../components/Connexion';
+import { Couverture } from '../components/Couverture';
 import { IconeRubrique, Moins, Plus } from '../components/Icones';
 import { ListeEditable } from '../components/ListeEditable';
 import { Notifications } from '../components/Notifications';
-import { TitreRepliable } from '../components/TitreRepliable';
 import { choisir, tailleActuelle, themeActuel, type Taille, type Theme } from '../lib/apparence';
 import { domaine, MAX_ITEMS, RUBRIQUES } from '../lib/config';
 import { useInstallation } from '../lib/installation';
@@ -40,7 +40,7 @@ export function Reglages({ reglages, notifier }: Props): JSX.Element {
 
   return (
     <main class="ecran">
-      <TitreRepliable court="Réglages">Réglages</TitreRepliable>
+      <Couverture titre="Réglages" court="Réglages" />
 
       <section class="section" aria-labelledby="s-veille">
         <h2 id="s-veille">Ma veille</h2>

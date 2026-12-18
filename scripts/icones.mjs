@@ -6,10 +6,9 @@
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { chromium } from '@playwright/test';
 
-const OR = '#C9A66B';
-const NOIR = '#0E0E0E';
-const IVOIRE = '#F7F5F0';
-const OR_FONCE = '#B08D57';
+// Or et Forêt de la charte AZAL ETERNITY.
+const OR = '#B8A369';
+const FORET = '#1F3830';
 
 // « V » à fort contraste : plein à gauche, délié à droite, empattements filiformes.
 const V =
@@ -21,7 +20,7 @@ const svg = (fond, encre, echelle = 1) =>
 mkdirSync('public/icones', { recursive: true });
 rmSync('public/demarrage', { recursive: true, force: true });
 mkdirSync('public/demarrage', { recursive: true });
-writeFileSync('public/icones/icone.svg', svg(NOIR, OR) + '\n');
+writeFileSync('public/icones/icone.svg', svg(FORET, OR) + '\n');
 
 const navigateur = await chromium.launch({ channel: 'chrome' });
 
@@ -40,7 +39,7 @@ for (const [nom, taille, echelle] of [
   ['apple-touch-icon', 180, 1],
   ['favicon-32', 32, 1.35],
 ]) {
-  await rendre(`public/icones/${nom}.png`, taille, taille, svg(NOIR, OR, echelle).replace('<svg', `<svg width="${taille}" height="${taille}"`));
+  await rendre(`public/icones/${nom}.png`, taille, taille, svg(FORET, OR, echelle).replace('<svg', `<svg width="${taille}" height="${taille}"`));
 }
 
 // Badge de la barre d'état Android : seule la transparence compte.
@@ -54,17 +53,12 @@ for (const [nom, taille, echelle] of [
 }
 
 for (const { l, h, r } of JSON.parse(readFileSync('scripts/ecrans-demarrage.json', 'utf8'))) {
-  for (const [theme, fond, encre] of [
-    ['clair', IVOIRE, OR_FONCE],
-    ['sombre', NOIR, OR],
-  ]) {
-    const cote = 150 * r;
-    await rendre(
-      `public/demarrage/${l}x${h}@${r}-${theme}.png`,
-      l * r,
-      h * r,
-      `<body style="background:${fond};display:grid;place-items:center;height:100vh">${svg(fond, encre).replace('<svg', `<svg width="${cote}" height="${cote}"`)}</body>`,
-    );
-  }
+  const cote = 150 * r;
+  await rendre(
+    `public/demarrage/${l}x${h}@${r}.png`,
+    l * r,
+    h * r,
+    `<body style="background:${FORET};display:grid;place-items:center;height:100vh">${svg(FORET, OR).replace('<svg', `<svg width="${cote}" height="${cote}"`)}</body>`,
+  );
 }
 await navigateur.close();

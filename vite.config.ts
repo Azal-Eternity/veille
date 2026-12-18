@@ -47,7 +47,7 @@ function donneesDuDepot(): Plugin {
   };
 }
 
-/** Écrans de démarrage iOS : une image par taille d'iPhone et par thème. */
+/** Écrans de démarrage iOS : une image par taille d'iPhone, la même dans les deux thèmes. */
 function ecransDeDemarrage(): Plugin {
   const tailles = JSON.parse(readFileSync(join(racine, 'scripts/ecrans-demarrage.json'), 'utf8')) as {
     l: number;
@@ -57,17 +57,15 @@ function ecransDeDemarrage(): Plugin {
   return {
     name: 'veille-demarrage',
     transformIndexHtml: () =>
-      tailles.flatMap(({ l, h, r }) =>
-        (['clair', 'sombre'] as const).map((theme): HtmlTagDescriptor => ({
-          tag: 'link',
-          injectTo: 'head',
-          attrs: {
-            rel: 'apple-touch-startup-image',
-            href: `${base}demarrage/${l}x${h}@${r}-${theme}.png`,
-            media: `(device-width: ${l}px) and (device-height: ${h}px) and (-webkit-device-pixel-ratio: ${r}) and (orientation: portrait) and (prefers-color-scheme: ${theme === 'clair' ? 'light' : 'dark'})`,
-          },
-        })),
-      ),
+      tailles.map(({ l, h, r }): HtmlTagDescriptor => ({
+        tag: 'link',
+        injectTo: 'head',
+        attrs: {
+          rel: 'apple-touch-startup-image',
+          href: `${base}demarrage/${l}x${h}@${r}.png`,
+          media: `(device-width: ${l}px) and (device-height: ${h}px) and (-webkit-device-pixel-ratio: ${r}) and (orientation: portrait)`,
+        },
+      })),
   };
 }
 
@@ -126,8 +124,8 @@ export default defineConfig({
         scope: base,
         display: 'standalone',
         orientation: 'portrait',
-        theme_color: '#0E0E0E',
-        background_color: '#0E0E0E',
+        theme_color: '#1F3830',
+        background_color: '#1F3830',
         categories: ['news'],
         icons: [
           { src: 'icones/icone-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },

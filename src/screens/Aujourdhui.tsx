@@ -1,9 +1,10 @@
 import type { JSX } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
-import { Rubriques } from '../components/Rubriques';
+import { Couverture } from '../components/Couverture';
+import { Retenir, Rubriques } from '../components/Rubriques';
+import { Sommaire } from '../components/Sommaire';
 import { Squelette } from '../components/Squelette';
-import { TitreRepliable } from '../components/TitreRepliable';
-import { aujourdhui, dateCourte, ilYA, jourEtMois, nomDuJour, quand, salutation } from '../lib/dates';
+import { aujourdhui, ilYA, jourEtMois, nomDuJour, quand, salutation } from '../lib/dates';
 import type { Favoris } from '../lib/useFavoris';
 import { useTirer } from '../lib/useTirer';
 import type { VeilleDuJour } from '../lib/useVeille';
@@ -30,13 +31,17 @@ export function Aujourdhui({ jour, favoris }: { jour: VeilleDuJour; favoris: Fav
     const date = veille.date || aujourdhui();
     corps = (
       <>
-        <header>
-          <TitreRepliable court={`${nomDuJour(date)} ${dateCourte(date)}`}>
-            <span>{nomDuJour(date)}</span> <span>{jourEtMois(date)}</span>
-          </TitreRepliable>
+        <Couverture
+          titre={
+            <>
+              <span>{nomDuJour(date)}</span> <em>{jourEtMois(date)}</em>
+            </>
+          }
+        >
           <p class="entete__salut">
             {salutation()} {PRENOM}
           </p>
+          <Retenir texte={veille.a_retenir} />
           <div class="entete__meta">
             {veille.generated_at && (
               <p class="entete__maj">Mise à jour {quand(veille.generated_at, new Date(maintenant))}</p>
@@ -46,22 +51,22 @@ export function Aujourdhui({ jour, favoris }: { jour: VeilleDuJour; favoris: Fav
             )}
             <button type="button" onClick={() => void rafraichir()}>
               {horsLigne ? 'Hors ligne, chargée ' : 'Chargée '}
-              {ilYA(recue, maintenant)} · Actualiser
+              {ilYA(recue, maintenant)} · <b>Actualiser</b>
             </button>
           </div>
-        </header>
+        </Couverture>
+        <Sommaire rubriques={veille.rubriques} />
         <Rubriques veille={veille} favoris={favoris} siVide="Rien de majeur aujourd’hui." />
       </>
     );
   } else if (statut === 'erreur') {
     corps = (
-      <div class="vide">
-        <h1>La veille n’a pas pu être chargée</h1>
-        <p>Vérifie ta connexion, puis réessaie.</p>
+      <Couverture titre="La veille n’a pas pu être chargée" phrase>
+        <p class="entete__salut">Vérifie ta connexion, puis réessaie.</p>
         <button type="button" class="bouton" onClick={() => void rafraichir()}>
           Réessayer
         </button>
-      </div>
+      </Couverture>
     );
   } else {
     corps = <Squelette />;

@@ -83,12 +83,6 @@ export const Curseurs = (p: Props): JSX.Element => (
   </Trait>
 );
 
-export const Chevron = (p: Props): JSX.Element => (
-  <Trait {...p}>
-    <path d="m7 10 5 5 5-5" />
-  </Trait>
-);
-
 export const Sortie = (p: Props): JSX.Element => (
   <Trait {...p}>
     <path d="M8 16 16.5 7.5M9 7.5h7.5V15" />
