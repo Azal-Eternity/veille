@@ -47,6 +47,26 @@ Pour `dassault` et `airbus`, publier au moins **l'actu la plus pertinente des 7 
 
 **Au moins cinq recherches par rubrique, à chaque édition, mises à jour comprises**, en français et en anglais, avec la date du jour ou de la veille dans la requête : une générale, une par grand acteur du moment, une sur un récapitulatif du jour pour repérer les sujets. **Au moins deux de ces cinq recherches en mode « extended »** (dont la générale et le récapitulatif du jour) : le mode « standard » renvoie surtout des pages anciennes et ne suffit jamais pour dire qu'il n'y a rien. Couvrir le plus large possible : viser cinq actus distinctes par rubrique, jusqu'à `max_items_par_rubrique` ; s'il y en a moins de trois, faire au moins trois recherches de plus avant de conclure.
 
+**Minimum obligatoire, contrôlé par le script.** Sous ce nombre, `publier.mjs` refuse de publier **et** de noter « rien de neuf ». Les sujets suivis à part s'ajoutent à leur rubrique :
+
+| Sujet | Recherches | dont « extended » |
+| --- | --- | --- |
+| `epr2`, `ia`, `tech`, `dassault`, `airbus` | 5 chacune | 2 chacune |
+| `mistral` (dans `ia`) | 3 | 1 |
+| `outscale` (dans `dassault`) | 2 | 0 |
+| `plm` (dans `airbus`) | 3 | 1 |
+
+Soit 33 recherches avec toutes les rubriques, à lancer en parallèle par groupes. Les noter **toutes** dans `/tmp/recherches.json`, chacune sous un seul sujet, avec la requête exacte et le mode réellement utilisé :
+
+```json
+{
+  "epr2": [{ "requete": "EDF EPR2 Penly 18 décembre 2026", "mode": "extended" }],
+  "ia": [], "mistral": [], "tech": [], "dassault": [], "outscale": [], "airbus": [], "plm": []
+}
+```
+
+N'y inscrire que des recherches réellement faites dans cette session : ce fichier est comparé au journal d'exécution. Une requête répétée ne compte qu'une fois ; varier l'angle (acteur, langue, source), pas seulement les mots. Si le script refuse, **faire les recherches manquantes**, tenir compte de ce qu'elles apportent dans la veille, puis recommencer. Si l'outil de recherche tombe en panne ou atteint sa limite, ne rien inventer : finir par « ÉCHEC » avec la raison.
+
 ## 3. Vérification
 
 L'accès direct aux sites est bloqué dans cet environnement, et c'est normal. Essayer d'ouvrir un article avec WebFetch ; en cas de refus, ne pas insister et ne rien contourner (ni curl, ni proxy, ni site miroir) : travailler avec les résultats de WebSearch. Pour chaque nouvelle actu, toutes ces conditions sont obligatoires :
@@ -66,7 +86,7 @@ Première édition du jour : jamais « rien de neuf ». Elle ne renonce que si a
 
 **Contrôle obligatoire avant de conclure « rien de neuf »**, même si chaque rubrique compte déjà trois actus. Vérifier rubrique par rubrique, et faire ce qui manque avant de continuer :
 
-1. cinq recherches au moins, dont deux en mode « extended » (plus les deux sur OUTSCALE, les trois sur Mistral AI et les trois sur le PLM chez Airbus) ;
+1. le minimum de recherches du tableau de la section 2, noté dans `/tmp/recherches.json` ;
 2. les sujets repérés dans les récapitulatifs et absents de l'édition ont chacun eu leur recherche précise, en « extended », pour trouver l'article d'origine et une seconde source ; trois pistes au moins pour une rubrique de moins de trois actus ;
 3. une actu sûre parue ces 72 dernières heures et **absente de l'édition précédente est une nouveauté**, même si elle date d'avant cette édition : le lecteur ne l'a pas vue. Il n'est pas nécessaire qu'elle soit parue depuis la dernière revue.
 
@@ -111,7 +131,7 @@ Le `pourquoi` découle des faits trouvés : une conséquence concrète, pas une 
 
 ## 5. Publication
 
-1. `node scripts/publier.mjs /tmp/veille.json` vérifie. Corriger jusqu'à ce que ce soit valide, sans modifier le script ni inventer de données.
+1. `node scripts/publier.mjs /tmp/veille.json` vérifie. Corriger jusqu'à ce que ce soit valide, sans modifier le script ni inventer de données ; un refus pour recherches insuffisantes se corrige en les faisant.
 2. `node scripts/publier.mjs /tmp/veille.json --pousser` publie sur `main`.
 
 Si l'envoi est refusé, ne pas contourner : donner le message d'erreur exact.

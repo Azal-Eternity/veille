@@ -93,7 +93,7 @@ La tâche planifiée écrit dans `data/` et lit `config/config.json`. Le build c
 - Un champ manquant, une rubrique vide ou une `schema_version` inconnue ne bloquent pas l'affichage.
 - `"exemple": true` ne figure que dans les trois veilles d'exemple livrées ici ; la tâche ne doit pas l'écrire.
 
-`data/verification.json` note le dernier passage de la tâche : `{ "schema_version": 1, "verifiee_at": "<ISO 8601>", "resultat": "publiee" | "rien" }`. Quand une édition ne trouve rien de neuf, `node scripts/publier.mjs --rien-de-neuf --pousser` le met à jour, et l'app affiche « Revue à … : rien de neuf ».
+`data/verification.json` note le dernier passage de la tâche : `{ "schema_version": 1, "verifiee_at": "<ISO 8601>", "resultat": "publiee" | "rien", "recherches": <nombre> }`. Quand une édition ne trouve rien de neuf, `node scripts/publier.mjs --rien-de-neuf --pousser` le met à jour, et l'app affiche « Revue à … : rien de neuf ».
 
 ### La configuration
 
