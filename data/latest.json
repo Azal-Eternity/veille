@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "titre": "Veille du vendredi 18 décembre 2026",
-  "generated_at": "2026-12-18T11:48:54.025Z",
+  "generated_at": "2026-12-18T13:05:41.880Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -35,6 +35,26 @@
             }
           ],
           "date_info": "2026-12-15"
+        },
+        {
+          "titre": "À Dieppe, EDF réserve 69 logements pour les salariés du chantier de Penly",
+          "resume": "Le bailleur in'li va acquérir environ 150 logements neufs, livrés au plus tard fin 2029 ; EDF en louera 69.",
+          "pourquoi": "Loger les équipes est une condition du chantier des deux EPR2, dont le premier béton est prévu en 2029.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "MySweetImmo",
+          "source_url": "https://www.mysweetimmo.com/2026/12/11/immobilier-dieppe-edf-inli-logements-penly/",
+          "autres_sources": [
+            {
+              "nom": "in'li (communiqué)",
+              "url": "https://www.inli.com/actualite/a-dieppe-edf-choisit-inli-pour-loger-ses-salaries-mobilises-autour-du-chantier-epr2-de-penly"
+            },
+            {
+              "nom": "Tendance Ouest",
+              "url": "https://www.tendanceouest.com/actualite-444939-dieppe-150-logements-a-venir-pour-les-employes-du-chantier-epr2-a-penly"
+            }
+          ],
+          "date_info": "2026-12-11"
         }
       ]
     },
@@ -45,10 +65,26 @@
       "vide": false,
       "items": [
         {
+          "titre": "Google accepte de payer 1 milliard de dollars pour l'IA imposée aux enfants",
+          "resume": "L'accord avec la FTC américaine porte sur la vie privée des mineurs ; écoles et parents pourront désactiver l'IA du moteur.",
+          "pourquoi": "Google doit séparer l'IA de son moteur de recherche, ce qu'il disait jusque-là trop difficile à faire.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "The Record",
+          "source_url": "https://therecord.media/google-ai-overview-ftc",
+          "autres_sources": [
+            {
+              "nom": "The Hill",
+              "url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/"
+            }
+          ],
+          "date_info": "2026-12-17"
+        },
+        {
           "titre": "Quatre États américains attaquent en justice Anthropic, OpenAI et Meta",
           "resume": "Des procureurs d’États assignent plusieurs géants de l’IA, dont Anthropic, OpenAI et Meta, en invoquant des risques de sécurité.",
           "pourquoi": "Ces plaintes d’États ajoutent un risque judiciaire aux grands laboratoires d’IA, au-delà du débat réglementaire.",
-          "importance": 1,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "CNBC",
           "source_url": "https://cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
@@ -59,6 +95,42 @@
             }
           ],
           "date_info": "2026-12-16"
+        },
+        {
+          "titre": "Meta lance Muse Video 2 et Muse Image 2, ses nouveaux modèles créatifs",
+          "resume": "Le modèle vidéo produit des séquences de 30 secondes au plus, avec le son ; le déploiement est progressif dans ses applications.",
+          "pourquoi": "Meta met la création vidéo par IA à portée du grand public et des annonceurs, face à OpenAI et Google.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "autres_sources": [
+            {
+              "nom": "PetaPixel",
+              "url": "https://petapixel.com/2026/12/17/meta-adds-two-new-image-generation-models-to-its-many-apps/"
+            },
+            {
+              "nom": "Gigazine",
+              "url": "https://gigazine.net/gsc_news/en/20261217-muse-video-image/"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
+          "titre": "Anthropic, OpenAI et Meta démantèlent un réseau russe de recrutement pour la guerre",
+          "resume": "Une société moscovite utilisait leurs outils pour attirer des étrangers avec de fausses offres d'emploi ; les comptes sont bloqués.",
+          "pourquoi": "Des concurrents de l'IA enquêtent ensemble sur un usage criminel de leurs outils, ce qui reste rare.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+          "autres_sources": [
+            {
+              "nom": "Euromaidan Press",
+              "url": "https://euromaidanpress.com/2026/12/16/job-ads-promise-15000-for-plumbing-work-in-russia-anthropic-openai-and-meta-trace-them-to-a-moscow-firm-recruiting-for-war/"
+            }
+          ],
+          "date_info": "2026-12-16"
         }
       ]
     },
@@ -66,8 +138,61 @@
       "id": "tech",
       "emoji": "📱",
       "nom": "Tech",
-      "vide": true,
-      "items": []
+      "vide": false,
+      "items": [
+        {
+          "titre": "Apple réduit les ventes du Vision Pro, introuvable dans 99 % de ses boutiques américaines",
+          "resume": "Selon Bloomberg, le retrait en magasin n'est plus proposé que dans trois boutiques américaines, et les livraisons glissent vers février.",
+          "pourquoi": "Le casque pourrait disparaître une fois les stocks épuisés, au profit de lunettes connectées ; Apple n'a rien annoncé.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "9to5Mac",
+          "source_url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
+          "autres_sources": [
+            {
+              "nom": "MacDailyNews",
+              "url": "https://macdailynews.com/2026/12/16/apple-vision-pro-vanishes-from-99-of-u-s-apple-retail-stores-amid-anemic-demand/"
+            },
+            {
+              "nom": "PetaPixel",
+              "url": "https://petapixel.com/2026/12/16/apple-vision-pro-labeled-a-dead-product-as-inventory-runs-lows/"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
+          "titre": "iOS 27.3 est disponible, avec une app Santé repensée et un Siri plus capable",
+          "resume": "L'app Santé estime un « âge de santé » grâce à l'Apple Watch ; Siri agit dans davantage d'applications.",
+          "pourquoi": "L'IA d'Apple a désormais des limites d'usage quotidiennes, relevées avec la plupart des abonnements iCloud+.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "MacRumors",
+          "source_url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/",
+          "autres_sources": [
+            {
+              "nom": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/"
+            }
+          ],
+          "date_info": "2026-12-14"
+        },
+        {
+          "titre": "Vivo lance en Chine ses S70, avec une batterie de 8 000 mAh",
+          "resume": "Vendus à partir du 18 décembre dès 3 399 yuans ; la version Flagship Edition ajoute un téléobjectif de 64 Mpx.",
+          "pourquoi": "Les très grosses batteries arrivent en milieu de gamme ; aucune sortie hors de Chine n'est annoncée.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Gizmochina",
+          "source_url": "https://www.gizmochina.com/2026/12/14/vivo-s70-launches-with-8000mah-battery-and-dimensity-8450-chip/",
+          "autres_sources": [
+            {
+              "nom": "Beebom",
+              "url": "https://gadgets.beebom.com/news/vivo-s70-s70-flagship-edition-launched-china-price-specs"
+            }
+          ],
+          "date_info": "2026-12-14"
+        }
+      ]
     },
     {
       "id": "dassault",
@@ -170,10 +295,20 @@
           "date_info": "2026-12-15"
         },
         {
+          "titre": "Comment Mistral AI gagne de l'argent : l'analyse de L'Essentiel de l'Éco",
+          "resume": "Ses revenus viennent surtout des entreprises, par l'accès à ses modèles et par des licences installées chez le client.",
+          "pourquoi": "Mistral doit transformer son prestige européen en revenus réguliers, malgré le coût élevé du calcul.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "L'Essentiel de l'Éco",
+          "source_url": "https://lessentieldeleco.fr/9882-comment-mistral-ai-gagne-vraiment-de-largent/",
+          "date_info": "2026-12-18"
+        },
+        {
           "titre": "Avec Crashtral, Mistral mise sur l'IA industrielle plutôt que sur son chatbot",
           "resume": "Son premier modèle de simulation physique accélère les crash-tests automobiles ; Stellantis l'évalue sur ses propres données.",
           "pourquoi": "Face à OpenAI et Anthropic, Mistral cherche sa place dans l'IA spécialisée pour l'industrie européenne.",
-          "importance": 3,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "Atlantico",
           "source_url": "https://atlantico.fr/article/decryptage/crashtral-alors-qu-on-se-focalisait-sur-son-chat-grand-public-mistral-preparait-son-offensive-industrielle",
