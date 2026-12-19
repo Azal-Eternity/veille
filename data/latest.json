@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
-  "titre": "Veille du vendredi 18 décembre 2026",
-  "generated_at": "2026-12-18T19:03:19.335Z",
+  "date": "2026-12-19",
+  "titre": "Veille du samedi 19 décembre 2026",
+  "generated_at": "2026-12-19T06:03:28.313Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -57,30 +57,10 @@
           "date_info": "2026-12-15"
         },
         {
-          "titre": "À Dieppe, EDF réserve 69 logements pour les salariés du chantier de Penly",
-          "resume": "Le bailleur in'li va acquérir environ 150 logements neufs, livrés au plus tard fin 2029 ; EDF en louera 69.",
-          "pourquoi": "Loger les équipes est une condition du chantier des deux EPR2, dont le premier béton est prévu en 2029.",
-          "importance": 4,
-          "rumeur": false,
-          "source_nom": "MySweetImmo",
-          "source_url": "https://www.mysweetimmo.com/2026/12/11/immobilier-dieppe-edf-inli-logements-penly/",
-          "autres_sources": [
-            {
-              "nom": "in'li (communiqué)",
-              "url": "https://www.inli.com/actualite/a-dieppe-edf-choisit-inli-pour-loger-ses-salaries-mobilises-autour-du-chantier-epr2-de-penly"
-            },
-            {
-              "nom": "Tendance Ouest",
-              "url": "https://www.tendanceouest.com/actualite-444939-dieppe-150-logements-a-venir-pour-les-employes-du-chantier-epr2-a-penly"
-            }
-          ],
-          "date_info": "2026-12-11"
-        },
-        {
           "titre": "Marcoule retenu pour le futur réacteur à neutrons rapides",
           "resume": "Le site CEA de Marcoule, dans le Gard, accueillera le futur réacteur à neutrons rapides, avec un début de chantier visé en 2030.",
           "pourquoi": "Quatre années d'études s'ouvrent pour un réacteur clé du recyclage des combustibles usés.",
-          "importance": 5,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "Les Echos",
           "source_url": "https://www.lesechos.fr/pme-regions/occitanie/nucleaire-le-site-du-cea-de-marcoule-accueillera-le-futur-reacteur-a-neutrons-rapides-2268122",
@@ -269,10 +249,30 @@
           "date_info": "2026-12-18"
         },
         {
+          "titre": "Pixel 11a : un magasin australien dévoile l'appareil avant Google",
+          "resume": "Un présentoir d'un magasin JB Hi-Fi montre le Pixel 11a avec puce Tensor G6 et plus de 36 heures d'autonomie ; Google n'a rien confirmé.",
+          "pourquoi": "Si le visuel se confirme, le milieu de gamme de Google change de design avant son lancement officiel.",
+          "importance": 2,
+          "rumeur": true,
+          "source_nom": "9to5Google",
+          "source_url": "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store",
+          "autres_sources": [
+            {
+              "nom": "Droid Life",
+              "url": "https://droid-life.com/2026/12/18/heres-the-google-pixel-11a-2"
+            },
+            {
+              "nom": "Digital Trends",
+              "url": "https://www.digitaltrends.com/phones/googles-surprise-got-ruined-yet-again-pixel-11a-shows-up-at-a-retail-store-months-before-the-official-launch/"
+            }
+          ],
+          "date_info": "2026-12-18"
+        },
+        {
           "titre": "Apple réduit les ventes du Vision Pro, introuvable dans 99 % de ses boutiques américaines",
           "resume": "Selon Bloomberg, le retrait en magasin n'est plus proposé que dans trois boutiques américaines, et les livraisons glissent vers février.",
           "pourquoi": "Le casque pourrait disparaître une fois les stocks épuisés, au profit de lunettes connectées ; Apple n'a rien annoncé.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "9to5Mac",
           "source_url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
@@ -292,7 +292,7 @@
           "titre": "iOS 27.3 est disponible, avec une app Santé repensée et un Siri plus capable",
           "resume": "L'app Santé estime un « âge de santé » grâce à l'Apple Watch ; Siri agit dans davantage d'applications.",
           "pourquoi": "L'IA d'Apple a désormais des limites d'usage quotidiennes, relevées avec la plupart des abonnements iCloud+.",
-          "importance": 3,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "MacRumors",
           "source_url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/",
@@ -308,7 +308,7 @@
           "titre": "Vivo lance en Chine ses S70, avec une batterie de 8 000 mAh",
           "resume": "Vendus à partir du 18 décembre dès 3 399 yuans ; la version Flagship Edition ajoute un téléobjectif de 64 Mpx.",
           "pourquoi": "Les très grosses batteries arrivent en milieu de gamme ; aucune sortie hors de Chine n'est annoncée.",
-          "importance": 4,
+          "importance": 5,
           "rumeur": false,
           "source_nom": "Gizmochina",
           "source_url": "https://www.gizmochina.com/2026/12/14/vivo-s70-launches-with-8000mah-battery-and-dimensity-8450-chip/",
@@ -387,16 +387,6 @@
           "source_nom": "Seoul Economic Daily",
           "source_url": "https://en.sedaily.com/business/2026/12/14/ai-engineer-collaboration-will-lift-manufacturing",
           "date_info": "2026-12-14"
-        },
-        {
-          "titre": "L'IA va-t-elle tuer Dassault Systèmes ? La Bourse doute de son modèle",
-          "resume": "Malgré 3DEXPERIENCE en hausse de 25 % au troisième trimestre, l'action reste plombée par la crainte des agents d'IA.",
-          "pourquoi": "Si les agents d'IA réduisent le nombre d'ingénieurs, les licences par poste, cœur du modèle, sont menacées.",
-          "importance": 5,
-          "rumeur": false,
-          "source_nom": "L'Essentiel de l'Éco",
-          "source_url": "https://lessentieldeleco.fr/9312-lia-va-t-elle-tuer-dassault-systemes/",
-          "date_info": "2026-12-11"
         }
       ]
     },
@@ -557,5 +547,5 @@
       ]
     }
   ],
-  "a_retenir": "EDF confie à NEXEN-EPR2 (Vinci, Eiffage, Bouygues, NGE, Razel-Bec) le génie civil des six premiers EPR2, environ 12 milliards d'euros 2020."
+  "a_retenir": "EDF confie à NEXEN-EPR2 (Vinci, Eiffage, Bouygues) le génie civil des six premiers EPR2 à Penly, Gravelines et Bugey, environ 12 milliards d'euros."
 }

@@ -1,0 +1,551 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "titre": "Veille du samedi 19 décembre 2026",
+  "generated_at": "2026-12-19T06:03:28.313Z",
+  "rubriques": [
+    {
+      "id": "epr2",
+      "emoji": "⚛️",
+      "nom": "EPR2",
+      "vide": false,
+      "items": [
+        {
+          "titre": "EDF confie le génie civil des six premiers EPR2 à NEXEN-EPR2",
+          "resume": "EDF signe avec NEXEN-EPR2 le génie civil de six réacteurs à Penly, Gravelines et Bugey, environ 12 milliards d'euros 2020.",
+          "pourquoi": "C'est le premier grand marché de construction après la décision d'investissement ; les mises en service s'étalent de 2038 à 2043.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "Eiffage (communiqué)",
+          "source_url": "https://app.eiffage.com/fr/content/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six",
+          "autres_sources": [
+            {
+              "nom": "Boursorama",
+              "url": "https://www.boursorama.com/bourse/actualites/edf-confie-au-groupement-nexen-epr2-vinci-eiffage-bouygues-le-contrat-de-genie-civil-pour-six-reacteurs-epr2-en-france-d82af0d45a4b9b00f868edfc356dc87a"
+            },
+            {
+              "nom": "Sud Radio",
+              "url": "https://www.sudradio.fr/societe/nucleaire-vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-de-nouvelle-generation"
+            }
+          ],
+          "date_info": "2026-12-18"
+        },
+        {
+          "titre": "Framatome va construire une nouvelle forge au Creusot",
+          "resume": "Le conseil d'EDF autorise Framatome à investir dans une nouvelle forge au Creusot, projet baptisé Forge+.",
+          "pourquoi": "Cette capacité de forge doit renforcer la souveraineté technologique et les capacités industrielles nécessaires aux futurs réacteurs.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "EDF (communiqué)",
+          "source_url": "https://globenewswire.com/news-release/2026/12/15/3421990/0/fr/edf-le-conseil-d-administration-d-edf-autorise-framatome-%C3%A0-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot.html",
+          "date_info": "2026-12-15"
+        },
+        {
+          "titre": "Olivier Lamarre prendra la tête du nucléaire et du thermique d'EDF",
+          "resume": "Olivier Lamarre devient directeur exécutif de la production nucléaire et thermique le 4 janvier 2027, en remplacement de Cédric Lewandowski.",
+          "pourquoi": "Le changement de responsable du parc existant intervient juste après la décision d'investissement sur les six premiers EPR2.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "EDF (communiqué)",
+          "source_url": "https://lesoleil.com/communiques-de-presse/2026/12/15/edf-nomination-dolivier-lamarre-au-comite-executif-du-groupe-edf-BGWZPYD63FB2BFYOUFVSO2W35A",
+          "autres_sources": [
+            {
+              "nom": "L'Énergeek",
+              "url": "https://lenergeek.com/2026/12/16/edf-olivier-lamarre-direction-nucleaire-thermique-4-janvier-2027/"
+            }
+          ],
+          "date_info": "2026-12-15"
+        },
+        {
+          "titre": "Marcoule retenu pour le futur réacteur à neutrons rapides",
+          "resume": "Le site CEA de Marcoule, dans le Gard, accueillera le futur réacteur à neutrons rapides, avec un début de chantier visé en 2030.",
+          "pourquoi": "Quatre années d'études s'ouvrent pour un réacteur clé du recyclage des combustibles usés.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "Les Echos",
+          "source_url": "https://www.lesechos.fr/pme-regions/occitanie/nucleaire-le-site-du-cea-de-marcoule-accueillera-le-futur-reacteur-a-neutrons-rapides-2268122",
+          "autres_sources": [
+            {
+              "nom": "TV Sud Magazine",
+              "url": "https://tvsudmagazine.fr/2026/12/nucleaire-le-cea-marcoule-retenu-pour-accueillir-le-futur-reacteur-a-neutrons-rapides/"
+            },
+            {
+              "nom": "ICI",
+              "url": "https://www.ici.fr/occitanie/gard-30/chusclan/le-site-nucleaire-de-marcoule-choisi-pour-accueillir-le-futur-reacteur-a-neutrons-rapides-1765900"
+            }
+          ],
+          "date_info": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "emoji": "🤖",
+      "nom": "IA",
+      "vide": false,
+      "items": [
+        {
+          "titre": "Mistral publie deux modèles ouverts, Nano et Flash, face à la Chine",
+          "resume": "Mistral lance en poids ouverts Mistral 5 Nano et Mistral 5 Flash, Nano tenant sur un seul GPU Nvidia H100.",
+          "pourquoi": "L’Europe riposte à la domination chinoise des modèles ouverts, avec un modèle déployable sans infrastructure lourde.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "autres_sources": [
+            {
+              "nom": "Blog du Modérateur",
+              "url": "https://www.blogdumoderateur.com/mistral-5-nano-flash-deux-modeles-open-weight/"
+            },
+            {
+              "nom": "IT for Business",
+              "url": "https://www.itforbusiness.fr/mistral-5-nano-flash-modeles-ouverts-111323"
+            }
+          ],
+          "date_info": "2026-12-17"
+        },
+        {
+          "titre": "Mistral lève 229 millions d’euros de dette garantie par Bpifrance",
+          "resume": "Mistral obtient 229 millions d’euros de dette bancaire pour son calcul en Essonne, avec une garantie de 114,5 millions d’euros de Bpifrance.",
+          "pourquoi": "C’est la première fois que la garantie des projets stratégiques sert à un projet d’IA, ce qui finance la capacité de calcul de Mistral.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "Maddyness",
+          "source_url": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
+          "autres_sources": [
+            {
+              "nom": "Journal du Net",
+              "url": "https://www.journaldunet.com/intelligence-artificielle/1560495-mistral-ai-annonce-un-financement-de-229-millions-d-euros-avec-le-soutien-de-l-etat-francais/"
+            }
+          ],
+          "date_info": "2026-12-15"
+        },
+        {
+          "titre": "Microsoft Copilot ouvre Mistral Large 4 à ses clients du programme Frontier",
+          "resume": "Mistral Large 4 est déployé dans Copilot Cowork, désactivé par défaut ; les administrateurs doivent l'activer et accepter les conditions de Mistral.",
+          "pourquoi": "Mistral entre dans l'assistant de Microsoft, mais seulement chez les clients Frontier et avec facturation à l'usage.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Microsoft Tech Community",
+          "source_url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112",
+          "autres_sources": [
+            {
+              "nom": "M365 Admin",
+              "url": "https://m365admin.handsontek.net/microsoft-copilot-mistral-large-rolling-copilot-cowork-frontier/"
+            }
+          ],
+          "date_info": "2026-12-15"
+        },
+        {
+          "titre": "Anthropic publie 270 conjectures de biologie et offre 100 M$ pour les tester",
+          "resume": "Anthropic publie 270 hypothèses de biologie issues de Claude et finance jusqu'à 100 millions de dollars de tests.",
+          "pourquoi": "Aucune n'a été validée par des pairs : les laboratoires devront en démontrer la valeur par l'expérience.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "Anthropic",
+          "source_url": "https://www.anthropic.com/conjectures",
+          "autres_sources": [
+            {
+              "nom": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+            }
+          ],
+          "date_info": "2026-12-17"
+        },
+        {
+          "titre": "Google lance Gemini Live Duplex 1, qui voit, écoute et parle en même temps",
+          "resume": "Ce premier modèle « full-duplex » de Google est ouvert aux développeurs ; Gemini Live 1 arrive dans l'app Gemini.",
+          "pourquoi": "L'assistant peut suivre la caméra ou l'écran tout en parlant, au lieu d'attendre son tour.",
+          "importance": 5,
+          "rumeur": false,
+          "source_nom": "Google (sur X)",
+          "source_url": "https://x.com/Google/status/2133291707957416059",
+          "autres_sources": [
+            {
+              "nom": "TestingCatalog",
+              "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
+          "titre": "Physical Intelligence lève plus de 1,5 milliard de dollars et dévoile son modèle π1",
+          "resume": "La start-up de robotique Physical Intelligence lève plus de 1,5 milliard de dollars pour une valorisation de 20,6 milliards et lance π1.",
+          "pourquoi": "Sa valorisation passe de 11,5 à 20,6 milliards de dollars en 2026 : les investisseurs misent fort sur l’IA des robots.",
+          "importance": 6,
+          "rumeur": false,
+          "source_nom": "Forbes",
+          "source_url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+          "autres_sources": [
+            {
+              "nom": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/economy/2026/12/18/physical-intelligence-raises-15-billion-on-robot-ai-prowess"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
+          "titre": "Google dévoile Gemini Titanium, un modèle de cyberdéfense à accès restreint",
+          "resume": "Google présente Gemini Titanium, réservé aux organisations approuvées via un niveau baptisé Fairwind Beacon, et non diffusé au grand public.",
+          "pourquoi": "Google invoque le risque d'usage dual ; des chercheurs y ont trouvé plus de 100 failles inconnues en 48 heures de test.",
+          "importance": 7,
+          "rumeur": false,
+          "source_nom": "Google (blog)",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "autres_sources": [
+            {
+              "nom": "9to5Google",
+              "url": "https://9to5google.com/2026/12/16/gemini-titanium/"
+            },
+            {
+              "nom": "CyberScoop",
+              "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
+          "titre": "Google accepte de payer 1 milliard de dollars pour l'IA imposée aux enfants",
+          "resume": "L'accord avec la FTC américaine porte sur la vie privée des mineurs ; écoles et parents pourront désactiver l'IA du moteur.",
+          "pourquoi": "Google doit séparer l'IA de son moteur de recherche, ce qu'il disait jusque-là trop difficile à faire.",
+          "importance": 8,
+          "rumeur": false,
+          "source_nom": "The Record",
+          "source_url": "https://therecord.media/google-ai-overview-ftc",
+          "autres_sources": [
+            {
+              "nom": "The Hill",
+              "url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/"
+            }
+          ],
+          "date_info": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "emoji": "📱",
+      "nom": "Tech",
+      "vide": false,
+      "items": [
+        {
+          "titre": "ChatGPT arrive sur Apple Watch avec les agents Dots d'OpenAI",
+          "resume": "La première app ChatGPT pour Apple Watch permet de lire et répondre aux messages de son Dot, ou de l'appeler.",
+          "pourquoi": "Elle exige watchOS 26, un abonnement payant et un Dot actif : les conversations ChatGPT classiques restent absentes de la montre.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "Gadgets & Wearables",
+          "source_url": "https://gadgetsandwearables.com/2026/12/18/apple-watch-chatgpt-dots/",
+          "autres_sources": [
+            {
+              "nom": "Engadget",
+              "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/"
+            },
+            {
+              "nom": "TechBriefly",
+              "url": "https://techbriefly.com/2026/12/18/openai-launches-first-chatgpt-app-for-apple-watch-with-dots/"
+            }
+          ],
+          "date_info": "2026-12-18"
+        },
+        {
+          "titre": "Pixel 11a : un magasin australien dévoile l'appareil avant Google",
+          "resume": "Un présentoir d'un magasin JB Hi-Fi montre le Pixel 11a avec puce Tensor G6 et plus de 36 heures d'autonomie ; Google n'a rien confirmé.",
+          "pourquoi": "Si le visuel se confirme, le milieu de gamme de Google change de design avant son lancement officiel.",
+          "importance": 2,
+          "rumeur": true,
+          "source_nom": "9to5Google",
+          "source_url": "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store",
+          "autres_sources": [
+            {
+              "nom": "Droid Life",
+              "url": "https://droid-life.com/2026/12/18/heres-the-google-pixel-11a-2"
+            },
+            {
+              "nom": "Digital Trends",
+              "url": "https://www.digitaltrends.com/phones/googles-surprise-got-ruined-yet-again-pixel-11a-shows-up-at-a-retail-store-months-before-the-official-launch/"
+            }
+          ],
+          "date_info": "2026-12-18"
+        },
+        {
+          "titre": "Apple réduit les ventes du Vision Pro, introuvable dans 99 % de ses boutiques américaines",
+          "resume": "Selon Bloomberg, le retrait en magasin n'est plus proposé que dans trois boutiques américaines, et les livraisons glissent vers février.",
+          "pourquoi": "Le casque pourrait disparaître une fois les stocks épuisés, au profit de lunettes connectées ; Apple n'a rien annoncé.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "9to5Mac",
+          "source_url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
+          "autres_sources": [
+            {
+              "nom": "MacDailyNews",
+              "url": "https://macdailynews.com/2026/12/16/apple-vision-pro-vanishes-from-99-of-u-s-apple-retail-stores-amid-anemic-demand/"
+            },
+            {
+              "nom": "PetaPixel",
+              "url": "https://petapixel.com/2026/12/16/apple-vision-pro-labeled-a-dead-product-as-inventory-runs-lows/"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
+          "titre": "iOS 27.3 est disponible, avec une app Santé repensée et un Siri plus capable",
+          "resume": "L'app Santé estime un « âge de santé » grâce à l'Apple Watch ; Siri agit dans davantage d'applications.",
+          "pourquoi": "L'IA d'Apple a désormais des limites d'usage quotidiennes, relevées avec la plupart des abonnements iCloud+.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "MacRumors",
+          "source_url": "https://www.macrumors.com/2026/12/14/apple-releases-ios-27-3/",
+          "autres_sources": [
+            {
+              "nom": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/"
+            }
+          ],
+          "date_info": "2026-12-14"
+        },
+        {
+          "titre": "Vivo lance en Chine ses S70, avec une batterie de 8 000 mAh",
+          "resume": "Vendus à partir du 18 décembre dès 3 399 yuans ; la version Flagship Edition ajoute un téléobjectif de 64 Mpx.",
+          "pourquoi": "Les très grosses batteries arrivent en milieu de gamme ; aucune sortie hors de Chine n'est annoncée.",
+          "importance": 5,
+          "rumeur": false,
+          "source_nom": "Gizmochina",
+          "source_url": "https://www.gizmochina.com/2026/12/14/vivo-s70-launches-with-8000mah-battery-and-dimensity-8450-chip/",
+          "autres_sources": [
+            {
+              "nom": "Beebom",
+              "url": "https://gadgets.beebom.com/news/vivo-s70-s70-flagship-edition-launched-china-price-specs"
+            }
+          ],
+          "date_info": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "dassault",
+      "emoji": "🧊",
+      "nom": "Dassault Systèmes",
+      "vide": false,
+      "items": [
+        {
+          "titre": "AWS Marketplace proposera le cloud souverain d'OUTSCALE début 2027",
+          "resume": "Les services SecNumCloud d'OUTSCALE, GPU compris, seront proposés aux organisations françaises sur AWS Marketplace au premier trimestre 2027.",
+          "pourquoi": "Les clients d'AWS pourront confier leurs données sensibles à un cloud qualifié par l'ANSSI, avec une facture unique.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "OUTSCALE (communiqué)",
+          "source_url": "https://en.outscale.com/press-releases/aws-and-outscale-announce-collaboration/",
+          "autres_sources": [
+            {
+              "nom": "ChannelBiz",
+              "url": "https://www.channelbiz.fr/2026/12/14/aws-reference-les-services-secnumcloud-outscale-sur-sa-marketplace/"
+            },
+            {
+              "nom": "InformatiqueNews",
+              "url": "https://www.informatiquenews.fr/secnumcloud-outscale-aws-marketplace-2027-304160"
+            },
+            {
+              "nom": "LeBigData",
+              "url": "https://www.lebigdata.fr/cloud-secnumcloud-aws-outscale"
+            }
+          ],
+          "date_info": "2026-12-14"
+        },
+        {
+          "titre": "Medidata distingué par Everest Group dans les plateformes de données cliniques",
+          "resume": "Everest Group classe Medidata parmi les leaders de son évaluation 2026 et lui décerne le titre « Star Performer » en saisie de données.",
+          "pourquoi": "Cette reconnaissance appuie l'offre sciences de la vie de Dassault Systèmes, mais reste un classement d'analyste, pas un chiffre d'affaires.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "6ix (communiqué Medidata)",
+          "source_url": "https://6ix.com/news/medidata-named-a-leader-in-everest-groups-2026-life-sciences-clinical-data-and-analytics-danda-platforms-peak-matrixr-and-earns-star-performer-designation-in-2026-life-sciences-electronic-data-capture-edc-products-peak-matrixr-assessmentr",
+          "date_info": "2026-12-18"
+        },
+        {
+          "titre": "L'action Dassault Systèmes rebondit ; Goldman Sachs relève son objectif à 25 €",
+          "resume": "La banque passe son objectif de 24 à 25 € et garde un avis neutre ; le titre remonte autour de 23 €.",
+          "pourquoi": "L'action s'éloigne de son plancher de 22,14 €, après une baisse de 5 % en deux séances la semaine précédente.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Zonebourse",
+          "source_url": "https://www.zonebourse.com/actualite-bourse/dassault-systemes-goldman-sachs-maintient-sa-recommandation-neutre-et-releve-son-objectif-de-cours-ce7850dfdc81f122",
+          "autres_sources": [
+            {
+              "nom": "Idéal Investisseur",
+              "url": "https://ideal-investisseur.fr/actions-b/laction-dassault-systemes-rebondit-et-seloigne-de-son-support-de-2214/31972.html"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
+          "titre": "Dassault Systèmes Corée défend l'IA générative au service des ingénieurs",
+          "resume": "Jung Woon-sung, PDG de Dassault Systèmes Korea, estime que la conception générative par IA renforcera la compétitivité industrielle.",
+          "pourquoi": "Le groupe répond aux craintes des marchés : l'IA comme outil des ingénieurs, pas comme substitut à ses licences.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "Seoul Economic Daily",
+          "source_url": "https://en.sedaily.com/business/2026/12/14/ai-engineer-collaboration-will-lift-manufacturing",
+          "date_info": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "airbus",
+      "emoji": "✈️",
+      "nom": "Airbus",
+      "vide": false,
+      "items": [
+        {
+          "titre": "65 failles critiques chez Airbus en huit mois, contre dix en 2025",
+          "resume": "Catherine Jestin, directrice du numérique, attribue cette hausse à l'IA ; Airbus scanne son code avec les modèles de Mistral et de Google.",
+          "pourquoi": "Le délai entre la publication d'une faille et son exploitation se compte désormais en heures : les correctifs doivent suivre ce rythme.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "The Register",
+          "source_url": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+          "autres_sources": [
+            {
+              "nom": "Arageek",
+              "url": "https://www.arageek.com/en/airbus-logs-65-critical-security-flaws-in-2026-as-ai-speeds-up-attacks"
+            }
+          ],
+          "date_info": "2026-12-16"
+        },
+        {
+          "titre": "Airbus livre son premier A350-900 à Aircalin",
+          "resume": "Airbus remet à Toulouse un A350-900 de 325 sièges à la compagnie calédonienne, d'abord sur les lignes régionales depuis Nouméa.",
+          "pourquoi": "Cette livraison compte dans le sprint de décembre, où Airbus doit livrer un nombre record d’avions pour son objectif annuel.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "Option Finance",
+          "source_url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-18-airbus-livre-son-premier-a350-900-a-aircalin.html",
+          "autres_sources": [
+            {
+              "nom": "Boursorama",
+              "url": "https://www.boursorama.com/bourse/actualites/airbus-livre-son-premier-a350-900-a-aircalin-9db07e22f345028d5a7e4bc5105f7a92"
+            }
+          ],
+          "date_info": "2026-12-18"
+        },
+        {
+          "titre": "L'armée allemande commande à Airbus deux satellites d'alerte antimissile",
+          "resume": "Airbus Defence and Space est maître d'œuvre de ces deux satellites infrarouges géostationnaires, avec OHB comme sous-traitant.",
+          "pourquoi": "L'Europe se dote de sa propre détection des tirs de missiles balistiques, avec une première capacité visée au début des années 2030.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Airbus (communiqué)",
+          "source_url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-german-armed-forces-awards-contract-to-airbus-for-space-based-missile-detection-satellites",
+          "autres_sources": [
+            {
+              "nom": "ESUT",
+              "url": "https://esut.de/2026/12/meldungen/space/77635/bundeswehr-satelliten-airbus/"
+            },
+            {
+              "nom": "hartpunkt",
+              "url": "https://www.hartpunkt.de/bundeswehr-erhaelt-zwei-fruehwarnsatelliten-fuer-die-raketenabwehr/"
+            },
+            {
+              "nom": "Option Finance",
+              "url": "https://optionfinance.fr/info-financiere-en-continu/d/2026-12-17-airbus-remporte-un-contrat-aupres-de-larmee-allemande-pour-deux-satellites-de-detection-de-missiles.html"
+            }
+          ],
+          "date_info": "2026-12-17"
+        },
+        {
+          "titre": "Livraisons : il manque 124 avions à Airbus pour tenir son objectif 2026",
+          "resume": "Selon les données Cirium citées par Citi, Airbus avait livré 746 avions au 15 décembre, pour un objectif d'environ 870.",
+          "pourquoi": "Décembre devrait battre le record mensuel de 138 livraisons ; Citi juge pourtant Airbus mieux placé que ces chiffres ne le suggèrent.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "Investing.com",
+          "source_url": "https://fr.investing.com/news/company-news/airbus-sur-la-bonne-voie-malgre-un-ecart-de-livraisons-selon-citi-93CH-3739677",
+          "autres_sources": [
+            {
+              "nom": "Le Journal de l'Aviation",
+              "url": "https://www.journal-aviation.com/actualites-industrie-aeronautique/avions-commerciaux/airbus-accelere-ses-livraisons-avant-un-mois-de-decembre-historique-20261207.html"
+            }
+          ],
+          "date_info": "2026-12-17"
+        },
+        {
+          "titre": "Airbus agrandit l'usine de Kinston pour produire 12 A350 par mois",
+          "resume": "Le chantier ajoute environ 34 000 m² au site de Caroline du Nord, repris à Spirit AeroSystems, et 300 emplois.",
+          "pourquoi": "Ce site fabrique des tronçons de fuselage assemblés à Toulouse : sa capacité conditionne la cadence visée en 2028.",
+          "importance": 5,
+          "rumeur": false,
+          "source_nom": "Airbus (communiqué)",
+          "source_url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-expands-operations-at-its-kinston-north-carolina-facility",
+          "autres_sources": [
+            {
+              "nom": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html"
+            },
+            {
+              "nom": "Quartz",
+              "url": "https://qz.com/airbus-north-carolina-plant-expansion-300-jobs-121526"
+            }
+          ],
+          "date_info": "2026-12-15"
+        },
+        {
+          "titre": "Satellites : la France presse Bruxelles d'autoriser la fusion Airbus, Thales et Leonardo",
+          "resume": "Le ministre Philippe Baptiste attend la décision de l'autorité européenne de la concurrence sur le projet Bromo.",
+          "pourquoi": "Sans ce feu vert, la société commune, prévue pour fin 2027 face aux rivaux américains et chinois, ne peut pas naître.",
+          "importance": 6,
+          "rumeur": false,
+          "source_nom": "Reuters (U.S. News)",
+          "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-15/france-urges-swift-eu-approval-of-bromo-satellite-project",
+          "autres_sources": [
+            {
+              "nom": "Euronext",
+              "url": "https://live.euronext.com/en/financial-news/france-urges-swift-eu-approval-bromo-satellite-project"
+            }
+          ],
+          "date_info": "2026-12-15"
+        },
+        {
+          "titre": "Le deuxième A350F d'essai a volé, certification visée en 2027",
+          "resume": "L'avion cargo MSN701 rejoint la campagne d'essais ; il doit surtout certifier la détection de fumée du pont principal.",
+          "pourquoi": "Deux appareils se partagent désormais les essais, dont 300 heures prévues pour le premier et environ 110 pour le second.",
+          "importance": 7,
+          "rumeur": false,
+          "source_nom": "Airbus",
+          "source_url": "https://www.airbus.com/en/newsroom/stories/2026-12-a350f-flight-test-campaign-steps-up-with-first-flight-of-second-aircraft",
+          "autres_sources": [
+            {
+              "nom": "Aerospace Testing International",
+              "url": "https://www.aerospacetestinginternational.com/news/second-a350f-test-aircraft-flies-as-certification-campaign-expands.html"
+            },
+            {
+              "nom": "Air Journal",
+              "url": "https://www.air-journal.fr/2026-12-16-a350f-le-second-prototype-msn701-decolle-et-airbus-accelere-vers-la-certification-easa-prevue-en-2027-5281488.html"
+            }
+          ],
+          "date_info": "2026-12-15"
+        },
+        {
+          "titre": "Airbus confie à Zéphyr & Borée son futur roulier à voile",
+          "resume": "Airbus retient l'armateur lorientais pour concevoir et exploiter un navire roulier de 170 mètres, attendu en 2029.",
+          "pourquoi": "Ce quatrième roulier doit transporter des tronçons d'A220 et d'A320 vers Montoir-de-Bretagne.",
+          "importance": 8,
+          "rumeur": false,
+          "source_nom": "Les Echos",
+          "source_url": "https://www.lesechos.fr/pme-regions/bretagne/zephyr-boree-retenu-pour-piloter-le-futur-navire-roulier-dairbus-2268305",
+          "autres_sources": [
+            {
+              "nom": "Mer et Marine",
+              "url": "https://www.meretmarine.com/fr/construction-navale/airbus-zephyr-boree-decroche-le-contrat-pour-un-nouveau-roulier-a-propulsion-velique"
+            },
+            {
+              "nom": "Le Marin",
+              "url": "https://lemarin.ouest-france.fr/shipping/airbus-designe-la-societe-lorientaise-zephyr-boree-pour-piloter-son-projet-de-roulier-a-propulsion-hybride-velique-et-gnl-46e52c22-f7e0-11f1-b219-3f5f3696a494"
+            }
+          ],
+          "date_info": "2026-12-18"
+        }
+      ]
+    }
+  ],
+  "a_retenir": "EDF confie à NEXEN-EPR2 (Vinci, Eiffage, Bouygues) le génie civil des six premiers EPR2 à Penly, Gravelines et Bugey, environ 12 milliards d'euros."
+}
