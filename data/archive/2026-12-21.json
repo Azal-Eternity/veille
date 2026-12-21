@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-21",
   "titre": "Veille du lundi 21 décembre 2026",
-  "generated_at": "2026-12-21T06:03:21.451Z",
+  "generated_at": "2026-12-21T13:03:11.470Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -433,10 +433,26 @@
           "date_info": "2026-12-18"
         },
         {
+          "titre": "Airbus livre à VietJet son premier A330neo, 389 sièges",
+          "resume": "VietJet reçoit son premier A330neo, un gros-porteur de 389 sièges, selon le Journal de l’Aviation et Idéal Investisseur.",
+          "pourquoi": "Cette livraison de décembre compte dans le sprint de fin d’année qu’Airbus doit réussir pour approcher son objectif de livraisons 2026.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Le Journal de l’Aviation",
+          "source_url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/vietjet-recoit-son-1er-airbus-a330neo-20261221.html",
+          "autres_sources": [
+            {
+              "nom": "Idéal Investisseur",
+              "url": "https://www.ideal-investisseur.fr/actions-b/airbus-livre-a-vietjet-son-premier-a330neo-un-gros-porteur-de-389-sieges/32163.html"
+            }
+          ],
+          "date_info": "2026-12-21"
+        },
+        {
           "titre": "L'armée allemande commande à Airbus deux satellites d'alerte antimissile",
           "resume": "Airbus Defence and Space est maître d'œuvre de ces deux satellites infrarouges géostationnaires, avec OHB comme sous-traitant.",
           "pourquoi": "L'Europe se dote de sa propre détection des tirs de missiles balistiques, avec une première capacité visée au début des années 2030.",
-          "importance": 3,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "Airbus (communiqué)",
           "source_url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-german-armed-forces-awards-contract-to-airbus-for-space-based-missile-detection-satellites",
@@ -460,7 +476,7 @@
           "titre": "Livraisons : il manque 124 avions à Airbus pour tenir son objectif 2026",
           "resume": "Selon les données Cirium citées par Citi, Airbus avait livré 746 avions au 15 décembre, pour un objectif d'environ 870.",
           "pourquoi": "Décembre devrait battre le record mensuel de 138 livraisons ; Citi juge pourtant Airbus mieux placé que ces chiffres ne le suggèrent.",
-          "importance": 4,
+          "importance": 5,
           "rumeur": false,
           "source_nom": "Investing.com",
           "source_url": "https://fr.investing.com/news/company-news/airbus-sur-la-bonne-voie-malgre-un-ecart-de-livraisons-selon-citi-93CH-3739677",
@@ -476,7 +492,7 @@
           "titre": "Airbus agrandit l'usine de Kinston pour produire 12 A350 par mois",
           "resume": "Le chantier ajoute environ 34 000 m² au site de Caroline du Nord, repris à Spirit AeroSystems, et 300 emplois.",
           "pourquoi": "Ce site fabrique des tronçons de fuselage assemblés à Toulouse : sa capacité conditionne la cadence visée en 2028.",
-          "importance": 5,
+          "importance": 6,
           "rumeur": false,
           "source_nom": "Airbus (communiqué)",
           "source_url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-expands-operations-at-its-kinston-north-carolina-facility",
@@ -496,7 +512,7 @@
           "titre": "Satellites : la France presse Bruxelles d'autoriser la fusion Airbus, Thales et Leonardo",
           "resume": "Le ministre Philippe Baptiste attend la décision de l'autorité européenne de la concurrence sur le projet Bromo.",
           "pourquoi": "Sans ce feu vert, la société commune, prévue pour fin 2027 face aux rivaux américains et chinois, ne peut pas naître.",
-          "importance": 6,
+          "importance": 7,
           "rumeur": false,
           "source_nom": "Reuters (U.S. News)",
           "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-15/france-urges-swift-eu-approval-of-bromo-satellite-project",
@@ -512,7 +528,7 @@
           "titre": "Le deuxième A350F d'essai a volé, certification visée en 2027",
           "resume": "L'avion cargo MSN701 rejoint la campagne d'essais ; il doit surtout certifier la détection de fumée du pont principal.",
           "pourquoi": "Deux appareils se partagent désormais les essais, dont 300 heures prévues pour le premier et environ 110 pour le second.",
-          "importance": 7,
+          "importance": 8,
           "rumeur": false,
           "source_nom": "Airbus",
           "source_url": "https://www.airbus.com/en/newsroom/stories/2026-12-a350f-flight-test-campaign-steps-up-with-first-flight-of-second-aircraft",
@@ -527,26 +543,6 @@
             }
           ],
           "date_info": "2026-12-15"
-        },
-        {
-          "titre": "Airbus confie à Zéphyr & Borée son futur roulier à voile",
-          "resume": "Airbus retient l'armateur lorientais pour concevoir et exploiter un navire roulier de 170 mètres, attendu en 2029.",
-          "pourquoi": "Ce quatrième roulier doit transporter des tronçons d'A220 et d'A320 vers Montoir-de-Bretagne.",
-          "importance": 8,
-          "rumeur": false,
-          "source_nom": "Les Echos",
-          "source_url": "https://www.lesechos.fr/pme-regions/bretagne/zephyr-boree-retenu-pour-piloter-le-futur-navire-roulier-dairbus-2268305",
-          "autres_sources": [
-            {
-              "nom": "Mer et Marine",
-              "url": "https://www.meretmarine.com/fr/construction-navale/airbus-zephyr-boree-decroche-le-contrat-pour-un-nouveau-roulier-a-propulsion-velique"
-            },
-            {
-              "nom": "Le Marin",
-              "url": "https://lemarin.ouest-france.fr/shipping/airbus-designe-la-societe-lorientaise-zephyr-boree-pour-piloter-son-projet-de-roulier-a-propulsion-hybride-velique-et-gnl-46e52c22-f7e0-11f1-b219-3f5f3696a494"
-            }
-          ],
-          "date_info": "2026-12-18"
         }
       ]
     }
