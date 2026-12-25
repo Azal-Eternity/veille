@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "titre": "Veille du vendredi 25 décembre 2026",
-  "generated_at": "2026-12-25T13:03:16.357Z",
+  "generated_at": "2026-12-25T19:03:07.352Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -211,10 +211,26 @@
       "vide": false,
       "items": [
         {
+          "titre": "Google augmenterait les prix des Pixel 11 en Inde dès le 1er janvier",
+          "resume": "Selon la presse, Google relèverait de 10 000 à 15 000 roupies le prix des Pixel 11 en Inde au 1er janvier, sans confirmation officielle.",
+          "pourquoi": "La pénurie de mémoire due aux data centers d'IA renchérit les smartphones ; plusieurs marques ont déjà relevé leurs prix en Inde ce mois-ci.",
+          "importance": 1,
+          "rumeur": true,
+          "source_nom": "Business Standard",
+          "source_url": "https://www.business-standard.com/technology/tech-news/google-pixel-11-price-hike-india-january-2027-126122400258_1.html",
+          "autres_sources": [
+            {
+              "nom": "Digital Trends",
+              "url": "https://digitaltrends.com/phones/googles-pixel-11-lineup-is-getting-up-to-160-pricier-in-a-key-market-just-months-after-launch"
+            }
+          ],
+          "date_info": "2026-12-24"
+        },
+        {
           "titre": "Samsung viserait octobre 2027 pour ses lunettes connectées avec écran",
           "resume": "Selon The Bell, Samsung viserait octobre 2027 pour ses lunettes Android XR avec écran, nom de code Haean.",
           "pourquoi": "Elles se placeraient entre les lunettes Intelligent Eyewear sans écran et le casque Galaxy XR.",
-          "importance": 1,
+          "importance": 2,
           "rumeur": true,
           "source_nom": "9to5Google",
           "source_url": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
@@ -234,7 +250,7 @@
           "titre": "ChatGPT arrive sur Apple Watch avec les agents Dots d'OpenAI",
           "resume": "La première app ChatGPT pour Apple Watch permet de lire et répondre aux messages de son Dot, ou de l'appeler.",
           "pourquoi": "Elle exige watchOS 26, un abonnement payant et un Dot actif : les conversations ChatGPT classiques restent absentes de la montre.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "Gadgets & Wearables",
           "source_url": "https://gadgetsandwearables.com/2026/12/18/apple-watch-chatgpt-dots/",
@@ -254,7 +270,7 @@
           "titre": "Pixel 11a : un magasin australien dévoile l'appareil avant Google",
           "resume": "Un présentoir d'un magasin JB Hi-Fi montre le Pixel 11a avec puce Tensor G6 et plus de 36 heures d'autonomie ; Google n'a rien confirmé.",
           "pourquoi": "Si le visuel se confirme, le milieu de gamme de Google change de design avant son lancement officiel.",
-          "importance": 3,
+          "importance": 4,
           "rumeur": true,
           "source_nom": "9to5Google",
           "source_url": "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store",
