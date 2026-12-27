@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-27",
   "titre": "Veille du dimanche 27 décembre 2026",
-  "generated_at": "2026-12-27T13:03:16.136Z",
+  "generated_at": "2026-12-27T19:03:36.666Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -115,10 +115,30 @@
           "date_info": "2026-12-24"
         },
         {
+          "titre": "Mistral AI prévient des utilisateurs de Vibe d'un accès non autorisé à des sandboxes",
+          "resume": "Selon un e-mail du 24 décembre, un tiers a accédé à des sandboxes Vibe créées les 3 et 4 novembre ; Mistral dit avoir fermé les accès.",
+          "pourquoi": "Les utilisateurs notifiés doivent changer leurs identifiants et secrets et surveiller leur activité GitHub ; l'ampleur de l'exposition reste inconnue.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Fuites Infos",
+          "source_url": "https://fuitesinfos.fr/article/2026-12-24-mistral-ai",
+          "autres_sources": [
+            {
+              "nom": "ActuIA",
+              "url": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/"
+            },
+            {
+              "nom": "Cyberattaque.org",
+              "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/"
+            }
+          ],
+          "date_info": "2026-12-24"
+        },
+        {
           "titre": "Mistral lance Discovery, une équipe de recherche scientifique ouverte",
           "resume": "Mistral crée une équipe d’une douzaine de scientifiques, avec le CERN, le CNRS, l’INRIA, ASML et Samsung comme partenaires.",
           "pourquoi": "Mistral se positionne sur la science ouverte et souveraine, avec un jeu de données mathématiques ouvert annoncé.",
-          "importance": 3,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "Mistral AI",
           "source_url": "https://mistral.ai/news/mistral-discovery/",
@@ -134,7 +154,7 @@
           "titre": "SAP en négociations exclusives pour racheter la start-up française Pigment",
           "resume": "SAP a annoncé le 22 décembre des discussions exclusives avec les actionnaires de Pigment ; la conclusion est attendue au premier semestre 2027.",
           "pourquoi": "Une acquisition marquerait l’entrée d’une pépite française de l’IA de planification chez l’éditeur allemand, sans prix officiel à ce stade.",
-          "importance": 4,
+          "importance": 5,
           "rumeur": false,
           "source_nom": "Le Monde Informatique",
           "source_url": "https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise",
@@ -154,7 +174,7 @@
           "titre": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6",
           "resume": "Les deux modèles progressent en code et en travail professionnel ; Sonnet 5.6 devient le modèle par défaut des utilisateurs gratuits.",
           "pourquoi": "Le blocage de l'aide à la recherche en IA ne s'applique qu'à Opus 5.6 ; Elon Musk et Clément Delangue critiquent la mesure.",
-          "importance": 5,
+          "importance": 6,
           "rumeur": false,
           "source_nom": "CNBC",
           "source_url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
@@ -174,7 +194,7 @@
           "titre": "OpenAI dévoile GPT-6.2 Cyber et GPT-Ada, ouvert via le programme Voyager",
           "resume": "GPT-Ada, premier modèle du programme Voyager sur invitation, vise conception de puces et génie logiciel ; GPT-6.2 Cyber cible les failles.",
           "pourquoi": "L'accès aux modèles les plus puissants se restreint : GPT-6.2 Cyber est réservé à des chercheurs en sécurité approuvés.",
-          "importance": 6,
+          "importance": 7,
           "rumeur": false,
           "source_nom": "Fortune",
           "source_url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
@@ -194,7 +214,7 @@
           "titre": "Le Congrès américain envoie au président un texte durcissant les exportations de puces d'IA",
           "resume": "Le Congrès transmet à Donald Trump des contrôles à l'exportation de puces d'IA, après le trafic de puces avancées vers la Chine.",
           "pourquoi": "Les nouvelles restrictions vont peser sur Nvidia mais aussi sur le néerlandais ASML, selon Les Echos.",
-          "importance": 7,
+          "importance": 8,
           "rumeur": false,
           "source_nom": "Les Echos",
           "source_url": "https://www.lesechos.fr/tech-medias/hightech/le-congres-des-etats-unis-durcit-le-controle-des-exportations-de-puces-et-foule-aux-pieds-les-choix-de-leurope-2269066",
@@ -205,22 +225,6 @@
             }
           ],
           "date_info": "2026-12-22"
-        },
-        {
-          "titre": "Mistral lance Voxtral 3.1, quatre modèles de transcription et de voix",
-          "resume": "Mistral ouvre en préversion publique trois modèles de transcription et un de synthèse vocale, sans poids publics cette fois.",
-          "pourquoi": "Mistral affirme 37 % d'erreurs en moins qu'ElevenLabs Scribe v3, chiffre non confirmé de façon indépendante.",
-          "importance": 8,
-          "rumeur": false,
-          "source_nom": "Mistral AI (notes de version)",
-          "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
-          "autres_sources": [
-            {
-              "nom": "TestingCatalog",
-              "url": "https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models/"
-            }
-          ],
-          "date_info": "2026-12-21"
         }
       ]
     },
