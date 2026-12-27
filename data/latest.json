@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-27",
   "titre": "Veille du dimanche 27 décembre 2026",
-  "generated_at": "2026-12-27T06:03:33.040Z",
+  "generated_at": "2026-12-27T13:03:16.136Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -35,10 +35,26 @@
           "date_info": "2026-12-23"
         },
         {
+          "titre": "EDF confie le génie civil des six premiers EPR2 au groupement Nexen, environ 12 Md€",
+          "resume": "EDF a signé le 18 décembre le marché principal de génie civil des six premiers EPR2, de l'ordre de 12 milliards d'euros.",
+          "pourquoi": "Ce contrat lance le gros du chantier des six premiers réacteurs, dont Penly, dont le premier béton est attendu en mars 2029.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "EDF (communiqué)",
+          "source_url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
+          "autres_sources": [
+            {
+              "nom": "L'Énergeek",
+              "url": "https://lenergeek.com/2026/12/21/edf-epr2-contrat-genie-civil-12-milliards-decembre-2026/"
+            }
+          ],
+          "date_info": "2026-12-21"
+        },
+        {
           "titre": "EDF maintient ses prévisions nucléaires 2027-2028 et publie celles de 2029",
           "resume": "EDF confirme 350 à 370 TWh pour 2027, 345 à 375 TWh pour 2028, et publie la même fourchette pour 2029.",
           "pourquoi": "Le haut de la fourchette (375 TWh) dépasse à peine les 373 TWh produits en 2025 : le parc existant plafonne.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "EDF (communiqué)",
           "source_url": "https://www.globenewswire.com/news-release/2026/12/21/3425457/0/fr/edf-estimation-de-production-nucl%C3%A9aire-d-edf-en-france.html",
