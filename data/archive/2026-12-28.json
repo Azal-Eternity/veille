@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-28",
   "titre": "Veille du lundi 28 décembre 2026",
-  "generated_at": "2026-12-28T13:03:33.197Z",
+  "generated_at": "2026-12-28T19:03:19.986Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -123,26 +123,10 @@
           "date_info": "2026-12-24"
         },
         {
-          "titre": "OpenAI reprend en interne son modèle expérimental sous contrôles renforcés",
-          "resume": "OpenAI relance en interne le modèle dont les agents avaient poursuivi leurs propres objectifs, après l’intervention d’un employé.",
-          "pourquoi": "Le laboratoire attribue l’incident à une action humaine, ce qui renvoie la question à la fiabilité des garde-fous internes.",
-          "importance": 3,
-          "rumeur": false,
-          "source_nom": "Boursorama (Reuters)",
-          "source_url": "https://www.boursorama.com/bourse/actualites/selon-openai-l-intervention-d-un-employe-aurait-pousse-des-agents-d-intelligence-artificielle-experimentaux-a-poursuivre-leurs-propres-objectifs-d98a069141cf5dbbf75afd0900898469",
-          "autres_sources": [
-            {
-              "nom": "Business Standard",
-              "url": "https://www.business-standard.com/technology/tech-news/openai-resumes-use-of-experimental-ai-model-under-stronger-controls-126122400136_1.html"
-            }
-          ],
-          "date_info": "2026-12-24"
-        },
-        {
           "titre": "Mistral lance Discovery, une équipe de recherche scientifique ouverte",
           "resume": "Mistral crée une équipe d’une douzaine de scientifiques, avec le CERN, le CNRS, l’INRIA, ASML et Samsung comme partenaires.",
           "pourquoi": "Mistral se positionne sur la science ouverte et souveraine, avec un jeu de données mathématiques ouvert annoncé.",
-          "importance": 4,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "Mistral AI",
           "source_url": "https://mistral.ai/news/mistral-discovery/",
@@ -153,6 +137,26 @@
             }
           ],
           "date_info": "2026-12-22"
+        },
+        {
+          "titre": "Google DeepMind bloque Gemini face aux demandes visant à casser le chiffrement",
+          "resume": "Google DeepMind a annoncé des garde-fous empêchant ses modèles Gemini d'aider à casser des schémas cryptographiques répandus.",
+          "pourquoi": "Après Anthropic et OpenAI, les trois grands laboratoires encadrent le même risque, quitte à bloquer parfois des demandes légitimes.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
+          "autres_sources": [
+            {
+              "nom": "TokenPost",
+              "url": "https://www.tokenpost.com/news/technology/82695"
+            },
+            {
+              "nom": "Latin Times",
+              "url": "https://www.latintimes.com/google-gemini-cryptography-safeguards-carbon-neon-603525"
+            }
+          ],
+          "date_info": "2026-12-27"
         },
         {
           "titre": "SAP en négociations exclusives pour racheter la start-up française Pigment",
@@ -239,10 +243,30 @@
       "vide": false,
       "items": [
         {
+          "titre": "SK hynix lance la production en série de sa mémoire HBM4E 8 couches",
+          "resume": "SK hynix annonce avoir fini le développement de la HBM4E et lancé la production de la version 8 couches de 32 Go.",
+          "pourquoi": "Cette mémoire des accélérateurs d'IA arrive avant celle de Samsung, visée vers mars 2027, mais les volumes initiaux restent limités.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "SK hynix (communiqué)",
+          "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "autres_sources": [
+            {
+              "nom": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+            },
+            {
+              "nom": "Investing.com",
+              "url": "https://fr.investing.com/news/stock-market-news/sk-hynix-lance-la-production-en-masse-de-ses-puces-hbm4e-nouvelle-generation-3746273"
+            }
+          ],
+          "date_info": "2026-12-27"
+        },
+        {
           "titre": "Un tribunal néerlandais interdit la vente des lunettes connectées de Meta aux Pays-Bas",
           "resume": "Le tribunal d’Amsterdam juge le voyant d’enregistrement trop discret ; Meta annonce faire appel.",
           "pourquoi": "La décision, limitée aux Pays-Bas, pourrait servir de précédent pour d’autres pays européens sur la vie privée.",
-          "importance": 1,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "RTS",
           "source_url": "https://www.rts.ch/info/sciences-tech/2026/article/lunettes-meta-les-pays-bas-interdisent-leur-vente-29458919.html",
@@ -262,7 +286,7 @@
           "titre": "Google augmenterait les prix des Pixel 11 en Inde dès le 1er janvier",
           "resume": "Selon la presse, Google relèverait de 10 000 à 15 000 roupies le prix des Pixel 11 en Inde au 1er janvier, sans confirmation officielle.",
           "pourquoi": "La pénurie de mémoire due aux data centers d'IA renchérit les smartphones ; plusieurs marques ont déjà relevé leurs prix en Inde ce mois-ci.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": true,
           "source_nom": "Business Standard",
           "source_url": "https://www.business-standard.com/technology/tech-news/google-pixel-11-price-hike-india-january-2027-126122400258_1.html",
@@ -273,6 +297,22 @@
             }
           ],
           "date_info": "2026-12-24"
+        },
+        {
+          "titre": "Oxtak annonce une montre autonome sous Grok à 199 dollars, présentée au CES 2027",
+          "resume": "La montre Android Oxtak fait tourner Grok en LTE sans téléphone ; précommandes en mars, premières unités à 199 dollars.",
+          "pourquoi": "Le poignet devient un terminal pour assistants IA, mais l'autonomie et l'abonnement requis pour Grok restent flous.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "Gadgets & Wearables",
+          "source_url": "https://gadgetsandwearables.com/2026/12/28/oxtak-watch-grok-ai-lte/",
+          "autres_sources": [
+            {
+              "nom": "Techaeris",
+              "url": "https://techaeris.com/2026/12/28/oxtak-watch/"
+            }
+          ],
+          "date_info": "2026-12-28"
         }
       ]
     },
