@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-28",
-  "titre": "Veille du lundi 28 décembre 2026",
-  "generated_at": "2026-12-28T19:03:19.986Z",
+  "date": "2026-12-29",
+  "titre": "Veille du mardi 29 décembre 2026",
+  "generated_at": "2026-12-29T06:03:56.274Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -33,46 +33,6 @@
             }
           ],
           "date_info": "2026-12-23"
-        },
-        {
-          "titre": "EDF confie le génie civil des six premiers EPR2 au groupement Nexen, environ 12 Md€",
-          "resume": "EDF a signé le 18 décembre le marché principal de génie civil des six premiers EPR2, de l'ordre de 12 milliards d'euros.",
-          "pourquoi": "Ce contrat lance le gros du chantier des six premiers réacteurs, dont Penly, dont le premier béton est attendu en mars 2029.",
-          "importance": 2,
-          "rumeur": false,
-          "source_nom": "EDF (communiqué)",
-          "source_url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
-          "autres_sources": [
-            {
-              "nom": "L'Énergeek",
-              "url": "https://lenergeek.com/2026/12/21/edf-epr2-contrat-genie-civil-12-milliards-decembre-2026/"
-            }
-          ],
-          "date_info": "2026-12-21"
-        },
-        {
-          "titre": "EDF maintient ses prévisions nucléaires 2027-2028 et publie celles de 2029",
-          "resume": "EDF confirme 350 à 370 TWh pour 2027, 345 à 375 TWh pour 2028, et publie la même fourchette pour 2029.",
-          "pourquoi": "Le haut de la fourchette (375 TWh) dépasse à peine les 373 TWh produits en 2025 : le parc existant plafonne.",
-          "importance": 3,
-          "rumeur": false,
-          "source_nom": "EDF (communiqué)",
-          "source_url": "https://www.globenewswire.com/news-release/2026/12/21/3425457/0/fr/edf-estimation-de-production-nucl%C3%A9aire-d-edf-en-france.html",
-          "autres_sources": [
-            {
-              "nom": "Connaissance des énergies (AFP)",
-              "url": "https://www.connaissancedesenergies.org/afp/nucleaire-edf-confirme-ses-previsions-de-production-pour-2027-28-et-publie-celles-de-2029-261221"
-            },
-            {
-              "nom": "L'Énergeek",
-              "url": "https://lenergeek.com/2026/12/22/edf-production-nucleaire-2029-previsions-maintenance/"
-            },
-            {
-              "nom": "Les Echos",
-              "url": "https://www.lesechos.fr/industrie-services/energie-environnement/nucleaire-lecart-qui-ne-se-referme-pas-entre-lambition-dedf-et-sa-production-reelle-2269061"
-            }
-          ],
-          "date_info": "2026-12-21"
         }
       ]
     },
@@ -107,20 +67,20 @@
           "date_info": "2026-12-28"
         },
         {
-          "titre": "Sam Altman réclame une agence fédérale pour encadrer l'IA avancée",
-          "resume": "Le patron d'OpenAI juge que les modèles dépassent désormais l'humain sur certains points et propose une agence fédérale de supervision.",
-          "pourquoi": "Un dirigeant du secteur plaide lui-même pour un contrôle fédéral des développeurs de modèles de pointe, ce qui pèse sur le débat réglementaire américain.",
+          "titre": "Des chercheurs affirment qu'OpenAI et Anthropic ont allégé leurs tests de sécurité",
+          "resume": "Sept chercheurs l'affirment sous serment dans un procès de quatre procureurs généraux américains ; OpenAI et Anthropic contestent.",
+          "pourquoi": "Ces accusations, non jugées, alimentent la demande d'évaluations indépendantes obligatoires avant la sortie des modèles avancés.",
           "importance": 2,
           "rumeur": false,
-          "source_nom": "The Washington Times (AP)",
-          "source_url": "https://washingtontimes.com/news/2026/dec/24/sam-altman-openai-ceo-says-ai-hit-turning-point-urges-stronger",
+          "source_nom": "Reuters (via Yahoo Finance)",
+          "source_url": "https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html",
           "autres_sources": [
             {
-              "nom": "KSAT (AP)",
-              "url": "https://www.ksat.com/business/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/"
+              "nom": "The News International",
+              "url": "https://www.thenews.com.pk/latest/1429448-openai-anthropic-face-ai-safety-allegations-in-us-court-filings"
             }
           ],
-          "date_info": "2026-12-24"
+          "date_info": "2026-12-28"
         },
         {
           "titre": "Mistral lance Discovery, une équipe de recherche scientifique ouverte",
@@ -179,50 +139,10 @@
           "date_info": "2026-12-22"
         },
         {
-          "titre": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6",
-          "resume": "Les deux modèles progressent en code et en travail professionnel ; Sonnet 5.6 devient le modèle par défaut des utilisateurs gratuits.",
-          "pourquoi": "Le blocage de l'aide à la recherche en IA ne s'applique qu'à Opus 5.6 ; Elon Musk et Clément Delangue critiquent la mesure.",
-          "importance": 6,
-          "rumeur": false,
-          "source_nom": "CNBC",
-          "source_url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-          "autres_sources": [
-            {
-              "nom": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills"
-            },
-            {
-              "nom": "Digital Trends",
-              "url": "https://www.digitaltrends.com/computing/anthropic-claude-opus-5-6-sonnet-5-6-launch/"
-            }
-          ],
-          "date_info": "2026-12-21"
-        },
-        {
-          "titre": "OpenAI dévoile GPT-6.2 Cyber et GPT-Ada, ouvert via le programme Voyager",
-          "resume": "GPT-Ada, premier modèle du programme Voyager sur invitation, vise conception de puces et génie logiciel ; GPT-6.2 Cyber cible les failles.",
-          "pourquoi": "L'accès aux modèles les plus puissants se restreint : GPT-6.2 Cyber est réservé à des chercheurs en sécurité approuvés.",
-          "importance": 7,
-          "rumeur": false,
-          "source_nom": "Fortune",
-          "source_url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
-          "autres_sources": [
-            {
-              "nom": "Korea Times",
-              "url": "https://www.koreatimes.co.kr/world/20261222/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script"
-            },
-            {
-              "nom": "Digit",
-              "url": "https://www.digit.in/news/general/openai-unveils-gpt-62-cyber-ai-model-introduces-voyager-programme-with-access-to-gpt-ada-check-details.html"
-            }
-          ],
-          "date_info": "2026-12-21"
-        },
-        {
           "titre": "Le Congrès américain envoie au président un texte durcissant les exportations de puces d'IA",
           "resume": "Le Congrès transmet à Donald Trump des contrôles à l'exportation de puces d'IA, après le trafic de puces avancées vers la Chine.",
           "pourquoi": "Les nouvelles restrictions vont peser sur Nvidia mais aussi sur le néerlandais ASML, selon Les Echos.",
-          "importance": 8,
+          "importance": 6,
           "rumeur": false,
           "source_nom": "Les Echos",
           "source_url": "https://www.lesechos.fr/tech-medias/hightech/le-congres-des-etats-unis-durcit-le-controle-des-exportations-de-puces-et-foule-aux-pieds-les-choix-de-leurope-2269066",
@@ -263,10 +183,26 @@
           "date_info": "2026-12-27"
         },
         {
+          "titre": "Galaxy S27 Ultra : une fuite évoque cinq coloris et une présentation en février 2027",
+          "resume": "Selon des fuites, Samsung présenterait la série Galaxy S27 en février 2027 ; la marque n'a rien confirmé.",
+          "pourquoi": "Des dossiers réglementaires thaïlandais listent quatre modèles, dont un S27 Pro inédit, selon ces fuites non confirmées.",
+          "importance": 2,
+          "rumeur": true,
+          "source_nom": "9to5Google",
+          "source_url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+          "autres_sources": [
+            {
+              "nom": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/Samsung-Galaxy-S27-Ultra-Unpacked-launch-window-and-final-colors-leak.1489714.0.html"
+            }
+          ],
+          "date_info": "2026-12-26"
+        },
+        {
           "titre": "Un tribunal néerlandais interdit la vente des lunettes connectées de Meta aux Pays-Bas",
           "resume": "Le tribunal d’Amsterdam juge le voyant d’enregistrement trop discret ; Meta annonce faire appel.",
           "pourquoi": "La décision, limitée aux Pays-Bas, pourrait servir de précédent pour d’autres pays européens sur la vie privée.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "RTS",
           "source_url": "https://www.rts.ch/info/sciences-tech/2026/article/lunettes-meta-les-pays-bas-interdisent-leur-vente-29458919.html",
@@ -286,7 +222,7 @@
           "titre": "Google augmenterait les prix des Pixel 11 en Inde dès le 1er janvier",
           "resume": "Selon la presse, Google relèverait de 10 000 à 15 000 roupies le prix des Pixel 11 en Inde au 1er janvier, sans confirmation officielle.",
           "pourquoi": "La pénurie de mémoire due aux data centers d'IA renchérit les smartphones ; plusieurs marques ont déjà relevé leurs prix en Inde ce mois-ci.",
-          "importance": 3,
+          "importance": 4,
           "rumeur": true,
           "source_nom": "Business Standard",
           "source_url": "https://www.business-standard.com/technology/tech-news/google-pixel-11-price-hike-india-january-2027-126122400258_1.html",
@@ -302,7 +238,7 @@
           "titre": "Oxtak annonce une montre autonome sous Grok à 199 dollars, présentée au CES 2027",
           "resume": "La montre Android Oxtak fait tourner Grok en LTE sans téléphone ; précommandes en mars, premières unités à 199 dollars.",
           "pourquoi": "Le poignet devient un terminal pour assistants IA, mais l'autonomie et l'abonnement requis pour Grok restent flous.",
-          "importance": 4,
+          "importance": 5,
           "rumeur": false,
           "source_nom": "Gadgets & Wearables",
           "source_url": "https://gadgetsandwearables.com/2026/12/28/oxtak-watch-grok-ai-lte/",
@@ -351,36 +287,20 @@
       "vide": false,
       "items": [
         {
-          "titre": "Livraisons : il manque encore environ 90 avions à Airbus pour son objectif 2026",
-          "resume": "Selon Cirium, compilé par Citi, Airbus a livré 780 avions au 21 décembre, dont 71 en décembre, pour un objectif de 870.",
-          "pourquoi": "Estimation d'analystes, pas bilan officiel : il faudrait livrer environ 90 appareils en dix jours ; le chiffre officiel sort en janvier.",
+          "titre": "Airbus aurait livré environ 797 avions au 25 décembre, loin de son objectif de 870",
+          "resume": "Selon l'estimation indépendante d'Air Data News, 73 livraisons seraient nécessaires en six jours ; le bilan officiel paraîtra en janvier.",
+          "pourquoi": "Même le bas de la fourchette, 850 avions, exigerait un mois de décembre record, selon le même décompte.",
           "importance": 1,
           "rumeur": false,
-          "source_nom": "Option Finance",
-          "source_url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-22-airbus-doit-encore-livrer-90-appareils-pour-atteindre-lobjectif-annuel.html",
+          "source_nom": "Air Data News (estimation)",
+          "source_url": "https://www.airdatanews.com/airbus-nears-year-end-with-more-than-70-aircraft-deliveries-still-needed-to-hit-2026-target/",
           "autres_sources": [
             {
-              "nom": "Boursorama",
-              "url": "https://www.boursorama.com/bourse/actualites/airbus-doit-encore-livrer-90-appareils-pour-atteindre-l-objectif-annuel-47f50bbf01a2a74e90476d44dab72d59"
+              "nom": "Option Finance",
+              "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-22-airbus-doit-encore-livrer-90-appareils-pour-atteindre-lobjectif-annuel.html"
             }
           ],
-          "date_info": "2026-12-22"
-        },
-        {
-          "titre": "Airbus livre à VietJet son premier A330neo, 389 sièges",
-          "resume": "VietJet reçoit son premier A330neo, un gros-porteur de 389 sièges, selon le Journal de l’Aviation et Idéal Investisseur.",
-          "pourquoi": "Cette livraison de décembre compte dans le sprint de fin d’année qu’Airbus doit réussir pour approcher son objectif de livraisons 2026.",
-          "importance": 2,
-          "rumeur": false,
-          "source_nom": "Le Journal de l’Aviation",
-          "source_url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/vietjet-recoit-son-1er-airbus-a330neo-20261221.html",
-          "autres_sources": [
-            {
-              "nom": "Idéal Investisseur",
-              "url": "https://www.ideal-investisseur.fr/actions-b/airbus-livre-a-vietjet-son-premier-a330neo-un-gros-porteur-de-389-sieges/32163.html"
-            }
-          ],
-          "date_info": "2026-12-21"
+          "date_info": "2026-12-26"
         }
       ]
     }
