@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-29",
   "titre": "Veille du mardi 29 décembre 2026",
-  "generated_at": "2026-12-29T06:03:56.274Z",
+  "generated_at": "2026-12-29T13:03:17.453Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -301,6 +301,22 @@
             }
           ],
           "date_info": "2026-12-26"
+        },
+        {
+          "titre": "Airbus achève la première tranche de son rachat d'actions, près de 600 M€",
+          "resume": "Airbus a racheté 3 008 454 actions pour près de 600 M€ du 9 novembre au 23 décembre.",
+          "pourquoi": "Le groupe prévoit d'annuler ces actions ; la suite du programme de 5 Md€ dépend de l'approbation des actionnaires.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "Option Finance",
+          "source_url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-29-airbus-acheve-la-1ere-tranche-de-son-programme-de-rachat-dactions.html",
+          "autres_sources": [
+            {
+              "nom": "Boursorama",
+              "url": "https://boursorama.com/bourse/actualites/airbus-acheve-la-1ere-tranche-de-son-programme-de-rachat-d-actions-5df26e012537dee846abc5706f7fb2d5"
+            }
+          ],
+          "date_info": "2026-12-29"
         }
       ]
     }
