@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-30",
   "titre": "Veille du mercredi 30 décembre 2026",
-  "generated_at": "2026-12-30T06:03:41.211Z",
+  "generated_at": "2026-12-30T13:03:46.311Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -71,10 +71,30 @@
           "date_info": "2026-12-28"
         },
         {
+          "titre": "Google reconnaît le vol du code de deux modèles Gemini lors d'une intrusion à Noël",
+          "resume": "Un pirate a copié le code de deux modèles Gemini les 24 et 25 décembre ; Google dit n'avoir vu aucune altération des modèles.",
+          "pourquoi": "Google ignore encore ce qui a été exfiltré précisément : l'intrusion montre que les laboratoires d'IA sont des cibles de choix.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "France 24",
+          "source_url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+          "autres_sources": [
+            {
+              "nom": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+            },
+            {
+              "nom": "Les Echos",
+              "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/google-victime-dune-cyberattaque-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia-2269760"
+            }
+          ],
+          "date_info": "2026-12-29"
+        },
+        {
           "titre": "Les patrons de cinq géants de l'IA convoqués au Congrès américain le 9 février",
           "resume": "Musk, Altman, Amodei, Pichai et Zuckerberg doivent témoigner devant la commission de l'Énergie et du Commerce de la Chambre, selon Reuters.",
           "pourquoi": "Le Congrès, qui n'a guère encadré l'IA jusqu'ici, pourrait préparer des règles fédérales, face à une Maison-Blanche favorable à un cadre léger.",
-          "importance": 2,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "US News (Reuters)",
           "source_url": "https://www.usnews.com/news/technology/articles/2026-12-29/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow",
@@ -94,7 +114,7 @@
           "titre": "Anthropic s'excuse après un test de collecte de données d'appareils dans Claude Desktop",
           "resume": "Le test, mené du 15 au 27 décembre auprès de moins de 10 % des comptes, collectait plus de 130 données ; Anthropic l'arrête et les supprime.",
           "pourquoi": "Un test antifraude non annoncé a provoqué une polémique sur la vie privée ; Anthropic promet plus de transparence pour les prochains.",
-          "importance": 3,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "CyberScoop",
           "source_url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
@@ -114,7 +134,7 @@
           "titre": "Des chercheurs affirment qu'OpenAI et Anthropic ont allégé leurs tests de sécurité",
           "resume": "Sept chercheurs l'affirment sous serment dans un procès de quatre procureurs généraux américains ; OpenAI et Anthropic contestent.",
           "pourquoi": "Ces accusations, non jugées, alimentent la demande d'évaluations indépendantes obligatoires avant la sortie des modèles avancés.",
-          "importance": 4,
+          "importance": 5,
           "rumeur": false,
           "source_nom": "Reuters (via Yahoo Finance)",
           "source_url": "https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html",
@@ -130,7 +150,7 @@
           "titre": "Google DeepMind bloque Gemini face aux demandes visant à casser le chiffrement",
           "resume": "Google DeepMind a annoncé des garde-fous empêchant ses modèles Gemini d'aider à casser des schémas cryptographiques répandus.",
           "pourquoi": "Après Anthropic et OpenAI, les trois grands laboratoires encadrent le même risque, quitte à bloquer parfois des demandes légitimes.",
-          "importance": 5,
+          "importance": 6,
           "rumeur": false,
           "source_nom": "Yahoo Finance",
           "source_url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
@@ -328,5 +348,5 @@
       ]
     }
   ],
-  "a_retenir": "Mistral AI confirme une intrusion dans des sandboxes Vibe ; les patrons de cinq géants de l'IA sont convoqués au Congrès américain le 9 février."
+  "a_retenir": "Google reconnaît le vol du code de deux modèles Gemini ; Mistral AI confirme une intrusion dans des sandboxes Vibe ; cinq patrons de l'IA sont convoqués au Congrès."
 }
