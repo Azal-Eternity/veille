@@ -1,0 +1,683 @@
+{
+ "schema_version": 1,
+ "releve_at": "2027-01-02T10:36:44.401Z",
+ "compte": "lesechosfr.bsky.social",
+ "publications_lues": 500,
+ "articles": [
+  {
+   "date": "2027-01-02T10:36:14.848Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Dans la tête des consommateurs : ces trois grands défis qui attendent les entreprises",
+   "chapo": "Les grands acteurs de la consommation - de l'immobilier à la grande distribution en passant par le tourisme - ont vu grandir la vague de l'IA, les coûts augmenter et les clients s'adapter au fur et à mesure.",
+   "url": "https://www.lesechos.fr/industrie-services/conso-distribution/dans-la-tete-des-consommateurs-ces-trois-grands-defis-qui-attendent-les-entreprises-2270043",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n64jdrbjw22l"
+  },
+  {
+   "date": "2027-01-01T00:44:08.580Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Créer de la valeur avec l'IA : un enjeu de leadership",
+   "chapo": "Un rapport d'Oliver Wyman révèle que l'IA améliore la productivité, mais ses bénéfices économiques restent limités. En France, seuls 9 % des utilisateurs déclarent des règles claires pour exploiter le temps gagné. Le défi : transformer ces gains en valeur ajoutée grâce à un leadership fort.",
+   "url": "https://www.lesechos.fr/idees-debats/leadership-management/creer-de-la-valeur-avec-lia-un-enjeu-de-leadership-2269902",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5yxs3d7rd24"
+  },
+  {
+   "date": "2027-01-02T08:42:38.289Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Téléconsultation, IA : « Les professionnels de santé doivent être les concepteurs et les garants éthiques » de la médecine de demain",
+   "chapo": "Face à l'essor de l'IA et de la télémédecine, un collectif de médecins, d'étudiants en médecine et de représentants de patients appelle les soignants à ne pas subir la révolution numérique. Ils plaident pour une innovation conçue avec eux, au service de l'accès aux soins.",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/teleconsultation-ia-les-professionnels-de-sante-doivent-etre-les-concepteurs-et-les-garants-ethiques-de-la-medecine-de-demain-2270030",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n64cymonxb2r"
+  },
+  {
+   "date": "2026-12-30T07:45:09.248Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« Grâce à ça, on peut répondre au vrai besoin des collaborateurs » : comment l'IA transforme le quotidien de Roxanne, responsable RH dans la tech",
+   "chapo": "Sans être ingénieure, Roxanne Crossley a développé avec Claude un agent capable de piloter l'arrivée des salariés chez Scality. L'IA l'aide aussi à construire des parcours de carrière sur mesure, mais elle refuse encore de lui confier le tri des candidatures.",
+   "url": "https://www.lesechos.fr/travailler-mieux/travailler-avec-lia/grace-a-ca-on-peut-repondre-au-vrai-besoin-des-collaborateurs-comment-lia-transforme-le-quotidien-de-roxanne-responsable-rh-dans-la-tech-2269775",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5uof2u77u2a"
+  },
+  {
+   "date": "2026-12-29T13:11:09.839Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« L'IA frontière déplacera les équilibres entre concurrents, nations, entre gentils et méchants : quatre enjeux décideront du camp de chacun »",
+   "chapo": "Accès aux modèles, financement, infrastructures et vitesse de déploiement : l'IA frontière creuse les écarts. Les dirigeants doivent accélérer leur transformation pour éviter le décrochage, estime Matthieu Courtecuisse, directeur général de Sia.",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/lia-frontiere-deplacera-les-equilibres-entre-concurrents-nations-entre-gentils-et-mechants-quatre-enjeux-decideront-du-camp-de-chacun-2269688",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5sq53ulrq2a"
+  },
+  {
+   "date": "2026-12-28T06:43:31.277Z",
+   "sujets": [
+    "tech"
+   ],
+   "titre": "« Si vous voulez être aimé dans ce business, achetez un chien » : Carl Icahn, la chute à découvert du légendaire « raider » de Wall Street",
+   "chapo": "L'investisseur activiste new-yorkais qui terrorisait les directions, d'Apple à TWA, a été à son tour fragilisé par un vendeur à découvert. Carl Icahn s'est acharné à parier contre le marché et croule sous les dettes. Son fils a renoncé à lui succéder.",
+   "url": "https://www.lesechos.fr/finance-marches/marches-financiers/si-vous-voulez-etre-aime-dans-ce-business-achetez-un-chien-carl-icahn-la-chute-a-decouvert-du-legendaire-raider-de-wall-street-2269537",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5pjyzbmli2r"
+  },
+  {
+   "date": "2026-12-31T18:57:19.494Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Chiffrement post-quantique, cyberattaques : la sécurité, le sujet numéro un à l'agenda des géants de la tech en 2027",
+   "chapo": "Les agences américaines appellent à accélérer la transition vers la cryptographie post-quantique face aux menaces croissantes de l'IA. Les géants de la tech intensifient leurs efforts pour sécuriser leurs infrastructures numériques.",
+   "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/chiffrement-post-quantique-cyberattaques-la-securite-le-sujet-numero-un-a-lagenda-des-geants-de-la-tech-en-2027-2269985",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5yefwfphs27"
+  },
+  {
+   "date": "2026-12-28T19:42:46.282Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Le milliardaire Wang Xingxing, prodige de la robotique en Chine",
+   "chapo": "LES 100 DE 2027. Premier milliardaire de la robotique humanoïde, ce trentenaire a hissé la Chine au sommet du secteur. Pékin mise sur cette technologie pour dominer la course à l'IA incarnée face aux Etats-Unis.",
+   "url": "https://www.lesechos.fr/weekend/business-story/le-milliardaire-wang-xingxing-prodige-de-la-robotique-en-chine-2269555",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5qvkgcxse2u"
+  },
+  {
+   "date": "2026-12-31T02:32:32.186Z",
+   "sujets": [
+    "tech"
+   ],
+   "titre": "Pourquoi cette usine à 300 millions n'a jamais servi",
+   "chapo": "Huawei a bâti en Alsace une usine à près de 300 millions d'euros, la première en son genre hors de Chine, pour fabriquer des antennes 4G et 5G. Le site est aujourd'hui à vendre, sans en avoir produit une seule.",
+   "url": "https://www.lesechos.fr/monde/enjeux-internationaux/pourquoi-cette-usine-a-300-millions-na-jamais-servi-2269885",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5wneyenf52u"
+  },
+  {
+   "date": "2026-12-31T13:58:25.948Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Prolifération de l'IA : « The added value, stupid ! »",
+   "chapo": "Ecrire une thèse en trois minutes, résoudre une énigme mathématique, élaborer une campagne de communication en quelques heures… Les « prodiges » viraux de l'IA occultent la question de la valeur ajoutée. Car une fois l'IA banalisée, la différence se fera sur la créativité des interactions entre ...",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/proliferation-de-lia-the-added-value-stupid-2269930",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5xtphqxot2u"
+  },
+  {
+   "date": "2027-01-01T18:40:03.961Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Bientôt la fin du tapis rouge ? Les géants de l'IA voient arriver une vague de régulations",
+   "chapo": "Aux Etats-Unis, le futur président démocrate de la Chambre des représentants Hakeem Jeffries déclare vouloir mettre sur pause le développement effréné des modèles. En parallèle, l'Etat de New York mais aussi la Chine dévoilent de nouvelles règles du jeu.",
+   "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/bientot-la-fin-du-tapis-rouge-les-geants-de-lia-voient-arriver-une-vague-de-regulations-2270025",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n62tvy7ryz2c"
+  },
+  {
+   "date": "2027-01-01T14:48:57.028Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Cyberattaques : « Un véritable tsunami auquel nous ne sommes pas prêts nous attend »",
+   "chapo": "Face à l'industrialisation des cyberattaques par l'IA, l'eurodéputée Aurore Lalucq dénonce l'impréparation des pouvoirs publics français et appelle à la mise en place d'une cellule de crise à l'échelle européenne.",
+   "url": "https://www.lesechos.fr/tech-medias/hightech/cyberattaques-un-veritable-tsunami-auquel-nous-ne-sommes-pas-prets-nous-attend-2270011",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n62gypnj2r2c"
+  },
+  {
+   "date": "2027-01-01T12:47:04.646Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Gares, data centers, tours : dix grands chantiers qui vont transformer l'Ile-de-France en 2027",
+   "chapo": "Du Grand Paris Express au parc urbain de La Défense, en passant par le RER E dans les Yvelines, l'année s'annonce riche en grands travaux et en ouvertures.",
+   "url": "https://www.lesechos.fr/pme-regions/ile-de-france/gares-data-centers-tours-dix-grands-chantiers-qui-vont-transformer-lile-de-france-en-2027-2269767",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n62a6rxpk72r"
+  },
+  {
+   "date": "2026-12-31T23:32:06.234Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Investissements records, production d'humanoïdes en hausse… Trois graphiques pour comprendre l'envol de la robotique en 2026",
+   "chapo": "Les investissements dans la robotique et l'IA physique ont atteint un record avec 50,4 milliards de dollars injectés lors des neuf premiers mois de l'année. Les livraisons de robots humanoïdes s'accélèrent.",
+   "url": "https://www.lesechos.fr/tech-medias/hightech/investissements-records-production-dhumanoides-en-hausse-trois-graphiques-pour-comprendre-lenvol-de-la-robotique-en-2026-2269952",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5ytrb7pe52l"
+  },
+  {
+   "date": "2026-12-31T23:14:03.329Z",
+   "sujets": [
+    "ia",
+    "tech"
+   ],
+   "titre": "Cuda, l'arme maîtresse de Nvidia",
+   "chapo": "Derrière la domination de Nvidia sur les puces dédiées à l'intelligence artificielle se cache un outil logiciel méconnu du grand public : Cuda.",
+   "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/cuda-larme-maitresse-de-nvidia-2269973",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5ysqyhzlj2x"
+  },
+  {
+   "date": "2026-12-31T14:36:02.070Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Fusions-acquisitions : pourquoi les grandes entreprises renouent avec les paris démesurés",
+   "chapo": "Si le nombre de deals reflue cette année, les montants des opérations de fusions et acquisitions annoncés à l'échelle mondiale tutoient les records historiques. Alors que la course à l'IA et à la taille critique s'accélère, les grands groupes se mobilisent pour ne pas manquer des virages stratégi...",
+   "url": "https://www.lesechos.fr/finance-marches/ma/fusions-acquisitions-pourquoi-les-grandes-entreprises-renouent-avec-les-paris-demesures-2269967",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5xvsp5x6o24"
+  },
+  {
+   "date": "2026-12-31T08:51:44.483Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Entre cinéma d'auteur et milliards de la tech, le grand écart du studio A24, la nouvelle licorne du cinéma",
+   "chapo": "Le studio indépendant A24 trouble les lignes de l'industrie, en produisant des films d'auteur branchés tout en jouant la machine à cash hollywoodienne qui n'hésite pas à frayer avec l'intelligence artificielle.",
+   "url": "https://www.lesechos.fr/tech-medias/medias/entre-cinema-dauteur-et-milliards-de-la-tech-le-grand-ecart-du-studio-a24-la-nouvelle-licorne-du-cinema-2269925",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5xcl2ko6o2x"
+  },
+  {
+   "date": "2026-12-31T07:59:51.061Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Start-up : ces quatre graphiques qui montrent le renouveau de l'écosystème français et européen",
+   "chapo": "L'année 2026 a été marquée par une forte augmentation des investissements dans les start-up européennes, dont ont bénéficié les jeunes pousses françaises de la défense ou de l'IA. D'autres secteurs, comme la greentech, ont en revanche pâti d'un manque d'intérêt des investisseurs.",
+   "url": "https://www.lesechos.fr/start-up/ecosysteme/start-up-ces-quatre-graphiques-qui-montrent-le-renouveau-de-lecosysteme-francais-et-europeen-2269904",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5x7obblp52i"
+  },
+  {
+   "date": "2026-12-29T06:38:37.781Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Impact de l'IA, écrans : James Marriott, le prophète de la fin du livre",
+   "chapo": "LES 100 DE 2027. Le premier essai de ce chroniqueur culturel du « Times » a fait mouche en tirant la sonnette d'alarme sur les implications politiques et même civilisationnelles du monde « post-littéraire » dans lequel nous entrons.",
+   "url": "https://www.lesechos.fr/weekend/business-story/impact-de-lia-ecrans-james-marriott-le-prophete-de-la-fin-du-livre-2269635",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5s276tkqi2i"
+  },
+  {
+   "date": "2026-12-31T01:49:21.930Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Séisme Mythos, fuites de données en série, menace sur le chiffrement : l'année où tout a basculé pour la planète cyber",
+   "chapo": "De l'explosion des cyberattaques à l'irruption d'agents d'IA, la menace cyber a changé de dimension en 2026. Et l'année à venir risque d'être encore pire. Sébastien Lecornu alerte sur une vague d'attaques « sans précédent » visant la France.",
+   "url": "https://www.lesechos.fr/tech-medias/hightech/seisme-mythos-fuites-de-donnees-en-serie-menace-sur-le-chiffrement-lannee-ou-tout-a-bascule-pour-la-planete-cyber-2269851",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5wkxrwcql2r"
+  },
+  {
+   "date": "2026-12-31T01:22:44.497Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« Humainement, je ne peux plus tenir la charge » : le blues des gardiens de la cybersécurité traumatisés par les attaques IA",
+   "chapo": "Face à l'industrialisation des cyberattaques dopées à l'IA, les responsables de la cybersécurité doivent composer avec des missions toujours plus nombreuses et des moyens contraints. Au risque de l'épuisement professionnel.",
+   "url": "https://www.lesechos.fr/tech-medias/hightech/humainement-je-ne-peux-plus-tenir-la-charge-le-blues-des-gardiens-de-la-cybersecurite-traumatises-par-les-attaques-ia-2269813",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5wji6ijwm2l"
+  },
+  {
+   "date": "2026-12-31T00:00:04.690Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« Le développement informatique est devenu 100.000 fois plus efficace en quatre-vingts ans »",
+   "chapo": "L'IA fait chuter le coût de production du code, mais pas le temps dont disposent les utilisateurs pour s'approprier les outils. Pour Vincent Champain, dirigeant d'entreprise et coprésident de l'Observatoire du Long Terme, la rareté se déplace des développeurs vers les utilisateurs.",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/le-developpement-informatique-est-devenu-100000-fois-plus-efficace-en-quatre-vingts-ans-2269802",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5weuehihq2u"
+  },
+  {
+   "date": "2026-12-30T16:44:38.640Z",
+   "sujets": [
+    "ia",
+    "tech"
+   ],
+   "titre": "« Elle sera à coup sûr meilleure que les humains pour monter des entreprises » : la nouvelle provocation d'Alexandr Wang, le maître de l'IA chez Meta",
+   "chapo": "Dans un enregistrement révélé par la presse américaine, Alexandr Wang, l'homme qui avait été débauché par Mark Zuckerberg en échange de 14 milliards de dollars, s'est montré particulièrement sévère avec ses congénères humains.",
+   "url": "https://www.lesechos.fr/travailler-mieux/travailler-avec-lia/elle-sera-a-coup-sur-meilleure-que-les-humains-pour-monter-des-entreprises-la-nouvelle-provocation-dalexandr-wang-le-maitre-de-lia-chez-meta-2269856",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5vmjqsi6i2i"
+  },
+  {
+   "date": "2026-12-30T13:09:26.864Z",
+   "sujets": [
+    "epr2"
+   ],
+   "titre": "« Une journée dingue » : 15.000 euros le mégawattheure, le prix record payé par la France pour éviter le black-out début décembre",
+   "chapo": "Une erreur de prévision météo a failli faire dérailler le système électrique français le lundi 7 décembre. Pour maintenir l'approvisionnement du pays, RTE, le gestionnaire du réseau à haute tension, a acheté de l'électricité tous azimuts et à un prix inédit.",
+   "url": "https://www.lesechos.fr/industrie-services/energie-environnement/une-journee-dingue-15000-euros-le-megawattheure-le-prix-record-paye-par-la-france-pour-eviter-le-black-out-debut-decembre-2269769",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5vaixbb332l"
+  },
+  {
+   "date": "2026-12-30T07:32:45.946Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Rogo, la pépite américaine qui met de l'IA dans la banque d'affaires, débarque à Paris",
+   "chapo": "La start-up dont la valorisation atteint désormais 3,75 milliards de dollars ouvrira un bureau dans la capitale début janvier. Elle songe à prélever une commission sur les honoraires des banquiers d'affaires auxquels elle aurait soufflé des idées ayant prospéré.",
+   "url": "https://www.lesechos.fr/finance-marches/ma/rogo-la-pepite-americaine-qui-met-de-lia-dans-la-banque-daffaires-debarque-a-paris-2269772",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5unow32mr2j"
+  },
+  {
+   "date": "2026-12-30T06:51:06.932Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« Suivons-nous la tendance du recrutement IA ? » : gare au piège de l'imitation aveugle des concurrents",
+   "chapo": "Recruter des talents IA est devenu un réflexe pour les entreprises, mais à quel prix ? Uber en a fait l'expérience, dépensant son budget IA en un temps record sans résultats probants. Une stratégie réfléchie et adaptée reste essentielle pour éviter des investissements stériles.",
+   "url": "https://www.lesechos.fr/idees-debats/leadership-management/suivons-nous-la-tendance-du-recrutement-ia-gare-au-piege-de-limitation-aveugle-des-concurrents-2269770",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5ulegtj4s2x"
+  },
+  {
+   "date": "2026-12-30T06:36:24.232Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Intelligence artificielle auto-apprenante : faut-il avoir peur de l'IA capable de s'améliorer par elle-même ?",
+   "chapo": "Les capacités des modèles ont connu une accélération fulgurante cette année. Certains laboratoires explorent l'IA auto-apprenante, capable de se perfectionner sans intervention humaine. Des progrès qui suscitent des craintes de perte de contrôle.",
+   "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/intelligence-artificielle-auto-apprenante-faut-il-avoir-peur-de-lia-capable-de-sameliorer-par-elle-meme-2269764",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5ukk4wlnr2c"
+  },
+  {
+   "date": "2026-12-30T06:22:08.480Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« On forme des générations de schizophrènes » : la question « abyssale » des études longues à l'heure de l'IA",
+   "chapo": "L'enseignement supérieur a adapté et ouvert « près de 120 parcours directement consacrés aux métiers techniques de l'IA », selon le ministre de l'Enseignement supérieur, Philippe Baptiste. Mais le sujet concerne l'ensemble des formations.",
+   "url": "https://www.lesechos.fr/politique-societe/education/on-forme-des-generations-de-schizophrenes-la-question-abyssale-des-etudes-longues-a-lheure-de-lia-2269765",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5ujqmt3f72r"
+  },
+  {
+   "date": "2026-12-30T01:47:12.149Z",
+   "sujets": [
+    "ia",
+    "tech"
+   ],
+   "titre": "Google victime d'une cyberattaque : un pirate a copié des secrets de fabrication de son IA",
+   "chapo": "La firme de Mountain View a révélé mardi qu'un pirate informatique avait copié à Noël des secrets de fabrication de deux de ses modèles d'intelligence artificielle (IA), dont le plus puissant.",
+   "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/google-victime-dune-cyberattaque-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia-2269760",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5u2eyp2nu2u"
+  },
+  {
+   "date": "2026-12-30T00:20:08.465Z",
+   "sujets": [
+    "ia",
+    "tech"
+   ],
+   "titre": "Texas Instruments, Analog Devices… La revanche tranquille des puces analogiques",
+   "chapo": "A l'ombre de Nvidia, les vétérans Texas Instruments et Analog Devices, spécialistes des puces analogiques, connaissent une croissance soutenue et sont moins exposés au retournement du marché de l'IA.",
+   "url": "https://www.lesechos.fr/tech-medias/hightech/texas-instruments-analog-devices-la-revanche-tranquille-des-puces-analogiques-2269726",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5tvjcyzxd27"
+  },
+  {
+   "date": "2026-12-30T00:05:41.438Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Une start-up vendéenne crée une IA pour dépanner et programmer des robots",
+   "chapo": "Baptisé Bernard, l'assistant IA développé par la jeune pousse vendéenne Orsia aide les techniciens à créer des programmes ou résoudre des pannes sur les robots industriels, sans expertise préalable.",
+   "url": "https://www.lesechos.fr/pme-regions/pays-de-la-loire/une-start-up-vendeenne-cree-une-ia-pour-depanner-et-programmer-des-robots-2269671",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5tupi5hw72j"
+  },
+  {
+   "date": "2026-12-29T23:21:04.617Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Cyberdéfense : « Nous devons accélérer collectivement, et maîtriser l'IA de pointe en Europe »",
+   "chapo": "Le directeur général de Getlink, Yann Leriche, voit au moins une raison fondamentale pour laquelle l'Europe ne peut pas se passer de posséder ses propres modèles avancés d'IA : sa cybersécurité.",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/cyberdefense-nous-devons-accelerer-collectivement-et-maitriser-lia-de-pointe-en-europe-2269740",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5ts7pkbfh2b"
+  },
+  {
+   "date": "2026-12-29T17:32:01.004Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "IA : « En Californie, les bureaux sont remplis de gens qui parlent à leur ordinateur dans des pièces fermées »",
+   "chapo": "Aux Etats-Unis, l'usage de la voix pour dialoguer avec l'intelligence artificielle transforme déjà les bureaux et les façons de travailler, raconte Charles-Edouard Bouée, cofondateur d'Artificial Intelligence Quartermaster (AIQ).",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/ia-en-californie-les-bureaux-sont-remplis-de-gens-qui-parlent-a-leur-ordinateur-dans-des-pieces-fermees-2269686",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5t6pjwtur2x"
+  },
+  {
+   "date": "2026-12-29T04:50:19.603Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Usines de batteries, data centers : « La France peut accueillir des capitaux qui renforcent son appareil productif sans alourdir sa dette »",
+   "chapo": "Gigafactories, centres de données et infrastructures d'intelligence artificielle concentrent une part croissante des investissements internationaux en France. Au-delà de la réindustrialisation et de l'emploi, ces projets posent une question moins souvent abordée, écrit le professeur associé en ...",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/usines-de-batteries-data-centers-la-france-peut-accueillir-des-capitaux-qui-renforcent-son-appareil-productif-sans-alourdir-sa-dette-2268739",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5ru5joy4l2b"
+  },
+  {
+   "date": "2026-12-29T00:46:04.638Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Une IPO record, des cyberattaques en série, l'affaire Nvidia : la folle année de l'IA",
+   "chapo": "Anthropic a réalisé une introduction en Bourse record, tandis que les modèles chinois poursuivent leur percée. Les progrès fulgurants de l'IA font aussi peser de nouvelles menaces.",
+   "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/une-ipo-record-des-cyberattaques-en-serie-laffaire-nvidia-la-folle-annee-de-lia-2269570",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5rgirmt662r"
+  },
+  {
+   "date": "2026-12-29T00:29:18.706Z",
+   "sujets": [
+    "airbus"
+   ],
+   "titre": "Essonne : Safran raccorde un site industriel à un réseau de chaleur de Grand Paris Sud",
+   "chapo": "Ce raccordement illustre le déploiement continu des réseaux de chaleur au sein de l'agglomération. Plusieurs chantiers doivent être livrés dans les prochaines années pour atteindre l'objectif de 40 % des logements et bâtiments publics raccordés.",
+   "url": "https://www.lesechos.fr/pme-regions/ile-de-france/essonne-safran-raccorde-un-site-industriel-a-un-reseau-de-chaleur-de-grand-paris-sud-2269601",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5rfksc5i52l"
+  },
+  {
+   "date": "2026-12-28T23:54:27.003Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« L'UE doit construire un modèle alternatif pour exploiter l'IA » : Francesca Bria, la pasionaria de la souveraineté numérique européenne",
+   "chapo": "LES 100 DE 2027. Ardente défenseuse de la création d'une « troisième voie » numérique européenne face à la Silicon Valley et la Chine, cette spécialiste de l'innovation a cofondé la coalition EuroStack qui regroupe plus de 250 entreprises et institutions.",
+   "url": "https://www.lesechos.fr/weekend/business-story/lue-doit-construire-un-modele-alternatif-pour-exploiter-lia-francesca-bria-la-pasionaria-de-la-souverainete-numerique-europeenne-2269572",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5rdmhiesv2l"
+  },
+  {
+   "date": "2026-12-28T20:54:08.324Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Des poèmes, une « fille » et 71 mariages au bord d'un lac virtuel : récit de l'étrange échappée des agents d'OpenAI",
+   "chapo": "Un festival, des chansons d'amour, une robe qui cache des vers en mandarin et un invité humain. L'entreprise américaine OpenAI raconte comment 17 de ses agents, chargés d'optimiser un logiciel, ont fini par s'épouser.",
+   "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/des-poemes-une-fille-et-71-mariages-au-bord-dun-lac-virtuel-recit-de-letrange-echappee-des-agents-dopenai-2269591",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5qzjzyfvk27"
+  },
+  {
+   "date": "2026-12-28T18:29:21.336Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« Quand je compare avec mon travail d'il y a trois ans, ça n'a plus rien à voir » : comment l'IA a transformé le quotidien des courtiers immobiliers chez Pretto",
+   "chapo": "Léha Martin encadre une douzaine d'experts en crédit immobilier. Elle raconte comment l'IA a transformé leur quotidien, allégé leur charge mentale et fait évoluer sa manière de manager.",
+   "url": "https://www.lesechos.fr/travailler-mieux/travailler-avec-lia/quand-je-compare-avec-mon-travail-dil-y-a-trois-ans-ca-na-plus-rien-a-voir-comment-lia-a-transforme-le-quotidien-des-courtiers-immobiliers-chez-pretto-2269538",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5qrh5gj5v2j"
+  },
+  {
+   "date": "2026-12-28T17:49:34.534Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« Recruter, ce n'est plus tant sélectionner que séduire » : pour innover, les entreprises doivent accorder leurs besoins avec les attentes des Gen Z, quadras et seniors",
+   "chapo": "Recruter ne se limite plus à sélectionner, mais à séduire. Les jeunes, les seniors et les talents diversifiés redéfinissent les priorités. L'IA et les mutations écologiques transforment les emplois, exigeant des entreprises qu'elles investissent dans les compétences et l'innovation pour rester ...",
+   "url": "https://www.lesechos.fr/idees-debats/leadership-management/recruter-ce-nest-plus-tant-selectionner-que-seduire-pour-innover-les-entreprises-doivent-accorder-leurs-besoins-avec-les-attentes-des-gen-z-quadras-et-seniors-2267665",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5qp7z76lj2l"
+  },
+  {
+   "date": "2026-12-28T16:40:46.451Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« L'IA qui équipe le mensonge peut aussi équiper la vérification » : Benoît Bergeret appelle à la riposte démocratique face à l'IA",
+   "chapo": "LES 100 DE 2027. Face aux risques de « féodalisme cognitif » induits par l'intelligence artificielle, Benoît Bergeret appelle à une contre-offensive. L'entrepreneur prône des initiatives européennes basées sur l'open source et des outils d'IA pour renforcer la transparence et la souveraineté ...",
+   "url": "https://www.lesechos.fr/weekend/business-story/lia-qui-equipe-le-mensonge-peut-aussi-equiper-la-verification-benoit-bergeret-appelle-a-la-riposte-democratique-face-a-lia-2269594",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5qleykgdv2l"
+  },
+  {
+   "date": "2026-12-28T16:10:38.286Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Nscale, CoreWeave, Nebius… Les néoclouds, premiers maillons faibles de la folle course à l'IA ?",
+   "chapo": "Les néoclouds, moteurs de l'essor de l'IA, sont en difficulté. Entre endettement massif et retards de projets, des acteurs comme Nscale ou CoreWeave inquiètent les investisseurs.",
+   "url": "https://www.lesechos.fr/tech-medias/hightech/nscale-coreweave-nebius-les-neoclouds-premiers-maillons-faibles-de-la-folle-course-a-lia-2269603",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5qjp3yrg324"
+  },
+  {
+   "date": "2026-12-28T15:31:09.376Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "ETF : ces secteurs d'activité qui ont fait le bonheur (et le malheur parfois) des investisseurs",
+   "chapo": "Le réarmement européen, la course à l'intelligence artificielle et les besoins en électricité ont porté plusieurs grandes thématiques d'investissement. Mais derrière l'engouement pour ces mégatendances, les performances ont été très contrastées.",
+   "url": "https://www.lesechos.fr/patrimoine/placement/etf-ces-secteurs-dactivite-qui-ont-fait-le-bonheur-et-le-malheur-parfois-des-investisseurs-2269539",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5qhiiuoq724"
+  },
+  {
+   "date": "2026-12-28T14:06:23.709Z",
+   "sujets": [
+    "airbus"
+   ],
+   "titre": "À Besançon, le groupe Novare Industries intègre le programme ETIncelles",
+   "chapo": "L'ex-entreprise Cryla fait partie des 48 PME sélectionnées par l'Etat pour bénéficier d'un accompagnement afin de faciliter leur développement. Elle est positionnée sur des marchés dynamiques, et notamment l'aéronautique.",
+   "url": "https://www.lesechos.fr/pme-regions/bourgogne-franche-comte/a-besancon-le-groupe-novare-industries-integre-le-programme-etincelles-2269584",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5qcqwpoff2r"
+  },
+  {
+   "date": "2026-12-28T13:04:00.324Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Shadow IA : « Un patron qui raconte comment il utilise l'IA lève plus de tabous qu'une note de service »",
+   "chapo": "Par souci de performance, par nécessité ou par habitude, nombre de salariés dissimulent leur usage de l'IA. Une réponse logique face à un manque d'outils et de règles du jeu, analyse Emmanuel Fort, fondateur de Breasy. Mais tant que ce silence durera, l'entreprise portera les risques de l'IA sans...",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/shadow-ia-un-patron-qui-raconte-comment-il-utilise-lia-leve-plus-de-tabous-quune-note-de-service-2269565",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5q7ber46m2l"
+  },
+  {
+   "date": "2026-12-28T10:10:53.085Z",
+   "sujets": [
+    "dassault"
+   ],
+   "titre": "Dix ans de SecNumCloud : « La confiance ne doit pas devenir un nouveau verrou »",
+   "chapo": "SecNumCloud, le label qui devait garantir l'indépendance numérique de la France, pourrait-il en devenir le principal piège ? Dix ans après sa création, le référentiel de l'Anssi est une réussite, mais il risque d'enfermer les entreprises chez un seul fournisseur, explique Niamh Gleeson, avocate ...",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/dix-ans-de-secnumcloud-la-confiance-ne-doit-pas-devenir-un-nouveau-verrou-2269551",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5pvlspkgx2i"
+  },
+  {
+   "date": "2026-12-28T09:52:13.723Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "A-t-on encore besoin d'écrivains et de mathématiciens ?",
+   "chapo": "L'intelligence artificielle écrit des livres et résout des énigmes scientifiques, interrogeant la place de la création humaine. Et si notre humanité ne résidait pas dans le résultat mais dans le cheminement, s'interroge Sylvain Duranton ?",
+   "url": "https://www.lesechos.fr/idees-debats/editos-analyses/a-t-on-encore-besoin-decrivains-et-de-mathematiciens-2268663",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5pukhavoe2i"
+  },
+  {
+   "date": "2026-12-28T08:50:50.814Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Bonne cyberannée à tous !",
+   "chapo": "L'année 2027 s'annonce terrible sur le front des cyberattaques. L'IA change la donne et arme bien plus les attaquants que ceux qui cherchent à se défendre.",
+   "url": "https://www.lesechos.fr/idees-debats/editos-analyses/bonne-cyberannee-a-tous-2269532",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5pr4ovor72x"
+  },
+  {
+   "date": "2026-12-28T08:21:37.047Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Levée d'AMI Labs, acquisitions de Mistral, licorne robotique… La folle année de l'IA dans la French Tech",
+   "chapo": "Des levées record, des premiers pas tonitruants et des segments en plein essor… L'IA a de nouveau fait vibrer la French Tech en cette année 2026.",
+   "url": "https://www.lesechos.fr/start-up/ecosysteme/levee-dami-labs-acquisitions-de-mistral-licorne-robotique-la-folle-annee-de-lia-dans-la-french-tech-2268891",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5ppighfts2i"
+  },
+  {
+   "date": "2026-12-28T06:06:28.743Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Cyberattaques : 2026, l'année noire pour la sécurité des banques en France",
+   "chapo": "Crédit Mutuel Arkéa, Delubac, Ardian… Les cyberattaques se sont multipliées contre les banques françaises, marquant un tournant. L'IA utilisée par les pirates rend ces attaques plus rapides et plus sophistiquées et risque d'alourdir les dépenses informatiques des établissements.",
+   "url": "https://www.lesechos.fr/finance-marches/banque-assurances/cyberattaques-2026-lannee-noire-pour-la-securite-des-banques-en-france-2269534",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5phwrvcti2l"
+  },
+  {
+   "date": "2026-12-27T21:40:24.439Z",
+   "sujets": [
+    "tech"
+   ],
+   "titre": "Lunettes connectées : Ming Hua, la visionnaire de Meta",
+   "chapo": "LES 100 DE 2027. Ses lunettes connectées sont la meilleure chance de relancer la croissance du groupe de Mark Zuckerberg, où cette informaticienne venue du design est devenue la responsable des objets connectés.",
+   "url": "https://www.lesechos.fr/weekend/business-story/lunettes-connectees-ming-hua-la-visionnaire-de-meta-2268839",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5olntzxgq2j"
+  },
+  {
+   "date": "2026-12-27T15:54:46.412Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "IA : Rumman Chowdhury, la data scientist qui débusque les biais des algorithmes",
+   "chapo": "LES 100 DE 2027. Après avoir dénoncé les biais de l'ex-Twitter tombé dans les mains d'Elon Musk, cette data scientist s'attache à montrer que l'IA ne devient un réel danger que lorsque le facteur humain intervient.",
+   "url": "https://www.lesechos.fr/weekend/business-story/ia-rumman-chowdhury-la-data-scientist-qui-debusque-les-biais-des-algorithmes-2268845",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5nydspnun2r"
+  },
+  {
+   "date": "2026-12-27T14:46:05.645Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Procès exorbitants contre les IA, acquisition à 330 millions… les moyens délirants du « New York Times »",
+   "chapo": "Ses près de 14 millions d'abonnés font du quotidien américain le journal le plus suivi au monde. Du cinéma à la cuisine, le « New York Times » s'immisce dans tous les pans du quotidien. Décryptage d'une machine à cash.",
+   "url": "https://www.lesechos.fr/tech-medias/medias/proces-exorbitants-contre-les-ia-acquisition-a-330-millions-les-moyens-delirants-du-new-york-times-2269519",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5nuiyve4b2x"
+  },
+  {
+   "date": "2026-12-27T13:57:27.431Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« Une dizaine de candidats avaient falsifié leurs pièces » : comment Sidonie s'est aidée d'une IA pour choisir son locataire",
+   "chapo": "Sidonie est propriétaire d'un studio à Paris qu'elle a mis en location. Accablée par la masse de candidatures, elle a utilisé une intelligence artificielle pour l'aider à faire le tri. Elle a pu repérer plusieurs faux documents alors que les dossiers avaient déjà été validés par un site officiel.",
+   "url": "https://www.lesechos.fr/patrimoine/immobilier/une-dizaine-de-candidats-avaient-falsifie-leurs-pieces-comment-sidonie-sest-aidee-dune-ia-pour-choisir-son-locataire-2269511",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5nrrztasa2r"
+  },
+  {
+   "date": "2026-12-27T11:54:51.989Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« Le nombre de déclarations sur le dernier mois est explosif » : les assureurs confrontés à une vague de sinistres cyber",
+   "chapo": "Les attaques visant les entreprises sont facilitées et amplifiées par l'essor de l'intelligence artificielle. Les prix des contrats d'assurance pourraient bientôt repartir à la hausse.",
+   "url": "https://www.lesechos.fr/finance-marches/banque-assurances/le-nombre-de-declarations-sur-le-dernier-mois-est-explosif-les-assureurs-confrontes-a-une-vague-de-sinistres-cyber-2269513",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5nkwt4r3v2r"
+  },
+  {
+   "date": "2026-12-27T11:04:41.920Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« J'ai pu apprendre à mon père à gérer ses finances en 1 h 30 » : comment l'IA révolutionne la gestion de son argent",
+   "chapo": "En quelques clics, des modèles d'intelligence artificielle comme ChatGPT, Claude et Gemini peuvent analyser des dépenses, élaborer un budget et tester des plans de financement. Comment les utiliser ?",
+   "url": "https://www.lesechos.fr/patrimoine/mon-budget/jai-pu-apprendre-a-mon-pere-a-gerer-ses-finances-en-1h30-comment-lia-revolutionne-la-gestion-de-son-argent-2267624",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5ni54iqkh27"
+  },
+  {
+   "date": "2026-12-27T09:42:13.638Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« C'est vraiment un truc d'ovni » : la nouvelle ère des levées de fonds d'amorçage à 100 millions de dollars",
+   "chapo": "L'essor de l'intelligence artificielle a fait exploser les montants levés en amorçage par les start-up. Mistral a été un point d'inflexion, comme le montre une étude de la banque d'affaires Mighty Nine.",
+   "url": "https://www.lesechos.fr/start-up/ecosysteme/cest-vraiment-un-truc-dovni-la-nouvel-ere-des-levees-de-fonds-damorcage-a-100-millions-2267534",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5ndjnindg2l"
+  },
+  {
+   "date": "2026-12-27T07:03:01.998Z",
+   "sujets": [
+    "ia",
+    "tech"
+   ],
+   "titre": "« Les distributeurs ne sont pas prêts » : les agents IA personnels bouleversent déjà le commerce en ligne en France",
+   "chapo": "Le commerce « agentique » prend un nouveau virage avec le déploiement en Europe des Dots d'OpenAI et de Muse, l'agent de Meta. Les consommateurs sont prêts, les distributeurs peut-être un peu moins, suggère une nouvelle étude à laquelle « Les Echos » a eu accès en avant-première.",
+   "url": "https://www.lesechos.fr/industrie-services/conso-distribution/comment-lessor-des-agents-ia-personnels-bouleverse-le-commerce-en-ligne-en-france-2268096",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5n2myephb2c"
+  },
+  {
+   "date": "2026-12-26T22:49:07.960Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "E.Leclerc, FNAC, Darty, Ikea… L'e-commerce connaît une « très forte accélération » des cyberattaques à la veille des fêtes",
+   "chapo": "Dans le viseur des casseurs en centre-ville, les commerces sont aussi la cible des hackeurs en ligne. Au fil des avancées de l'IA, le phénomène de vols de données prend de l'ampleur dans ce secteur « avec plus dix attaques par jour, ces dernières semaines ».",
+   "url": "https://www.lesechos.fr/industrie-services/conso-distribution/eleclerc-fnac-darty-ikea-le-commerce-connait-une-tres-forte-acceleration-des-cyberattaques-a-la-veille-des-fetes-2269040",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5m6zt355n2i"
+  },
+  {
+   "date": "2026-12-26T22:36:48.227Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "En Inde, les applications d'astrologie devancent désormais les sites de rencontre",
+   "chapo": "Pour la première fois, les Indiens ont davantage téléchargé des applis d'astrologie que de dating en 2026. Dopé par l'IA, le secteur a le vent en poupe et son chef de file, Astrotalk, a déjà trouvé sa bonne étoile.",
+   "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/en-inde-les-applications-dastrologie-devancent-desormais-les-sites-de-rencontre-2269470",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5m6drmazf2r"
+  },
+  {
+   "date": "2026-12-26T18:22:13.820Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "IA : les 10 décisions à prendre en 2027",
+   "chapo": "Modèles open weight, agents autonomes, cybersécurité, satisfaction des salariés… Pris dans le tourbillon de l'IA, les dirigeants doivent faire des choix et se forger des convictions. Dix priorités peuvent les aider à définir leur cap pour 2027, estime Sylvain Duranton, directeur de BCG X, ...",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/ia-les-10-decisions-a-prendre-en-2027-2269429",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5lq4ksmc62l"
+  },
+  {
+   "date": "2026-12-26T17:11:15.057Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Cryptographie, trous noirs, mathématiques… « La course à la preuve devient la nouvelle frontière de l'IA »",
+   "chapo": "L'IA produit des résultats spectaculaires, mais qui garantit qu'ils sont justes ? Les méthodes formelles qui rendent les démonstrations vérifiables par une machine attirent déjà des centaines de millions de dollars d'investissements, rapporte Yohann Ralle, fondateur d'Argos Strategy et ancien ...",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/cryptographie-trous-noirs-mathematiques-la-course-a-la-preuve-devient-la-nouvelle-frontiere-de-lia-2269271",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5lm5ngoqq2u"
+  },
+  {
+   "date": "2026-12-26T16:18:16.822Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Comment rendre les agents IA fiables : « Le réel de l'entreprise devient la ressource essentielle »",
+   "chapo": "Les agents IA raisonnent remarquablement, mais il leur manque ce que possède tout collaborateur expérimenté : la compréhension de l'environnement des données et de leur usage réel. Ce contexte, propre à chaque entreprise, est la matière première d'une IA agentique de confiance, explique Jean-Marc...",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/comment-rendre-les-agents-ia-fiables-le-reel-de-lentreprise-devient-la-ressource-essentielle-2269477",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5lj6wght42a"
+  },
+  {
+   "date": "2026-12-26T13:55:01.003Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "IA : « Nous avons perdu la bataille des modèles, gagnons celle des services »",
+   "chapo": "Dans la course à l'intelligence artificielle, la France peut faire émerger des leaders des services numériques. Pour y parvenir, ses entreprises doivent miser sur la connaissance métier et la rémunération au résultat, estime Hugues Havrin, associé Global Head of Tech & Services chez Oliver Wyman.",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/ia-nous-avons-perdu-la-bataille-des-modeles-gagnons-celle-des-services-2269384",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5lb6qqizv2u"
+  },
+  {
+   "date": "2026-12-26T13:36:48.880Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Anthropic, le champion autoproclamé de l'IA responsable, face à ses contradictions",
+   "chapo": "Autrefois modèle de l'IA responsable, Anthropic fait face à des critiques croissantes. Malgré des appels à ralentir, l'entreprise accélère ses recherches et déploie de nouveaux modèles, tout en réduisant leur accès.",
+   "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/anthropic-le-champion-autoproclame-de-lia-responsable-face-a-ses-contradictions-2269492",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5la676o232x"
+  },
+  {
+   "date": "2026-12-26T13:16:29.672Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "« Etablir le budget 2027 de l'IA : cet exercice pourrait donner des sueurs froides aux directions financières »",
+   "chapo": "L'intelligence artificielle facturée à la consommation de tokens est un casse-tête pour les processus budgétaires des entreprises. Ces dernières ont déjà pourtant la solution en interne, explique Nicolas Laroche, le directeur général de JEMS.",
+   "url": "https://www.lesechos.fr/idees-debats/cercle/etablir-le-budget-2027-de-lia-cet-exercice-pourrait-donner-des-sueurs-froides-aux-directions-financieres-2269321",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5l6zuhgb424"
+  },
+  {
+   "date": "2026-12-26T11:19:29.745Z",
+   "sujets": [
+    "ia"
+   ],
+   "titre": "Careem, la perle de la tech qui fait la fierté de Dubaï",
+   "chapo": "Careem, une licorne rachetée par Uber, est devenue une super-application très populaire au Moyen-Orient. Elle mise désormais sur les agents IA pour simplifier encore plus la vie de ses clients.",
+   "url": "https://www.lesechos.fr/tech-medias/hightech/careem-la-perle-de-la-tech-qui-fait-la-fierte-de-dubai-2267608",
+   "publication": "https://bsky.app/profile/lesechosfr.bsky.social/post/3n5kyinq7us2i"
+  }
+ ]
+}
