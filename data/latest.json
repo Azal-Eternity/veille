@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-31",
-  "titre": "Veille du jeudi 31 décembre 2026",
-  "generated_at": "2026-12-31T06:03:48.479Z",
+  "date": "2027-01-02",
+  "titre": "Veille du samedi 2 janvier 2027",
+  "generated_at": "2027-01-02T13:03:44.189Z",
   "rubriques": [
     {
       "id": "epr2",
@@ -18,10 +18,62 @@
       "vide": false,
       "items": [
         {
+          "titre": "La loi new-yorkaise RAISE Act sur la sécurité de l'IA entre en vigueur",
+          "resume": "Six entreprises, dont Anthropic, OpenAI et Google, sont enregistrées et doivent signaler les incidents critiques sous 72 heures.",
+          "pourquoi": "Le délai de 72 heures est bien plus court que les 15 jours de la loi californienne.",
+          "importance": 1,
+          "rumeur": false,
+          "source_nom": "CNBC",
+          "source_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "autres_sources": [
+            {
+              "nom": "Coingape",
+              "url": "https://coingape.com/openai-anthropic-google-and-meta-face-new-ai-rules-as-ny-raise-act-takes-effect/"
+            }
+          ],
+          "date_info": "2027-01-01"
+        },
+        {
+          "titre": "Google reconnaît le vol du code de deux modèles Gemini lors d'une intrusion à Noël",
+          "resume": "Un pirate a copié le code de deux modèles Gemini les 24 et 25 décembre ; Google dit n'avoir vu aucune altération des modèles.",
+          "pourquoi": "Google ignore encore ce qui a été exfiltré précisément : l'intrusion montre que les laboratoires d'IA sont des cibles de choix.",
+          "importance": 2,
+          "rumeur": false,
+          "source_nom": "France 24",
+          "source_url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+          "autres_sources": [
+            {
+              "nom": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+            },
+            {
+              "nom": "Les Echos",
+              "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/google-victime-dune-cyberattaque-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia-2269760"
+            }
+          ],
+          "date_info": "2026-12-29"
+        },
+        {
+          "titre": "Anthropic dit avoir repoussé des tentatives d'intrusion similaires à celles de Google",
+          "resume": "Selon une source citée par Reuters, Anthropic a bloqué des intrusions sans preuve de vol ; Dario Amodei dit y avoir échappé en partie par chance.",
+          "pourquoi": "Après Google, un second laboratoire de pointe aurait été visé, ce qui alimente les craintes sur la sécurité des modèles.",
+          "importance": 3,
+          "rumeur": false,
+          "source_nom": "Boursorama (Reuters)",
+          "source_url": "https://www.boursorama.com/bourse/actualites/selon-une-source-anthropic-a-subi-des-tentatives-de-piratage-infructueuses-a-peu-pres-au-meme-moment-que-la-faille-de-securite-liee-a-l-ia-de-google-895bb184ea03d97eac04c21c4ecfab9b",
+          "autres_sources": [
+            {
+              "nom": "Le Temps",
+              "url": "https://www.letemps.ch/cyber/apres-le-vol-de-code-chez-google-anthropic-a-son-tour-vise-par-une-attaque-a-laquelle-il-resiste"
+            }
+          ],
+          "date_info": "2026-12-30"
+        },
+        {
           "titre": "Mistral AI confirme un incident de sécurité ayant touché des sandboxes Vibe",
           "resume": "Mistral dit avoir maîtrisé en quelques heures l’intrusion dans des sandboxes de Vibe Code et Vibe Work, et prévenu ses clients dès le 24 décembre.",
           "pourquoi": "Les clients concernés doivent renouveler leurs clés d’accès, car Mistral ne peut pas dire précisément quelles données ont été copiées.",
-          "importance": 1,
+          "importance": 4,
           "rumeur": false,
           "source_nom": "Boursorama (Reuters)",
           "source_url": "https://www.boursorama.com/bourse/actualites/mistral-signale-un-incident-de-securite-ayant-affecte-certaines-sandboxes-664ef51f5da3fa69ba2d8a1aac42a5dc",
@@ -46,46 +98,10 @@
           "date_info": "2026-12-28"
         },
         {
-          "titre": "Anthropic dit avoir repoussé des tentatives d'intrusion similaires à celles de Google",
-          "resume": "Selon une source citée par Reuters, Anthropic a bloqué des intrusions sans preuve de vol ; Dario Amodei dit y avoir échappé en partie par chance.",
-          "pourquoi": "Après Google, un second laboratoire de pointe aurait été visé, ce qui alimente les craintes sur la sécurité des modèles.",
-          "importance": 2,
-          "rumeur": false,
-          "source_nom": "Boursorama (Reuters)",
-          "source_url": "https://www.boursorama.com/bourse/actualites/selon-une-source-anthropic-a-subi-des-tentatives-de-piratage-infructueuses-a-peu-pres-au-meme-moment-que-la-faille-de-securite-liee-a-l-ia-de-google-895bb184ea03d97eac04c21c4ecfab9b",
-          "autres_sources": [
-            {
-              "nom": "Le Temps",
-              "url": "https://www.letemps.ch/cyber/apres-le-vol-de-code-chez-google-anthropic-a-son-tour-vise-par-une-attaque-a-laquelle-il-resiste"
-            }
-          ],
-          "date_info": "2026-12-30"
-        },
-        {
-          "titre": "Google reconnaît le vol du code de deux modèles Gemini lors d'une intrusion à Noël",
-          "resume": "Un pirate a copié le code de deux modèles Gemini les 24 et 25 décembre ; Google dit n'avoir vu aucune altération des modèles.",
-          "pourquoi": "Google ignore encore ce qui a été exfiltré précisément : l'intrusion montre que les laboratoires d'IA sont des cibles de choix.",
-          "importance": 3,
-          "rumeur": false,
-          "source_nom": "France 24",
-          "source_url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
-          "autres_sources": [
-            {
-              "nom": "Bloomberg",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
-            },
-            {
-              "nom": "Les Echos",
-              "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/google-victime-dune-cyberattaque-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia-2269760"
-            }
-          ],
-          "date_info": "2026-12-29"
-        },
-        {
           "titre": "Les patrons de cinq géants de l'IA convoqués au Congrès américain le 9 février",
           "resume": "Musk, Altman, Amodei, Pichai et Zuckerberg doivent témoigner devant la commission de l'Énergie et du Commerce de la Chambre, selon Reuters.",
           "pourquoi": "Le Congrès, qui n'a guère encadré l'IA jusqu'ici, pourrait préparer des règles fédérales, face à une Maison-Blanche favorable à un cadre léger.",
-          "importance": 4,
+          "importance": 5,
           "rumeur": false,
           "source_nom": "US News (Reuters)",
           "source_url": "https://www.usnews.com/news/technology/articles/2026-12-29/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow",
@@ -97,26 +113,6 @@
             {
               "nom": "Engadget",
               "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
-            }
-          ],
-          "date_info": "2026-12-29"
-        },
-        {
-          "titre": "Alexandr Wang, patron IA de Meta, s'excuse après la fuite d'un enregistrement",
-          "resume": "Wang s'est excusé sur X pour des propos tenus lors d'un événement privé l'été dernier, qu'il juge « totalement idiots et faux ».",
-          "pourquoi": "Meta fait face à une polémique sur son responsable de l'IA, dont l'enregistrement a été obtenu par le New York Times.",
-          "importance": 5,
-          "rumeur": false,
-          "source_nom": "Fox Business",
-          "source_url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
-          "autres_sources": [
-            {
-              "nom": "The Next Web",
-              "url": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid"
-            },
-            {
-              "nom": "Les Echos",
-              "url": "https://www.lesechos.fr/travailler-mieux/travailler-avec-lia/elle-sera-a-coup-sur-meilleure-que-les-humains-pour-monter-des-entreprises-la-nouvelle-provocation-dalexandr-wang-le-maitre-de-lia-chez-meta-2269856"
             }
           ],
           "date_info": "2026-12-29"
@@ -142,40 +138,24 @@
           "date_info": "2026-12-29"
         },
         {
-          "titre": "Des chercheurs affirment qu'OpenAI et Anthropic ont allégé leurs tests de sécurité",
-          "resume": "Sept chercheurs l'affirment sous serment dans un procès de quatre procureurs généraux américains ; OpenAI et Anthropic contestent.",
-          "pourquoi": "Ces accusations, non jugées, alimentent la demande d'évaluations indépendantes obligatoires avant la sortie des modèles avancés.",
+          "titre": "Alexandr Wang, patron IA de Meta, s'excuse après la fuite d'un enregistrement",
+          "resume": "Wang s'est excusé sur X pour des propos tenus lors d'un événement privé l'été dernier, qu'il juge « totalement idiots et faux ».",
+          "pourquoi": "Meta fait face à une polémique sur son responsable de l'IA, dont l'enregistrement a été obtenu par le New York Times.",
           "importance": 7,
           "rumeur": false,
-          "source_nom": "Reuters (via Yahoo Finance)",
-          "source_url": "https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html",
+          "source_nom": "Fox Business",
+          "source_url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
           "autres_sources": [
             {
-              "nom": "The News International",
-              "url": "https://www.thenews.com.pk/latest/1429448-openai-anthropic-face-ai-safety-allegations-in-us-court-filings"
-            }
-          ],
-          "date_info": "2026-12-28"
-        },
-        {
-          "titre": "Google DeepMind bloque Gemini face aux demandes visant à casser le chiffrement",
-          "resume": "Google DeepMind a annoncé des garde-fous empêchant ses modèles Gemini d'aider à casser des schémas cryptographiques répandus.",
-          "pourquoi": "Après Anthropic et OpenAI, les trois grands laboratoires encadrent le même risque, quitte à bloquer parfois des demandes légitimes.",
-          "importance": 8,
-          "rumeur": false,
-          "source_nom": "Yahoo Finance",
-          "source_url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
-          "autres_sources": [
-            {
-              "nom": "TokenPost",
-              "url": "https://www.tokenpost.com/news/technology/82695"
+              "nom": "The Next Web",
+              "url": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid"
             },
             {
-              "nom": "Latin Times",
-              "url": "https://www.latintimes.com/google-gemini-cryptography-safeguards-carbon-neon-603525"
+              "nom": "Les Echos",
+              "url": "https://www.lesechos.fr/travailler-mieux/travailler-avec-lia/elle-sera-a-coup-sur-meilleure-que-les-humains-pour-monter-des-entreprises-la-nouvelle-provocation-dalexandr-wang-le-maitre-de-lia-chez-meta-2269856"
             }
           ],
-          "date_info": "2026-12-27"
+          "date_info": "2026-12-29"
         }
       ]
     },
@@ -206,30 +186,10 @@
           "date_info": "2026-12-29"
         },
         {
-          "titre": "SK hynix lance la production en série de sa mémoire HBM4E 8 couches",
-          "resume": "SK hynix annonce avoir fini le développement de la HBM4E et lancé la production de la version 8 couches de 32 Go.",
-          "pourquoi": "Cette mémoire des accélérateurs d'IA arrive avant celle de Samsung, visée vers mars 2027, mais les volumes initiaux restent limités.",
-          "importance": 2,
-          "rumeur": false,
-          "source_nom": "SK hynix (communiqué)",
-          "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
-          "autres_sources": [
-            {
-              "nom": "Tom's Hardware",
-              "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
-            },
-            {
-              "nom": "Investing.com",
-              "url": "https://fr.investing.com/news/stock-market-news/sk-hynix-lance-la-production-en-masse-de-ses-puces-hbm4e-nouvelle-generation-3746273"
-            }
-          ],
-          "date_info": "2026-12-27"
-        },
-        {
           "titre": "Samsung Display s'associe à Everysight pour des lunettes AR plus lumineuses",
           "resume": "Un protocole d'accord combine l'écran RGB OLEDoS de Samsung Display et l'optique BEAM d'Everysight ; prototype attendu au premier semestre 2027.",
           "pourquoi": "Premier accord de Samsung Display avec un fabricant de lunettes AR : il vise des écrans lisibles en plein soleil pour ces lunettes.",
-          "importance": 3,
+          "importance": 2,
           "rumeur": false,
           "source_nom": "Seoul Economic Daily",
           "source_url": "https://en.sedaily.com/business/2026/12/29/samsung-display-teams-with-everysight-on-sunlight-readable",
@@ -246,62 +206,10 @@
           "date_info": "2026-12-29"
         },
         {
-          "titre": "Galaxy S27 Ultra : une fuite évoque cinq coloris et une présentation en février 2027",
-          "resume": "Selon des fuites, Samsung présenterait la série Galaxy S27 en février 2027 ; la marque n'a rien confirmé.",
-          "pourquoi": "Des dossiers réglementaires thaïlandais listent quatre modèles, dont un S27 Pro inédit, selon ces fuites non confirmées.",
-          "importance": 4,
-          "rumeur": true,
-          "source_nom": "9to5Google",
-          "source_url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
-          "autres_sources": [
-            {
-              "nom": "Notebookcheck",
-              "url": "https://www.notebookcheck.net/Samsung-Galaxy-S27-Ultra-Unpacked-launch-window-and-final-colors-leak.1489714.0.html"
-            }
-          ],
-          "date_info": "2026-12-26"
-        },
-        {
-          "titre": "Un tribunal néerlandais interdit la vente des lunettes connectées de Meta aux Pays-Bas",
-          "resume": "Le tribunal d’Amsterdam juge le voyant d’enregistrement trop discret ; Meta annonce faire appel.",
-          "pourquoi": "La décision, limitée aux Pays-Bas, pourrait servir de précédent pour d’autres pays européens sur la vie privée.",
-          "importance": 5,
-          "rumeur": false,
-          "source_nom": "RTS",
-          "source_url": "https://www.rts.ch/info/sciences-tech/2026/article/lunettes-meta-les-pays-bas-interdisent-leur-vente-29458919.html",
-          "autres_sources": [
-            {
-              "nom": "20 minutes",
-              "url": "https://www.20min.ch/fr/story/pays-bas-les-lunettes-connectees-de-meta-interdites-a-la-vente-103691569"
-            },
-            {
-              "nom": "Franceinfo",
-              "url": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html"
-            }
-          ],
-          "date_info": "2026-12-24"
-        },
-        {
-          "titre": "Google augmenterait les prix des Pixel 11 en Inde dès le 1er janvier",
-          "resume": "Selon la presse, Google relèverait de 10 000 à 15 000 roupies le prix des Pixel 11 en Inde au 1er janvier, sans confirmation officielle.",
-          "pourquoi": "La pénurie de mémoire due aux data centers d'IA renchérit les smartphones ; plusieurs marques ont déjà relevé leurs prix en Inde ce mois-ci.",
-          "importance": 6,
-          "rumeur": true,
-          "source_nom": "Business Standard",
-          "source_url": "https://www.business-standard.com/technology/tech-news/google-pixel-11-price-hike-india-january-2027-126122400258_1.html",
-          "autres_sources": [
-            {
-              "nom": "Digital Trends",
-              "url": "https://digitaltrends.com/phones/googles-pixel-11-lineup-is-getting-up-to-160-pricier-in-a-key-market-just-months-after-launch"
-            }
-          ],
-          "date_info": "2026-12-24"
-        },
-        {
           "titre": "Oxtak annonce une montre autonome sous Grok à 199 dollars, présentée au CES 2027",
           "resume": "La montre Android Oxtak fait tourner Grok en LTE sans téléphone ; précommandes en mars, premières unités à 199 dollars.",
           "pourquoi": "Le poignet devient un terminal pour assistants IA, mais l'autonomie et l'abonnement requis pour Grok restent flous.",
-          "importance": 7,
+          "importance": 3,
           "rumeur": false,
           "source_nom": "Gadgets & Wearables",
           "source_url": "https://gadgetsandwearables.com/2026/12/28/oxtak-watch-grok-ai-lte/",
@@ -312,6 +220,26 @@
             }
           ],
           "date_info": "2026-12-28"
+        },
+        {
+          "titre": "SK hynix lance la production en série de sa mémoire HBM4E 8 couches",
+          "resume": "SK hynix annonce avoir fini le développement de la HBM4E et lancé la production de la version 8 couches de 32 Go.",
+          "pourquoi": "Cette mémoire des accélérateurs d'IA arrive avant celle de Samsung, visée vers mars 2027, mais les volumes initiaux restent limités.",
+          "importance": 4,
+          "rumeur": false,
+          "source_nom": "SK hynix (communiqué)",
+          "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "autres_sources": [
+            {
+              "nom": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+            },
+            {
+              "nom": "Investing.com",
+              "url": "https://fr.investing.com/news/stock-market-news/sk-hynix-lance-la-production-en-masse-de-ses-puces-hbm4e-nouvelle-generation-3746273"
+            }
+          ],
+          "date_info": "2026-12-27"
         }
       ]
     },
@@ -379,5 +307,5 @@
       ]
     }
   ],
-  "a_retenir": "Google reconnaît le vol du code de deux modèles Gemini ; Anthropic dit avoir repoussé des intrusions similaires et Mistral AI confirme une intrusion dans des sandboxes Vibe."
+  "a_retenir": "La loi new-yorkaise RAISE Act est entrée en vigueur le 1er janvier : six géants de l'IA doivent signaler les incidents critiques sous 72 heures."
 }
